@@ -1,0 +1,19 @@
+{
+  "LanguageBasic": [
+    {
+      "Language": "en-US",
+      "State": "Installed"
+    },
+    {
+      "Language": "nl-NL",
+      "State": "NotPresent"
+    },
+    {
+      "Language": "pl-PL",
+      "State": "NotPresent"
+    }
+  ],
+  "DismAccessDenied": [],
+  "CurrentUserNumLock": "0",
+  "TaskbarFeedMode": 0
+}

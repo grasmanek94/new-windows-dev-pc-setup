@@ -1,0 +1,16 @@
+{
+  "NativeTaskbarFound": true,
+  "AccessibleControls": 0,
+  "FileExplorer": null,
+  "Store": null,
+  "Mail": null,
+  "Copilot": null,
+  "NewsAndInterests": null,
+  "WindowsSecurity": null,
+  "ImageCaptured": true,
+  "VisualCheck": {
+    "OnlyPinnedApp": "File Explorer",
+    "NoVisibleStoreMailCopilotOrWindowsSecurity": true,
+    "Capture": "clean-reference-final-taskbar.png"
+  }
+}

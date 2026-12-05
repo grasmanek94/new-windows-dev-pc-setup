@@ -1,0 +1,6 @@
+{
+  "StartGroups": 0,
+  "StartTiles": 0,
+  "PromotedOrRequestedAppTiles": 0,
+  "TaskbarError": "The interactive taskbar did not expose a UI Automation root."
+}

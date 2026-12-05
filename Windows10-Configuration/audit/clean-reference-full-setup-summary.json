@@ -1,0 +1,296 @@
+{
+  "Total": 729,
+  "Counts": [
+    {
+      "Name": "Failed",
+      "Count": 41
+    },
+    {
+      "Name": "AlreadyMatches",
+      "Count": 459
+    },
+    {
+      "Name": "Applied",
+      "Count": 225
+    },
+    {
+      "Name": "PendingRestart",
+      "Count": 1
+    },
+    {
+      "Name": "NotApplicable",
+      "Count": 1
+    },
+    {
+      "Name": "Unsupported",
+      "Count": 2
+    }
+  ],
+  "Errors": [
+    {
+      "Id": "capability.language.basic-ja-jp-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.basic-nl-nl-0.0.1.0",
+      "Category": "Input",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.basic-pl-pl-0.0.1.0",
+      "Category": "Input",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.handwriting-nl-nl-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.ocr-en-gb-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.ocr-nl-nl-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.ocr-pl-pl-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.tools.graphics.directx-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "reg.hkcu.currentversion-feeds.shellfeedstaskbarviewmode",
+      "Category": "Personalization",
+      "Status": "Failed",
+      "Detail": "Exception calling \"SetValue\" with \"3\" argument(s): \"Attempted to perform an unauthorized operation.\""
+    },
+    {
+      "Id": "service.wscsvc",
+      "Category": "Services",
+      "Status": "Failed",
+      "Detail": "sc failed with exit code 5."
+    },
+    {
+      "Id": "feature.microsoft-hyper-v-tools-all",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "One or several parent features are disabled so current feature can not be enabled.\r\n"
+    },
+    {
+      "Id": "feature.microsoft-hyper-v-management-powershell",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "One or several parent features are disabled so current feature can not be enabled.\r\n"
+    },
+    {
+      "Id": "feature.microsoftwindowspowershellv2",
+      "Category": "WindowsFeatures",
+      "Status": "PendingRestart",
+      "Detail": "Restart if servicing reports a pending state."
+    },
+    {
+      "Id": "service.windefend",
+      "Category": "Services",
+      "Status": "Failed",
+      "Detail": "sc failed with exit code 5."
+    },
+    {
+      "Id": "service.wdnissvc",
+      "Category": "Services",
+      "Status": "Failed",
+      "Detail": "sc failed with exit code 5."
+    },
+    {
+      "Id": "service.sense",
+      "Category": "Services",
+      "Status": "Failed",
+      "Detail": "sc failed with exit code 5."
+    },
+    {
+      "Id": "task.-microsoft-windows-updateorchestrator-reboot_ac",
+      "Category": "ScheduledTasks",
+      "Status": "Unsupported",
+      "Detail": "The Windows component, plan setting or device is unavailable on this target."
+    },
+    {
+      "Id": "task.-microsoft-windows-updateorchestrator-reboot_battery",
+      "Category": "ScheduledTasks",
+      "Status": "Unsupported",
+      "Detail": "The Windows component, plan setting or device is unavailable on this target."
+    },
+    {
+      "Id": "task.-microsoft-windows-updateorchestrator-schedule-wake-to-work",
+      "Category": "ScheduledTasks",
+      "Status": "Failed",
+      "Detail": "Access is denied. (Exception from HRESULT: 0x80070005 (E_ACCESSDENIED))"
+    },
+    {
+      "Id": "capability.language.basic-en-gb-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.arab-und-arab-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.beng-und-beng-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.cans-und-cans-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.cher-und-cher-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.deva-und-deva-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.ethi-und-ethi-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.gujr-und-gujr-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.guru-und-guru-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.hans-und-hans-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.hant-und-hant-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.hebr-und-hebr-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.jpan-und-jpan-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.khmr-und-khmr-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.knda-und-knda-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.kore-und-kore-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.laoo-und-laoo-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.mlym-und-mlym-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.orya-und-orya-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.paneuropeansupplementalfonts-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.sinh-und-sinh-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.syrc-und-syrc-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.taml-und-taml-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.telu-und-telu-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    },
+    {
+      "Id": "capability.language.fonts.thai-und-thai-0.0.1.0",
+      "Category": "WindowsFeatures",
+      "Status": "Failed",
+      "Detail": "Add-WindowsCapability failed. Error code = 0x8024402c"
+    }
+  ],
+  "Log": "20261206T083015Z-ee182954.setup.jsonl"
+}

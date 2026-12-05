@@ -1,0 +1,6203 @@
+{
+  "Schema": 1,
+  "CapturedUtc": "2026-12-03T21:10:56.0724892Z",
+  "ProgramRoot": "C:\\Programs",
+  "Coverage": {
+    "Programs": "Read",
+    "Path": "Read",
+    "Installed": "Read",
+    "Processes": "Read",
+    "Services": "Read",
+    "DriverPackages": "Read",
+    "PnPDevices": "Read",
+    "DeviceFilters": "Read",
+    "ServiceEvents": "Read",
+    "SetupApiHistory": "Read",
+    "RunEntries": "Read",
+    "Tasks": "Read",
+    "ShellVerbs": "Read",
+    "ShellHandlers": "Read",
+    "ShellBlocks": "Read",
+    "Associations": "Read",
+    "UpdateFingerprint": "Read",
+    "KeyboardRemap": "Read",
+    "CompatibilityLayers": "Read",
+    "ProxyAndTrust": "Read",
+    "Firewall": "Read",
+    "LocalScripts": "Read",
+    "FocusedArtifacts": "Read"
+  },
+  "Evidence": {
+    "Programs": [
+      {
+        "Name": "86Box",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "86Box.exe",
+            "Type": ".exe",
+            "Product": "86Box",
+            "Version": "3.11"
+          },
+          {
+            "Name": "86Manager.exe",
+            "Type": ".exe",
+            "Product": "86Box Manager",
+            "Version": "1.7.4.0"
+          }
+        ]
+      },
+      {
+        "Name": "AnyDesk",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "AnyDesk.exe",
+            "Type": ".exe",
+            "Product": "AnyDesk",
+            "Version": "9.8"
+          }
+        ]
+      },
+      {
+        "Name": "apache-maven",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "APKStudio",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "ApkStudio.exe",
+            "Type": ".exe",
+            "Product": "APK Studio",
+            "Version": "5.2.4.297"
+          },
+          {
+            "Name": "jadx-gui-1.4.7-no-jre-win.exe",
+            "Type": ".exe",
+            "Product": "jadx-gui",
+            "Version": "1.4.7"
+          },
+          {
+            "Name": "vcredist_x64.exe",
+            "Type": ".exe",
+            "Product": "Microsoft Visual C++ 2015 Redistributable (x64) - 14.0.24215",
+            "Version": "14.0.24215.1"
+          }
+        ]
+      },
+      {
+        "Name": "ArduinoIDE",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "Arduino IDE.exe",
+            "Type": ".exe",
+            "Product": "Arduino IDE",
+            "Version": "2.3.6.0"
+          },
+          {
+            "Name": "arduino_debug.exe",
+            "Type": ".exe",
+            "Product": "Arduino",
+            "Version": "1.8.18"
+          },
+          {
+            "Name": "arduino-builder.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "arduino.exe",
+            "Type": ".exe",
+            "Product": "Arduino",
+            "Version": "1.8.18"
+          },
+          {
+            "Name": "Uninstall Arduino IDE.exe",
+            "Type": ".exe",
+            "Product": "Arduino IDE",
+            "Version": "2.3.6"
+          }
+        ]
+      },
+      {
+        "Name": "Argyll_V2.3.1",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "AssetBundleExtractor_3.0beta1_64bit",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "AssetBundleExtractor.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "AstroGrep",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "AstroGrep.AdminProcess.exe",
+            "Type": ".exe",
+            "Product": "AstroGrep",
+            "Version": "4.4.9.0"
+          },
+          {
+            "Name": "AstroGrep.exe",
+            "Type": ".exe",
+            "Product": "AstroGrep",
+            "Version": "4.4.9.0"
+          }
+        ]
+      },
+      {
+        "Name": "Audacity",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "AutoHotkey",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "AutoHotkeyA32.exe",
+            "Type": ".exe",
+            "Product": "AutoHotkey",
+            "Version": "1.1.33.10"
+          },
+          {
+            "Name": "AutoHotkeyU32.exe",
+            "Type": ".exe",
+            "Product": "AutoHotkey",
+            "Version": "1.1.33.10"
+          },
+          {
+            "Name": "AutoHotkeyU64.exe",
+            "Type": ".exe",
+            "Product": "AutoHotkey",
+            "Version": "1.1.33.10"
+          },
+          {
+            "Name": "Installer.ahk",
+            "Type": ".ahk",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Setup.ahk",
+            "Type": ".ahk",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "setup.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": "1.1.33.10"
+          },
+          {
+            "Name": "Template.ahk",
+            "Type": ".ahk",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "WindowSpy.ahk",
+            "Type": ".ahk",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "Bifrost",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "Blender",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "blender_debug_gpu_glitchworkaround.cmd",
+            "Type": ".cmd",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "blender_debug_gpu.cmd",
+            "Type": ".cmd",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "blender_debug_log.cmd",
+            "Type": ".cmd",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "blender_factory_startup.cmd",
+            "Type": ".cmd",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "blender_oculus.cmd",
+            "Type": ".cmd",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "blender-launcher.exe",
+            "Type": ".exe",
+            "Product": "Blender",
+            "Version": "4.1"
+          },
+          {
+            "Name": "blender.exe",
+            "Type": ".exe",
+            "Product": "Blender",
+            "Version": "4.1"
+          }
+        ]
+      },
+      {
+        "Name": "BulkCrapUninstaller",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "BCUninstaller.exe",
+            "Type": ".exe",
+            "Product": "BCUninstaller launcher",
+            "Version": "1.2.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "Carnac",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "Carnac.exe",
+            "Type": ".exe",
+            "Product": "Carnac",
+            "Version": "2.3.0-ci.32+Branch.master.Sha.69515520313d5c26261a8b05660255cd9da08bfa"
+          }
+        ]
+      },
+      {
+        "Name": "ChromeBackupRestore",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "BackupRestore.exe",
+            "Type": ".exe",
+            "Product": "Backup and Restore Google Chrome PRO",
+            "Version": "1.1.2.64"
+          }
+        ]
+      },
+      {
+        "Name": "CloneDisk",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "clonedisk.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": "1.0.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "CMake",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "CodeSign",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "CodeSign.ps1",
+            "Type": ".ps1",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "CodexApp",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "ChatGPT.exe",
+            "Type": ".exe",
+            "Product": "Codex",
+            "Version": "157.0.8103.78"
+          },
+          {
+            "Name": "chrome_proxy.exe",
+            "Type": ".exe",
+            "Product": "Codex",
+            "Version": "157.0.8103.78"
+          },
+          {
+            "Name": "chrome_pwa_launcher.exe",
+            "Type": ".exe",
+            "Product": "Codex",
+            "Version": "157.0.8103.78"
+          },
+          {
+            "Name": "Codex.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "elevated_tracing_service.exe",
+            "Type": ".exe",
+            "Product": "Codex",
+            "Version": "157.0.8103.78"
+          },
+          {
+            "Name": "elevation_service.exe",
+            "Type": ".exe",
+            "Product": "Codex",
+            "Version": "157.0.8103.78"
+          }
+        ]
+      },
+      {
+        "Name": "Color Profile Keeper",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "Color_Sustainer.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "CPKeeper.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "CoolerMaster-MasterPlus_v1.9.6",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "cm-blackhawk.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ffmpeg.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "MasterPlusApp.exe",
+            "Type": ".exe",
+            "Product": "MasterPlus",
+            "Version": "0.0.0.0"
+          },
+          {
+            "Name": "MPService.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "QtWebEngineProcess.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "RENEW.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "WinRing0.sys",
+            "Type": ".sys",
+            "Product": "WinRing0",
+            "Version": "1.2.0.5"
+          },
+          {
+            "Name": "WinRing0x64.sys",
+            "Type": ".sys",
+            "Product": "WinRing0",
+            "Version": "1.2.0.5"
+          }
+        ]
+      },
+      {
+        "Name": "CoordinatorViewer",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "CoordinatorViewer.exe",
+            "Type": ".exe",
+            "Product": "CoordinatorViewer",
+            "Version": "1.0.0+6644ad1153f51afb13095096ac41fc1e0b1058db"
+          }
+        ]
+      },
+      {
+        "Name": "CPU-Z",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "cpuz_x64.exe",
+            "Type": ".exe",
+            "Product": "CPU-Z Application",
+            "Version": "2, 1, 9, 0"
+          }
+        ]
+      },
+      {
+        "Name": "CrystalDiskInfo",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "DiskInfo32.exe",
+            "Type": ".exe",
+            "Product": "CrystalDiskInfo",
+            "Version": "9.6.3.0"
+          },
+          {
+            "Name": "DiskInfo64.exe",
+            "Type": ".exe",
+            "Product": "CrystalDiskInfo",
+            "Version": "9.6.3.0"
+          },
+          {
+            "Name": "DiskInfoA64.exe",
+            "Type": ".exe",
+            "Product": "CrystalDiskInfo",
+            "Version": "9.6.3.0"
+          },
+          {
+            "Name": "DiskMark32.exe",
+            "Type": ".exe",
+            "Product": "CrystalDiskMark",
+            "Version": "8.0.6.0"
+          },
+          {
+            "Name": "DiskMark64.exe",
+            "Type": ".exe",
+            "Product": "CrystalDiskMark",
+            "Version": "8.0.6.0"
+          },
+          {
+            "Name": "DiskMarkA64.exe",
+            "Type": ".exe",
+            "Product": "CrystalDiskMark",
+            "Version": "8.0.6.0"
+          }
+        ]
+      },
+      {
+        "Name": "CustomSystem32",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "arduino-cli.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "autoruns.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals autoruns",
+            "Version": "14.3"
+          },
+          {
+            "Name": "Autoruns64.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals autoruns",
+            "Version": "14.09"
+          },
+          {
+            "Name": "autorunsc.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals autoruns",
+            "Version": "14.09"
+          },
+          {
+            "Name": "autorunsc64.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals autoruns",
+            "Version": "14.09"
+          },
+          {
+            "Name": "BluetoothView.exe",
+            "Type": ".exe",
+            "Product": "BluetoothView",
+            "Version": "1.70"
+          },
+          {
+            "Name": "dd.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ffmpeg.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ffplay.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ffprobe.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "handle.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals Handle",
+            "Version": "5.0"
+          },
+          {
+            "Name": "handle64.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals Handle",
+            "Version": "5.0"
+          },
+          {
+            "Name": "handle64a.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals Handle",
+            "Version": "5.0"
+          },
+          {
+            "Name": "HWiNFO64.exe",
+            "Type": ".exe",
+            "Product": "Hardware Info Program for x64 (HWiNFO64)",
+            "Version": "7.22-4731"
+          },
+          {
+            "Name": "iperf3.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "mach2.exe",
+            "Type": ".exe",
+            "Product": "mach2",
+            "Version": "0.3.0.0"
+          },
+          {
+            "Name": "peview.exe",
+            "Type": ".exe",
+            "Product": "Portable Executable Viewer",
+            "Version": "3.2.25011.2103"
+          },
+          {
+            "Name": "premake5.exe",
+            "Type": ".exe",
+            "Product": "Premake5",
+            "Version": "5.0.0-beta2"
+          },
+          {
+            "Name": "PsExec.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals PsExec",
+            "Version": "2.34"
+          },
+          {
+            "Name": "PsExec64.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals PsExec",
+            "Version": "2.34"
+          },
+          {
+            "Name": "psshutdown.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals PsShutdown",
+            "Version": "2.53"
+          },
+          {
+            "Name": "psshutdown64.exe",
+            "Type": ".exe",
+            "Product": "Sysinternals PsShutdown",
+            "Version": "2.53"
+          },
+          {
+            "Name": "rcedit-x64.exe",
+            "Type": ".exe",
+            "Product": "rcedit",
+            "Version": "0.2.0"
+          },
+          {
+            "Name": "rg.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "RunasSystem.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": ""
+          },
+          {
+            "Name": "RunasSystem64.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": ""
+          },
+          {
+            "Name": "RunAsTI64.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": ""
+          },
+          {
+            "Name": "RunAsTrustedInstaller.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "serviwin.exe",
+            "Type": ".exe",
+            "Product": "ServiWin",
+            "Version": "1.65"
+          },
+          {
+            "Name": "SleepInOneHour.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "SystemInformer.exe",
+            "Type": ".exe",
+            "Product": "System Informer",
+            "Version": "3.2.25011.2103"
+          },
+          {
+            "Name": "SystemInformer.sys",
+            "Type": ".sys",
+            "Product": "System Informer",
+            "Version": "3.2"
+          },
+          {
+            "Name": "ViVeTool.exe",
+            "Type": ".exe",
+            "Product": "ViVeTool",
+            "Version": "0.1.2.0"
+          },
+          {
+            "Name": "Windows ISO Downloader NoAds.reg",
+            "Type": ".reg",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Windows ISO Downloader.exe",
+            "Type": ".exe",
+            "Product": "Windows ISO Downloader",
+            "Version": "8.31.0.0135"
+          },
+          {
+            "Name": "youtube-dl-mp3.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "youtube-dl.exe",
+            "Type": ".exe",
+            "Product": "yt-dlp",
+            "Version": "2026.10.26 on Python 3.14.10"
+          },
+          {
+            "Name": "yt-dlp.exe",
+            "Type": ".exe",
+            "Product": "yt-dlp",
+            "Version": "2026.10.26 on Python 3.14.10"
+          }
+        ]
+      },
+      {
+        "Name": "DB Browser for SQLite",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "DB Browser for SQLCipher.exe",
+            "Type": ".exe",
+            "Product": "DB Browser for SQLite",
+            "Version": "3.12.2.20210502"
+          },
+          {
+            "Name": "DB Browser for SQLite.exe",
+            "Type": ".exe",
+            "Product": "DB Browser for SQLite",
+            "Version": "3.12.2.20210502"
+          }
+        ]
+      },
+      {
+        "Name": "Dependency Walker",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "DevManView",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "DevManView.exe",
+            "Type": ".exe",
+            "Product": "DevManView",
+            "Version": "1.80"
+          }
+        ]
+      },
+      {
+        "Name": "DisplayCAL",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "DisplayCAL-3DLUT-maker.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-apply-profiles-launcher.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-apply-profiles.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-curve-viewer.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-eeColor-to-madVR-converter.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-profile-info.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-scripting-client.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-synthprofile.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-testchart-editor.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-VRML-to-X3D-converter-console.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL-VRML-to-X3D-converter.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          },
+          {
+            "Name": "DisplayCAL.exe",
+            "Type": ".exe",
+            "Product": "DisplayCAL",
+            "Version": "3.8.9.3"
+          }
+        ]
+      },
+      {
+        "Name": "dnSpy",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "dnSpy.Console.exe",
+            "Type": ".exe",
+            "Product": "dnSpy.Console",
+            "Version": "v6.6.0"
+          },
+          {
+            "Name": "dnSpy.exe",
+            "Type": ".exe",
+            "Product": "dnSpy",
+            "Version": "v6.6.0"
+          }
+        ]
+      },
+      {
+        "Name": "Dorion",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "Dorion.exe",
+            "Type": ".exe",
+            "Product": "Dorion",
+            "Version": "7.0.1"
+          },
+          {
+            "Name": "updater.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "DOSBox0.74",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "DOSBox 0.74-3 Options.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "DOSBox.exe",
+            "Type": ".exe",
+            "Product": "DOSBox DOS Emulator",
+            "Version": "0, 74, 3, 0"
+          },
+          {
+            "Name": "Reset KeyMapper.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Reset Options.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Screenshots & Recordings.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "Draw.IO",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "draw.io.exe",
+            "Type": ".exe",
+            "Product": "draw.io",
+            "Version": "30.2.4.0"
+          }
+        ]
+      },
+      {
+        "Name": "DriverStoreExplorer",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "Rapr.exe",
+            "Type": ".exe",
+            "Product": "Rapr",
+            "Version": "0.11.92"
+          }
+        ]
+      },
+      {
+        "Name": "DS4",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "DS4Updater.exe",
+            "Type": ".exe",
+            "Product": "DS4Updater",
+            "Version": "1.6.0+a3e7f02005224f1e8bb05c23f5029d14594b9e6e"
+          },
+          {
+            "Name": "DS4Windows.exe",
+            "Type": ".exe",
+            "Product": "DS4Windows",
+            "Version": "3.3.3+f3e4c9db34d393551ed1b24ca29d9e2fc57685f2"
+          },
+          {
+            "Name": "HidGuardHelper.exe",
+            "Type": ".exe",
+            "Product": "HidGuardHelper",
+            "Version": "0.1.2.0"
+          },
+          {
+            "Name": "task.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ViGEmBus_Setup_1.16.116.exe",
+            "Type": ".exe",
+            "Product": "ViGEm Bus Driver",
+            "Version": "1.16.116"
+          }
+        ]
+      },
+      {
+        "Name": "EasyBCD",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "EasyBCD.exe",
+            "Type": ".exe",
+            "Product": "EasyBCD",
+            "Version": "2.3.0.207"
+          },
+          {
+            "Name": "uninstall.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "EFIBootEditor",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "efibooteditor.exe",
+            "Type": ".exe",
+            "Product": "EFI Boot Editor",
+            "Version": "1.5.7"
+          }
+        ]
+      },
+      {
+        "Name": "ElectrumLitecoin",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "electrum-ltc-4.2.2.1.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "element",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "ExplorerSuite",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "CFF Explorer.exe",
+            "Type": ".exe",
+            "Product": "CFF Explorer",
+            "Version": "8.0.0.0"
+          },
+          {
+            "Name": "PE Detective.exe",
+            "Type": ".exe",
+            "Product": "PE Detective",
+            "Version": "1.2.1.1"
+          },
+          {
+            "Name": "Signature Explorer.exe",
+            "Type": ".exe",
+            "Product": "Signature Explorer",
+            "Version": "2.0.0.0"
+          },
+          {
+            "Name": "Task Explorer-x64.exe",
+            "Type": ".exe",
+            "Product": "Task Explorer",
+            "Version": "2.2.0.1"
+          },
+          {
+            "Name": "Task Explorer.exe",
+            "Type": ".exe",
+            "Product": "Task Explorer",
+            "Version": "2.2.0.1"
+          }
+        ]
+      },
+      {
+        "Name": "Fiddler",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "EnableLoopback.exe",
+            "Type": ".exe",
+            "Product": "EnableLoopback",
+            "Version": "1.4.3.0"
+          },
+          {
+            "Name": "ExecAction.exe",
+            "Type": ".exe",
+            "Product": "Fiddler",
+            "Version": "4.4.9.3"
+          },
+          {
+            "Name": "Fiddler.exe",
+            "Type": ".exe",
+            "Product": "Fiddler",
+            "Version": "5.0.20262.6151"
+          },
+          {
+            "Name": "ForceCPU.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": "2.4.5.9"
+          },
+          {
+            "Name": "makecert.exe",
+            "Type": ".exe",
+            "Product": "Microsoft® Windows® Operating System",
+            "Version": "6.1.7600.16385"
+          },
+          {
+            "Name": "TrustCert.exe",
+            "Type": ".exe",
+            "Product": "Fiddler",
+            "Version": "1.0.5.0"
+          },
+          {
+            "Name": "uninst.exe",
+            "Type": ".exe",
+            "Product": "Progress Telerik Fiddler Classic Setup",
+            "Version": ""
+          }
+        ]
+      },
+      {
+        "Name": "FileZilla",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "filezilla.exe",
+            "Type": ".exe",
+            "Product": "FileZilla",
+            "Version": "3, 69, 3, 0"
+          },
+          {
+            "Name": "fzputtygen.exe",
+            "Type": ".exe",
+            "Product": "FileZilla",
+            "Version": "Unidentified build"
+          },
+          {
+            "Name": "fzsftp.exe",
+            "Type": ".exe",
+            "Product": "FileZilla",
+            "Version": "Unidentified build"
+          },
+          {
+            "Name": "fzstorj.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "Foxit PhantomPDF",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "64BitMailAgent.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": "1.0.8.1228"
+          },
+          {
+            "Name": "Activation.exe",
+            "Type": ".exe",
+            "Product": "Foxit PhantomPDF Activation",
+            "Version": "4.3.4.330"
+          },
+          {
+            "Name": "Express2BusinessFix.reg",
+            "Type": ".reg",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "FoxitPhantomPDF.exe",
+            "Type": ".exe",
+            "Product": "Foxit PhantomPDF",
+            "Version": "10.0.1.35811"
+          },
+          {
+            "Name": "FoxitPhantomPDFUpdateService.exe",
+            "Type": ".exe",
+            "Product": "UpdateService",
+            "Version": "1.0.0.1"
+          },
+          {
+            "Name": "iwSessionCache.exe",
+            "Type": ".exe",
+            "Product": "iManage Work",
+            "Version": "10.2.0.0"
+          },
+          {
+            "Name": "ProfileMgr.exe",
+            "Type": ".exe",
+            "Product": "TODO: <Product name>",
+            "Version": "10.0.0.316"
+          },
+          {
+            "Name": "SendCrashReport.exe",
+            "Type": ".exe",
+            "Product": "SendCrashReport",
+            "Version": "1.2.1.725"
+          },
+          {
+            "Name": "TrackReview.exe",
+            "Type": ".exe",
+            "Product": "Foxit Track Review",
+            "Version": "10.0.1.35811"
+          }
+        ]
+      },
+      {
+        "Name": "FreeCADPortable",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "FreeTube",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "FreeTube.exe",
+            "Type": ".exe",
+            "Product": "FreeTube",
+            "Version": "0.23.5.0"
+          }
+        ]
+      },
+      {
+        "Name": "FuckFocusStealing",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "FuckFocusStealingSharp.exe",
+            "Type": ".exe",
+            "Product": "FuckFocusStealingSharp",
+            "Version": "1.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "ghidra",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "ghidraRun.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "GhostBuster",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "Ghostbuster.exe",
+            "Type": ".exe",
+            "Product": "Ghostbuster",
+            "Version": "1.0.10.0"
+          }
+        ]
+      },
+      {
+        "Name": "GitHubCopilot",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "github.exe",
+            "Type": ".exe",
+            "Product": "GitHub Copilot",
+            "Version": "1.1.14"
+          }
+        ]
+      },
+      {
+        "Name": "GPU-Z",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "GPU-Z.2.69.0.exe",
+            "Type": ".exe",
+            "Product": "GPU-Z - Video card Information Utility",
+            "Version": "2.69.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "Graphviz-15.0.0-win64",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "HexChat",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "gspawn-win64-helper-console.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "gspawn-win64-helper.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "hexchat-text.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "hexchat.exe",
+            "Type": ".exe",
+            "Product": "HexChat",
+            "Version": "2.16.1"
+          },
+          {
+            "Name": "thememan.exe",
+            "Type": ".exe",
+            "Product": "thememan",
+            "Version": "1.0.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "HidHide",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "HTTPDL",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "HTTP_Downloader.exe",
+            "Type": ".exe",
+            "Product": "HTTP Downloader",
+            "Version": "1, 0, 6, 5"
+          }
+        ]
+      },
+      {
+        "Name": "httrack",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "httrack.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "proxytrack.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "webhttrack.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "WinHTTrack.exe",
+            "Type": ".exe",
+            "Product": "WinHTTrack Website Copier",
+            "Version": "3.49-2"
+          }
+        ]
+      },
+      {
+        "Name": "HxD",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "HxD.exe",
+            "Type": ".exe",
+            "Product": "HxD Hex Editor",
+            "Version": "2.3.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "IDA 9.3",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "hv.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ida.exe",
+            "Type": ".exe",
+            "Product": "The Interactive Disassembler",
+            "Version": "9.3.26.0421"
+          },
+          {
+            "Name": "idapyswitch.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "idat.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "lsadm.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "picture_decoder.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "uninstall.exe",
+            "Type": ".exe",
+            "Product": "IDA Professional 9.3",
+            "Version": "9.3"
+          },
+          {
+            "Name": "upg32.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "IDA 9.4",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "hv.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ida.exe",
+            "Type": ".exe",
+            "Product": "The Interactive Disassembler",
+            "Version": "9.4.260915.1d72b8c0"
+          },
+          {
+            "Name": "idapyswitch.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "idat.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "lc.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "lsadm.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "picture_decoder.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "uninstall.exe",
+            "Type": ".exe",
+            "Product": "IDA Professional 9.4",
+            "Version": "9.4"
+          },
+          {
+            "Name": "upg32.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "ImageMagick",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "magick.exe",
+            "Type": ".exe",
+            "Product": "ImageMagick",
+            "Version": "7.1.2-29"
+          }
+        ]
+      },
+      {
+        "Name": "Inkscape",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "Run Inkscape !.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Run Inkscape and create debug trace.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Run Inkscape with GTK Inspector.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "IthoService",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "ID_Servicetool.exe",
+            "Type": ".exe",
+            "Product": "ID_Servicetool",
+            "Version": "1.0.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "jadx",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "jadx-gui-1.5.3.exe",
+            "Type": ".exe",
+            "Product": "jadx-gui",
+            "Version": "1.5.3"
+          }
+        ]
+      },
+      {
+        "Name": "KeyboardStateView",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "KeyboardStateView.exe",
+            "Type": ".exe",
+            "Product": "KeyboardStateView",
+            "Version": "1.00"
+          }
+        ]
+      },
+      {
+        "Name": "LANCommander Launcher",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "LANCommander.Launcher.exe",
+            "Type": ".exe",
+            "Product": "LANCommander.Launcher",
+            "Version": "2.1.10+fcec2dab213c54e76abc11d97012c623a05e3117"
+          }
+        ]
+      },
+      {
+        "Name": "LibreCAD",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "LibreCAD.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Uninstall.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "vc_redist.x64.exe",
+            "Type": ".exe",
+            "Product": "Microsoft Visual C++ 2015-2022 Redistributable (x64) - 14.44.35211",
+            "Version": "14.44.35211.0"
+          }
+        ]
+      },
+      {
+        "Name": "MasterPlus_v1.9.5",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "cm-blackhawk.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ffmpeg.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "MasterPlusApp.exe",
+            "Type": ".exe",
+            "Product": "MasterPlus",
+            "Version": "0.0.0.0"
+          },
+          {
+            "Name": "MPService.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "QtWebEngineProcess.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "RENEW.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "WinRing0.sys",
+            "Type": ".sys",
+            "Product": "WinRing0",
+            "Version": "1.2.0.5"
+          },
+          {
+            "Name": "WinRing0x64.sys",
+            "Type": ".sys",
+            "Product": "WinRing0",
+            "Version": "1.2.0.5"
+          }
+        ]
+      },
+      {
+        "Name": "MSKLC",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "MSKLC.exe",
+            "Type": ".exe",
+            "Product": "Microsoft® Windows® Operating System",
+            "Version": "1.4.6000.2"
+          }
+        ]
+      },
+      {
+        "Name": "MultiMonitorTool",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "MultiMonitorTool.exe",
+            "Type": ".exe",
+            "Product": "MultiMonitorTool",
+            "Version": "2.21"
+          }
+        ]
+      },
+      {
+        "Name": "nCryptAgent",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "nCryptAgent.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "nmap",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "ncat.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ndiff.exe",
+            "Type": ".exe",
+            "Product": "zenmap",
+            "Version": "7.92"
+          },
+          {
+            "Name": "nmap_performance.reg",
+            "Type": ".reg",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "nmap.exe",
+            "Type": ".exe",
+            "Product": "Nmap",
+            "Version": ""
+          },
+          {
+            "Name": "nping.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "zenmap.exe",
+            "Type": ".exe",
+            "Product": "zenmap",
+            "Version": "7.92"
+          }
+        ]
+      },
+      {
+        "Name": "NodeJS",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "install_tools.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "node.exe",
+            "Type": ".exe",
+            "Product": "Node.js",
+            "Version": "26.8.1"
+          },
+          {
+            "Name": "nodevars.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "npm.cmd",
+            "Type": ".cmd",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "npm.ps1",
+            "Type": ".ps1",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "npx.cmd",
+            "Type": ".cmd",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "npx.ps1",
+            "Type": ".ps1",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "NucleusCoop",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "EasyHook32Svc.exe",
+            "Type": ".exe",
+            "Product": "EasyHookSvc",
+            "Version": "2.7.0.0"
+          },
+          {
+            "Name": "EasyHook64Svc.exe",
+            "Type": ".exe",
+            "Product": "EasyHookSvc",
+            "Version": "2.7.0.0"
+          },
+          {
+            "Name": "EasyHookSvc.exe",
+            "Type": ".exe",
+            "Product": "EasyHookSvc",
+            "Version": "2.7.0.0"
+          },
+          {
+            "Name": "Nucleus.IJx64.exe",
+            "Type": ".exe",
+            "Product": "Nucleus.Inject",
+            "Version": "1.0.0.0"
+          },
+          {
+            "Name": "Nucleus.IJx86.exe",
+            "Type": ".exe",
+            "Product": "Nucleus.Inject",
+            "Version": "1.0.0.0"
+          },
+          {
+            "Name": "NucleusCoop.exe",
+            "Type": ".exe",
+            "Product": "NucleusCoop",
+            "Version": "2.0.0.8"
+          },
+          {
+            "Name": "ProtoInputHost.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ProtoInputIJ32.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ProtoInputIJ64.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "StartGame.exe",
+            "Type": ".exe",
+            "Product": "StartGame",
+            "Version": "1.0.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "NvidiaProfileInspector",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "nvidiaProfileInspector.exe",
+            "Type": ".exe",
+            "Product": "NVIDIA Profile Inspector",
+            "Version": "3.0.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "OBS",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "OllyDbg2",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "loaddll.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "ollydbg.exe",
+            "Type": ".exe",
+            "Product": "OllyDbg",
+            "Version": "2.1.0.4"
+          },
+          {
+            "Name": "Test.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "OpenCode",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "OpenCode.exe",
+            "Type": ".exe",
+            "Product": "OpenCode",
+            "Version": "2.1.1.0"
+          },
+          {
+            "Name": "Update.ps1",
+            "Type": ".ps1",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "OpenShot Video Editor",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "launch-win.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "openshot-qt-cli.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "openshot-qt.exe",
+            "Type": ".exe",
+            "Product": "OpenShot Video Editor",
+            "Version": "3.2.1.0"
+          }
+        ]
+      },
+      {
+        "Name": "PacketSenderPortable",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "packetsender.exe",
+            "Type": ".exe",
+            "Product": "Packet Sender",
+            "Version": "8.9.1"
+          }
+        ]
+      },
+      {
+        "Name": "Paint.NET",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "createdump.exe",
+            "Type": ".exe",
+            "Product": "Microsoft® .NET",
+            "Version": "7,0,1624,6629 @Commit: 567edafe6106e6b769c64f6a2ed876190baa642a"
+          },
+          {
+            "Name": "ilasm.exe",
+            "Type": ".exe",
+            "Product": "Microsoft® .NET",
+            "Version": "7,0,22,51805 @Commit: d099f075e45d2aa6007a22b71b45a08758559f80"
+          },
+          {
+            "Name": "ildasm.exe",
+            "Type": ".exe",
+            "Product": "Microsoft® .NET",
+            "Version": "7,0,22,51805 @Commit: d099f075e45d2aa6007a22b71b45a08758559f80"
+          },
+          {
+            "Name": "paintdotnet.exe",
+            "Type": ".exe",
+            "Product": "paint.net",
+            "Version": "5.13.8830.42291"
+          }
+        ]
+      },
+      {
+        "Name": "PCSX2",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "pcsx2-qtx64-avx2.exe",
+            "Type": ".exe",
+            "Product": "PCSX2",
+            "Version": "1.7.3264.0"
+          },
+          {
+            "Name": "updater.exe",
+            "Type": ".exe",
+            "Product": "PCSX2 Update Installer",
+            "Version": "2.0"
+          }
+        ]
+      },
+      {
+        "Name": "PHP",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "deplister.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "phar.phar.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "php-cgi.exe",
+            "Type": ".exe",
+            "Product": "PHP",
+            "Version": "8.3.7"
+          },
+          {
+            "Name": "php-win.exe",
+            "Type": ".exe",
+            "Product": "PHP",
+            "Version": "8.3.7"
+          },
+          {
+            "Name": "php.exe",
+            "Type": ".exe",
+            "Product": "PHP",
+            "Version": "8.3.7"
+          },
+          {
+            "Name": "phpdbg.exe",
+            "Type": ".exe",
+            "Product": "PHP",
+            "Version": "8.3.7"
+          }
+        ]
+      },
+      {
+        "Name": "PlantUML",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "ProcessHacker",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "Python",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "qalculate",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "gdbus.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "gnuplot.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "qalc.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "qalculate-gtk.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "qalculate-qt.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "qbittorrent",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "qbittorrent.exe",
+            "Type": ".exe",
+            "Product": "qBittorrent",
+            "Version": "v4.6.4"
+          }
+        ]
+      },
+      {
+        "Name": "qtox",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "qtox.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "Raspberry Pi Imager",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "rpi-imager-callback-relay.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "rpi-imager-cli.cmd",
+            "Type": ".cmd",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "rpi-imager.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": "v2.0.12"
+          },
+          {
+            "Name": "rpiboot-winusb.inf",
+            "Type": ".inf",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "Reaper733",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "reaper.exe",
+            "Type": ".exe",
+            "Product": "REAPER",
+            "Version": "7.54"
+          }
+        ]
+      },
+      {
+        "Name": "ReCaf",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "RegFromApp",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "RegFromApp-x64.exe",
+            "Type": ".exe",
+            "Product": "RegFromApp",
+            "Version": "1.33"
+          },
+          {
+            "Name": "RegFromApp-x86.exe",
+            "Type": ".exe",
+            "Product": "RegFromApp",
+            "Version": "1.33"
+          }
+        ]
+      },
+      {
+        "Name": "RegistryChangesView",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "RegFromApp-x64.exe",
+            "Type": ".exe",
+            "Product": "RegFromApp",
+            "Version": "1.33"
+          },
+          {
+            "Name": "RegFromApp-x86.exe",
+            "Type": ".exe",
+            "Product": "RegFromApp",
+            "Version": "1.33"
+          },
+          {
+            "Name": "RegistryChangesView.exe",
+            "Type": ".exe",
+            "Product": "RegistryChangesView",
+            "Version": "1.29"
+          }
+        ]
+      },
+      {
+        "Name": "Reolink",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "Reolink.exe",
+            "Type": ".exe",
+            "Product": "Reolink",
+            "Version": "8.17.6.0"
+          }
+        ]
+      },
+      {
+        "Name": "Resource Hacker",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "ResourceHacker.exe",
+            "Type": ".exe",
+            "Product": "ResourceHacker",
+            "Version": "5.0.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "RetroArch-Win64",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "retroarch.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "reXact-fps",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "reXact-fps.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "Rufus",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "rufus-4.15p.exe",
+            "Type": ".exe",
+            "Product": "Rufus",
+            "Version": "4.15.2396"
+          }
+        ]
+      },
+      {
+        "Name": "RunAsTool",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "RunAsTool_x64.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": ""
+          },
+          {
+            "Name": "RunAsTool.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": ""
+          }
+        ]
+      },
+      {
+        "Name": "Sandboxie-Plus",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "ImBox.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "imdisk_install.bat",
+            "Type": ".bat",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "KmdUtil.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "MiniDump.exe",
+            "Type": ".exe",
+            "Product": "Xanasoft Crash Dump Utility",
+            "Version": "1.0.0.0"
+          },
+          {
+            "Name": "SandboxieBITS.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "SandboxieCrypto.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "SandboxieDcomLaunch.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "SandboxieRpcSs.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "SandboxieWUAU.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "SandMan.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie-Plus",
+            "Version": "1.18.8"
+          },
+          {
+            "Name": "SbieCtrl.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "SbieDrv.sys",
+            "Type": ".sys",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "SbieIni.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "SbieSvc.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "Start.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie",
+            "Version": "5.73.8"
+          },
+          {
+            "Name": "unins000.exe",
+            "Type": ".exe",
+            "Product": "Sandboxie-Plus                                              ",
+            "Version": "1.18.8                                            "
+          },
+          {
+            "Name": "UpdUtil.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "ShareX",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "createdump.exe",
+            "Type": ".exe",
+            "Product": "Microsoft® .NET",
+            "Version": "10,0,1426,52326 @Commit: 0427b9abbead3fa64c6655eb4290c537397131fa"
+          },
+          {
+            "Name": "ffmpeg.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Recorder-devices-setup.exe",
+            "Type": ".exe",
+            "Product": "Recorder Devices for ShareX                                 ",
+            "Version": "0.12.10                                           "
+          },
+          {
+            "Name": "ShareX_NativeMessagingHost.exe",
+            "Type": ".exe",
+            "Product": "ShareX",
+            "Version": "22.4.0"
+          },
+          {
+            "Name": "ShareX.exe",
+            "Type": ".exe",
+            "Product": "ShareX",
+            "Version": "22.4.0"
+          }
+        ]
+      },
+      {
+        "Name": "SharpKeys",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "SharpKeys.exe",
+            "Type": ".exe",
+            "Product": "SharpKeys",
+            "Version": "3.5.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "ShellExtensionManager",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "shexview.exe",
+            "Type": ".exe",
+            "Product": "ShellExView",
+            "Version": "1.86"
+          }
+        ]
+      },
+      {
+        "Name": "ShellMenuView",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "shmnview.exe",
+            "Type": ".exe",
+            "Product": "ShellMenuView",
+            "Version": "1.21"
+          },
+          {
+            "Name": "Ultimate Windows Context Menu Customizer.exe",
+            "Type": ".exe",
+            "Product": "Ultimate Windows Context Menu Customizer",
+            "Version": "1.0.0.0"
+          }
+        ]
+      },
+      {
+        "Name": "ShellNewHandler",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "ShellNewHandler.exe",
+            "Type": ".exe",
+            "Product": "ShellNewHandler Gui",
+            "Version": "1.1.2.0"
+          }
+        ]
+      },
+      {
+        "Name": "SmartMonTools",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "SoundVolumeView",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "SoundVolumeView.exe",
+            "Type": ".exe",
+            "Product": "SoundVolumeView",
+            "Version": "2.43"
+          }
+        ]
+      },
+      {
+        "Name": "speedcrunch-0.12-win32",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "speedcrunch.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": ""
+          }
+        ]
+      },
+      {
+        "Name": "StealthEngine",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "ceregreset.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "DotNetDataCollector32.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "DotNetDataCollector64.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "gtutorial-i386.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "gtutorial-x86_64.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Kernelmoduleunloader.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "stealthengine-x86_64.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": "7.6"
+          },
+          {
+            "Name": "windowsrepair.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "Steamcmd",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "steamcmd.exe",
+            "Type": ".exe",
+            "Product": "Steam",
+            "Version": "01.00.00.02"
+          },
+          {
+            "Name": "steamerrorreporter.exe",
+            "Type": ".exe",
+            "Product": "Steam",
+            "Version": "03.00.00.01"
+          }
+        ]
+      },
+      {
+        "Name": "STM32 ST-LINK Utility v4.6.0",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "Sweet Home 3D",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "SweetHome3D.exe",
+            "Type": ".exe",
+            "Product": "Sweet Home 3D",
+            "Version": "7.5"
+          },
+          {
+            "Name": "unins000.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": ""
+          }
+        ]
+      },
+      {
+        "Name": "TClock",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": ".reset_portable.cmd",
+            "Type": ".cmd",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "Clock.exe",
+            "Type": ".exe",
+            "Product": "T-Clock Redux",
+            "Version": "2.4rc4 #492"
+          },
+          {
+            "Name": "Clock64.exe",
+            "Type": ".exe",
+            "Product": "T-Clock Redux",
+            "Version": "2.4rc4 #492"
+          }
+        ]
+      },
+      {
+        "Name": "TedNPad",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "TedNPad.exe",
+            "Type": ".exe",
+            "Product": "TED Notepad",
+            "Version": "6.4.2"
+          }
+        ]
+      },
+      {
+        "Name": "teraterm",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "cyglaunch.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "cygterm.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "keycode.exe",
+            "Type": ".exe",
+            "Product": "Tera Term",
+            "Version": "5, 6, 2, 0"
+          },
+          {
+            "Name": "ttermpro.exe",
+            "Type": ".exe",
+            "Product": "Tera Term",
+            "Version": "5.6.2 12c8658"
+          },
+          {
+            "Name": "ttpmacro.exe",
+            "Type": ".exe",
+            "Product": "Tera Term",
+            "Version": "5.6.2 12c8658"
+          },
+          {
+            "Name": "ttpmenu.exe",
+            "Type": ".exe",
+            "Product": "TeraTerm Menu",
+            "Version": "1.23 12c8658"
+          }
+        ]
+      },
+      {
+        "Name": "TestDisk",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "fidentify_win.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "photorec_win.exe",
+            "Type": ".exe",
+            "Product": "PhotoRec",
+            "Version": "7.2"
+          },
+          {
+            "Name": "qphotorec_win.exe",
+            "Type": ".exe",
+            "Product": "PhotoRec",
+            "Version": "7.2"
+          },
+          {
+            "Name": "testdisk_win.exe",
+            "Type": ".exe",
+            "Product": "TestDisk",
+            "Version": "7.2"
+          }
+        ]
+      },
+      {
+        "Name": "Tor",
+        "Directory": true,
+        "TopLevelFiles": []
+      },
+      {
+        "Name": "TreeSize",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "TreeSizeFree.exe",
+            "Type": ".exe",
+            "Product": "TreeSize Free",
+            "Version": "4.0.3"
+          }
+        ]
+      },
+      {
+        "Name": "Ultimaker Cura",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "CuraEngine.exe",
+            "Type": ".exe",
+            "Product": "CuraEngine",
+            "Version": "1.0"
+          },
+          {
+            "Name": "UltiMaker-Cura.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "UnityAssetStudio",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "AssetStudioGUI.exe",
+            "Type": ".exe",
+            "Product": "AssetStudioGUI",
+            "Version": "0.16.47"
+          }
+        ]
+      },
+      {
+        "Name": "Universal Extractor",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "UniExtract.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": "3.3.14.5"
+          },
+          {
+            "Name": "UniExtractUpdater_NoAdmin.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": "3.3.14.1"
+          },
+          {
+            "Name": "UniExtractUpdater.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": "3.3.14.1"
+          },
+          {
+            "Name": "unins000.exe",
+            "Type": ".exe",
+            "Product": "",
+            "Version": ""
+          }
+        ]
+      },
+      {
+        "Name": "USBDeview",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "USBDeview.exe",
+            "Type": ".exe",
+            "Product": "USBDeview",
+            "Version": "3.06"
+          }
+        ]
+      },
+      {
+        "Name": "UsbMonitor",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "EnableDisplay - Copy.ps1",
+            "Type": ".ps1",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "EnableDisplay_.ps1",
+            "Type": ".ps1",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "EnableDisplay_2.ps1",
+            "Type": ".ps1",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "EnableDisplay.ps1",
+            "Type": ".ps1",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "MultiMonitorTool.exe",
+            "Type": ".exe",
+            "Product": "MultiMonitorTool",
+            "Version": "2.21"
+          },
+          {
+            "Name": "NVApiSwitcher.exe",
+            "Type": ".exe",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "UsbMonitor.exe",
+            "Type": ".exe",
+            "Product": "UsbMonitor",
+            "Version": "1.0.0+9d7acf79cc8289bac56052fc6ae10b3f69e2998e"
+          }
+        ]
+      },
+      {
+        "Name": "USBTreeView",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "UsbTreeView.exe",
+            "Type": ".exe",
+            "Product": "UsbTreeView",
+            "Version": "3,8,1,0"
+          }
+        ]
+      },
+      {
+        "Name": "VB-Cable",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "vbaudio_cable_2003.sys",
+            "Type": ".sys",
+            "Product": "Windows (R) Win 7 DDK driver",
+            "Version": "6.1.7600.16385"
+          },
+          {
+            "Name": "vbaudio_cable_vista.sys",
+            "Type": ".sys",
+            "Product": "Windows (R) Win 7 DDK driver",
+            "Version": "6.1.7600.16385"
+          },
+          {
+            "Name": "vbaudio_cable_win7.sys",
+            "Type": ".sys",
+            "Product": "Windows (R) Win 7 DDK driver",
+            "Version": "6.1.7600.16385"
+          },
+          {
+            "Name": "vbaudio_cable_xp.sys",
+            "Type": ".sys",
+            "Product": "Windows (R) Win 7 DDK driver",
+            "Version": "6.1.7600.16385"
+          },
+          {
+            "Name": "vbaudio_cable64_2003.sys",
+            "Type": ".sys",
+            "Product": "Windows (R) Win 7 DDK driver",
+            "Version": "6.1.7600.16385"
+          },
+          {
+            "Name": "vbaudio_cable64_vista.sys",
+            "Type": ".sys",
+            "Product": "Windows (R) Win 7 DDK driver",
+            "Version": "6.1.7600.16385"
+          },
+          {
+            "Name": "vbaudio_cable64_win10.sys",
+            "Type": ".sys",
+            "Product": "Windows (R) Win 7 DDK driver",
+            "Version": "10.0.10011.16384"
+          },
+          {
+            "Name": "vbaudio_cable64_win7.sys",
+            "Type": ".sys",
+            "Product": "Windows (R) Win 7 DDK driver",
+            "Version": "6.1.7600.16385"
+          },
+          {
+            "Name": "vbaudio_cable64arm_win10.sys",
+            "Type": ".sys",
+            "Product": "Windows (R) Win 7 DDK driver",
+            "Version": "10.0.10011.16384"
+          },
+          {
+            "Name": "VBCABLE_ControlPanel.exe",
+            "Type": ".exe",
+            "Product": "VBCABLE_ControlPanel",
+            "Version": "3, 3, 1, 7"
+          },
+          {
+            "Name": "VBCABLE_Setup_x64.exe",
+            "Type": ".exe",
+            "Product": "VBCABLE_Setup",
+            "Version": "2, 1, 5, 8"
+          },
+          {
+            "Name": "VBCABLE_Setup.exe",
+            "Type": ".exe",
+            "Product": "VBCABLE_Setup",
+            "Version": "2, 1, 5, 7"
+          },
+          {
+            "Name": "vbMmeCable_2003.inf",
+            "Type": ".inf",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "vbMmeCable_vista.inf",
+            "Type": ".inf",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "vbMmeCable_win7.inf",
+            "Type": ".inf",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "vbMmeCable_xp.inf",
+            "Type": ".inf",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "vbMmeCable64_2003.inf",
+            "Type": ".inf",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "vbMmeCable64_vista.inf",
+            "Type": ".inf",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "vbMmeCable64_win10.inf",
+            "Type": ".inf",
+            "Product": null,
+            "Version": null
+          },
+          {
+            "Name": "vbMmeCable64_win7.inf",
+            "Type": ".inf",
+            "Product": null,
+            "Version": null
+          }
+        ]
+      },
+      {
+        "Name": "VLC",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "vlc-cache-gen.exe",
+            "Type": ".exe",
+            "Product": "VLC media player",
+            "Version": "3,0,18,0"
+          },
+          {
+            "Name": "vlc.exe",
+            "Type": ".exe",
+            "Product": "VLC media player",
+            "Version": "3,0,18,0"
+          }
+        ]
+      },
+      {
+        "Name": "WifiChannelMonitor",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "WifiChannelMonitor.exe",
+            "Type": ".exe",
+            "Product": "WifiChannelMonitor",
+            "Version": "1.70"
+          }
+        ]
+      },
+      {
+        "Name": "WinMerge-2.16.38-Setup",
+        "Directory": true,
+        "TopLevelFiles": [
+          {
+            "Name": "WinMergeU.exe",
+            "Type": ".exe",
+            "Product": "WinMerge",
+            "Version": "2.16.38.0"
+          }
+        ]
+      },
+      {
+        "Name": "FolderChangesView.exe",
+        "Directory": false,
+        "TopLevelFiles": [
+          {
+            "Name": "FolderChangesView.exe",
+            "Type": ".exe",
+            "Product": "FolderChangesView",
+            "Version": "2.32"
+          }
+        ]
+      },
+      {
+        "Name": "incontrol.exe",
+        "Directory": false,
+        "TopLevelFiles": [
+          {
+            "Name": "incontrol.exe",
+            "Type": ".exe",
+            "Product": "InControl, by Steve Gibson",
+            "Version": "1.0.8082.2"
+          }
+        ]
+      }
+    ],
+    "Path": [
+      {
+        "Scope": "HKLM",
+        "Position": 6,
+        "Entry": "C:\\Programs\\CustomSystem32",
+        "Exists": true
+      },
+      {
+        "Scope": "HKLM",
+        "Position": 11,
+        "Entry": "C:\\Programs\\CMake\\bin",
+        "Exists": true
+      },
+      {
+        "Scope": "HKLM",
+        "Position": 14,
+        "Entry": "C:\\Programs\\SmartMonTools\\bin64",
+        "Exists": true
+      },
+      {
+        "Scope": "HKLM",
+        "Position": 22,
+        "Entry": "C:\\Programs\\Graphviz-15.0.0-win64\\bin",
+        "Exists": true
+      },
+      {
+        "Scope": "HKLM",
+        "Position": 23,
+        "Entry": "C:\\Programs\\ImageMagick",
+        "Exists": true
+      },
+      {
+        "Scope": "HKLM",
+        "Position": 24,
+        "Entry": "C:\\Programs\\NodeJS\\",
+        "Exists": true
+      },
+      {
+        "Scope": "HKLM",
+        "Position": 29,
+        "Entry": "C:\\Programs\\Python\\Python314",
+        "Exists": true
+      },
+      {
+        "Scope": "HKLM",
+        "Position": 30,
+        "Entry": "C:\\Programs\\Python\\Python314\\Scripts",
+        "Exists": true
+      },
+      {
+        "Scope": "HKCU",
+        "Position": 3,
+        "Entry": "C:\\Programs\\Python\\Python314",
+        "Exists": true
+      },
+      {
+        "Scope": "HKCU",
+        "Position": 4,
+        "Entry": "C:\\Programs\\Python\\Python314\\Scripts",
+        "Exists": true
+      },
+      {
+        "Scope": "HKCU",
+        "Position": 8,
+        "Entry": "C:\\Programs\\Fiddler",
+        "Exists": true
+      },
+      {
+        "Scope": "HKCU",
+        "Position": 9,
+        "Entry": "C:\\Programs\\LLVM\\21.1.8\\bin",
+        "Exists": false
+      },
+      {
+        "Scope": "HKCU",
+        "Position": 11,
+        "Entry": "C:\\Programs\\Steamcmd\\",
+        "Exists": true
+      },
+      {
+        "Scope": "HKCU",
+        "Position": 12,
+        "Entry": "C:\\Programs\\apache-maven\\bin\\",
+        "Exists": true
+      },
+      {
+        "Scope": "HKCU",
+        "Position": 13,
+        "Entry": "C:\\Programs\\OpenCode\\",
+        "Exists": true
+      },
+      {
+        "Scope": "HKCU",
+        "Position": 14,
+        "Entry": "C:\\Programs\\OpenCode\\resources\\",
+        "Exists": true
+      }
+    ],
+    "Installed": [
+      {
+        "Name": "Recorder Devices for ShareX 0.12.10",
+        "Version": "0.12.10",
+        "Scope": "HKLM",
+        "ProgramRoot": true
+      },
+      {
+        "Name": "Sandboxie-Plus v1.18.8",
+        "Version": "1.18.8",
+        "Scope": "HKLM",
+        "ProgramRoot": true
+      },
+      {
+        "Name": "VBCABLE, The Virtual Audio Cable",
+        "Version": null,
+        "Scope": "HKLM",
+        "ProgramRoot": false
+      },
+      {
+        "Name": "HidHide",
+        "Version": "1.5.230",
+        "Scope": "HKLM",
+        "ProgramRoot": true
+      },
+      {
+        "Name": "OpenShot Video Editor version 2.6.1",
+        "Version": "2.6.1",
+        "Scope": "HKLM",
+        "ProgramRoot": true
+      },
+      {
+        "Name": "CMake",
+        "Version": "4.2.1",
+        "Scope": "HKLM",
+        "ProgramRoot": true
+      },
+      {
+        "Name": "Npcap",
+        "Version": "1.88",
+        "Scope": "HKLM",
+        "ProgramRoot": false
+      },
+      {
+        "Name": "Progress Telerik Fiddler Classic",
+        "Version": "5.0.20262.6151",
+        "Scope": "HKCU",
+        "ProgramRoot": true
+      }
+    ],
+    "Processes": [
+      {
+        "Process": "ChatGPT",
+        "Executable": "C:\\Programs\\CodexApp\\ChatGPT.exe"
+      },
+      {
+        "Process": "codex-code-mode-host",
+        "Executable": "C:\\Programs\\CodexApp\\resources\\codex-code-mode-host.exe"
+      },
+      {
+        "Process": "codex",
+        "Executable": "C:\\Programs\\CodexApp\\resources\\codex.exe"
+      },
+      {
+        "Process": "node_repl",
+        "Executable": "C:\\Programs\\CodexApp\\resources\\cua_node\\bin\\node_repl.exe"
+      },
+      {
+        "Process": "node",
+        "Executable": "C:\\Programs\\CodexApp\\resources\\cua_node\\bin\\node.exe"
+      },
+      {
+        "Process": "Color_Sustainer",
+        "Executable": "C:\\Programs\\Color Profile Keeper\\Color_Sustainer.exe"
+      },
+      {
+        "Process": "Dorion",
+        "Executable": "C:\\Programs\\Dorion\\Dorion.exe"
+      },
+      {
+        "Process": "python",
+        "Executable": "C:\\Programs\\Python\\Python314\\python.exe"
+      },
+      {
+        "Process": "uv",
+        "Executable": "C:\\Programs\\Python\\Python314\\Scripts\\uv.exe"
+      },
+      {
+        "Process": "qalculate-qt",
+        "Executable": "C:\\Programs\\qalculate\\qalculate-qt.exe"
+      },
+      {
+        "Process": "Clock64",
+        "Executable": "C:\\Programs\\TClock\\clock64.exe"
+      }
+    ],
+    "Services": [
+      {
+        "Name": "cpuz150",
+        "Image": "cpuz150_x64.sys",
+        "Start": 3,
+        "Type": 1,
+        "State": "Stopped",
+        "DirectProgramPath": false
+      },
+      {
+        "Name": "cpuz159",
+        "Image": "cpuz159_x64.sys",
+        "Start": 3,
+        "Type": 1,
+        "State": "Stopped",
+        "DirectProgramPath": false
+      },
+      {
+        "Name": "GPUZ-v2",
+        "Image": "GPUZ-v2.sys",
+        "Start": 3,
+        "Type": 1,
+        "State": "Stopped",
+        "DirectProgramPath": false
+      },
+      {
+        "Name": "HidHide",
+        "Image": "HidHide.sys",
+        "Start": 3,
+        "Type": 1,
+        "State": "Running",
+        "DirectProgramPath": false
+      },
+      {
+        "Name": "HidHideWatchdog.exe",
+        "Image": "C:\\Programs\\HidHide\\x64\\HidHideWatchdog.exe",
+        "Start": 2,
+        "Type": 16,
+        "State": "Running",
+        "DirectProgramPath": true
+      },
+      {
+        "Name": "npcap",
+        "Image": "npcap.sys",
+        "Start": 1,
+        "Type": 1,
+        "State": "Running",
+        "DirectProgramPath": false
+      },
+      {
+        "Name": "npcap_wifi",
+        "Image": "npcap.sys",
+        "Start": 4,
+        "Type": 1,
+        "State": "Stopped",
+        "DirectProgramPath": false
+      },
+      {
+        "Name": "RTCore64",
+        "Image": "RTCore64.sys",
+        "Start": 3,
+        "Type": 1,
+        "State": "Running",
+        "DirectProgramPath": false
+      },
+      {
+        "Name": "SbieDrv",
+        "Image": "C:\\Programs\\Sandboxie-Plus\\SbieDrv.sys",
+        "Start": 3,
+        "Type": 1,
+        "State": "Running",
+        "DirectProgramPath": true
+      },
+      {
+        "Name": "SbieSvc",
+        "Image": "C:\\Programs\\Sandboxie-Plus\\SbieSvc.exe",
+        "Start": 2,
+        "Type": 16,
+        "State": "Running",
+        "DirectProgramPath": true
+      },
+      {
+        "Name": "UsbMonitorService",
+        "Image": "C:\\Programs\\UsbMonitor\\UsbMonitor.exe",
+        "Start": 2,
+        "Type": 16,
+        "State": "Running",
+        "DirectProgramPath": true
+      },
+      {
+        "Name": "VBAudioVACMME",
+        "Image": "vbaudio_cable64_win10.sys",
+        "Start": 3,
+        "Type": 1,
+        "State": "Running",
+        "DirectProgramPath": false
+      },
+      {
+        "Name": "ViGEmBus",
+        "Image": "ViGEmBus.sys",
+        "Start": 1,
+        "Type": 1,
+        "State": "Running",
+        "DirectProgramPath": false
+      }
+    ],
+    "DriverPackages": [
+      {
+        "Published Name": "oem2.inf",
+        "Original Name": "hidhide.inf",
+        "Provider Name": "Nefarius Software Solutions e.U.",
+        "Class Name": "System devices",
+        "Driver Version": "10/31/2023 1.4.181.0",
+        "Signer Name": "Microsoft Windows Hardware Compatibility Publisher"
+      },
+      {
+        "Published Name": "oem39.inf",
+        "Original Name": "stlink_dbg_winusb.inf",
+        "Provider Name": "STMicroelectronics",
+        "Class Name": "Universal Serial Bus devices",
+        "Driver Version": "01/21/2013 1.1.0.0",
+        "Signer Name": "STMicroelectronics"
+      },
+      {
+        "Published Name": "oem61.inf",
+        "Original Name": "vigembus.inf",
+        "Provider Name": "Nefarius Software Solutions e.U.",
+        "Class Name": "System devices",
+        "Driver Version": "12/14/2020 1.17.333.0",
+        "Signer Name": "Microsoft Windows Hardware Compatibility Publisher"
+      },
+      {
+        "Published Name": "oem9.inf",
+        "Original Name": "npcap.inf",
+        "Provider Name": "Nmap Project",
+        "Class Name": "Network Service",
+        "Driver Version": "05/04/2026 13.1.48.58",
+        "Signer Name": "Microsoft Windows Hardware Compatibility Publisher"
+      },
+      {
+        "Published Name": "oem26.inf",
+        "Original Name": "vbmmecable64_win10.inf",
+        "Provider Name": "VB-Audio Software",
+        "Class Name": "Sound, video and game controllers",
+        "Driver Version": "10/07/2024 3.3.1.7",
+        "Signer Name": "Microsoft Windows Hardware Compatibility Publisher"
+      }
+    ],
+    "PnPDevices": [
+      {
+        "FriendlyName": "CABLE Input (VB-Audio Virtual Cable)",
+        "Class": "AudioEndpoint",
+        "Status": "OK",
+        "Present": true
+      },
+      {
+        "FriendlyName": "CABLE Output (VB-Audio Virtual Cable)",
+        "Class": "AudioEndpoint",
+        "Status": "OK",
+        "Present": true
+      },
+      {
+        "FriendlyName": "Nefarius HidHide Device",
+        "Class": "System",
+        "Status": "OK",
+        "Present": true
+      },
+      {
+        "FriendlyName": "VB-Audio Virtual Cable",
+        "Class": "MEDIA",
+        "Status": "OK",
+        "Present": true
+      }
+    ],
+    "DeviceFilters": [
+      {
+        "Class": "XboxComposite",
+        "Kind": "UpperFilters",
+        "Filters": [
+          "HidHide"
+        ]
+      },
+      {
+        "Class": "HIDClass",
+        "Kind": "UpperFilters",
+        "Filters": [
+          "HidHide"
+        ]
+      },
+      {
+        "Class": "XnaComposite",
+        "Kind": "UpperFilters",
+        "Filters": [
+          "HidHide"
+        ]
+      }
+    ],
+    "ServiceEvents": [
+      {
+        "Time": "2026-11-30T22:09:38",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-27T23:08:00",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-27T23:06:00",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-26T23:01:52",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-26T22:25:05",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-26T22:10:12",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-26T21:36:09",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-25T23:27:52",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-25T23:23:50",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-25T23:03:37",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-21T00:38:36",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-14T23:49:57",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-13T16:25:35",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-08T20:35:56",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-08T20:12:12",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-11-07T23:19:11",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-10-20T20:23:26",
+        "Service": "Sandboxie Service",
+        "Image": "C:\\Programs\\Sandboxie-Plus\\SbieSvc.exe"
+      },
+      {
+        "Time": "2026-10-20T20:23:26",
+        "Service": "SbieDrv",
+        "Image": "C:\\Programs\\Sandboxie-Plus\\SbieDrv.sys"
+      },
+      {
+        "Time": "2026-10-18T20:40:38",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-06-25T22:46:27",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-06-18T22:20:14",
+        "Service": "Npcap Packet Driver (NPCAP) (Wi-Fi)",
+        "Image": "npcap.sys"
+      },
+      {
+        "Time": "2026-06-18T22:20:14",
+        "Service": "Npcap Packet Driver (NPCAP)",
+        "Image": "npcap.sys"
+      },
+      {
+        "Time": "2026-05-29T23:04:35",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-05-09T13:39:37",
+        "Service": "GPU-Z-v3",
+        "Image": "GPU-Z-v3.sys"
+      },
+      {
+        "Time": "2026-05-09T13:37:22",
+        "Service": "cpuz162",
+        "Image": null
+      },
+      {
+        "Time": "2026-04-05T19:50:08",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-04-02T19:56:02",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-03-31T23:19:28",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-03-29T12:23:00",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-03-12T22:46:35",
+        "Service": "RTCore64",
+        "Image": "RTCore64.sys"
+      },
+      {
+        "Time": "2026-03-11T19:56:55",
+        "Service": "Sandboxie Service",
+        "Image": "C:\\Programs\\Sandboxie-Plus\\SbieSvc.exe"
+      },
+      {
+        "Time": "2026-03-11T19:56:55",
+        "Service": "SbieDrv",
+        "Image": "C:\\Programs\\Sandboxie-Plus\\SbieDrv.sys"
+      }
+    ],
+    "SetupApiHistory": [
+      {
+        "Time": "2026/11/30 20:07:59",
+        "Operation": "Install Driver Updates",
+        "Package": [
+          "vbmmecable64_win10.inf"
+        ],
+        "Exit": "SUCCESS (REBOOT_REQUIRED)"
+      }
+    ],
+    "RunEntries": [
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "Name": "Color Sustainer",
+        "Image": "C:\\Programs\\Color Profile Keeper\\Color_Sustainer.exe"
+      },
+      {
+        "Path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "Name": "nefarius_HidHide_Updater",
+        "Image": "C:\\Programs\\HidHide\\x64\\nefarius_HidHide_Updater.exe"
+      },
+      {
+        "Path": "Startup",
+        "Name": "T-Clock Redux x64.lnk",
+        "Image": "C:\\Programs\\TClock\\clock64.exe"
+      }
+    ],
+    "Tasks": [
+      {
+        "Task": "\\nefarius_HidHide_Updater",
+        "Enabled": true,
+        "Image": "C:\\Programs\\HidHide\\x64\\nefarius_HidHide_Updater.exe",
+        "ProgramArguments": []
+      }
+    ],
+    "ShellVerbs": [
+      {
+        "Scope": "HKLM",
+        "Class": ".lnk",
+        "Verb": "ShellNew",
+        "Image": null,
+        "Markers": []
+      },
+      {
+        "Scope": "HKLM",
+        "Class": ".txt",
+        "Verb": "ShellNew",
+        "Image": null,
+        "Markers": []
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "CABFolder",
+        "Verb": "find",
+        "Image": "Explorer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "CompressedFolder",
+        "Verb": "find",
+        "Image": "Explorer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Verb": "AnyCode",
+        "Image": "VSLauncher.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Verb": "cmd",
+        "Image": "cmd.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Verb": "cmd2",
+        "Image": "cmd.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Verb": "find",
+        "Image": "Explorer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Verb": "OpenCmdHereAsAdmin",
+        "Image": "b cmd.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Verb": "Powershell",
+        "Image": "powershell.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory\\Background",
+        "Verb": "cmd",
+        "Image": "cmd.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory\\Background",
+        "Verb": "cmd2",
+        "Image": "cmd.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory\\Background",
+        "Verb": "OpenCmdHereAsAdmin",
+        "Image": "b cmd.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory\\Background",
+        "Verb": "Powershell",
+        "Image": "powershell.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Verb": "cmd",
+        "Image": "cmd.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Verb": "cmd2",
+        "Image": "cmd.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Verb": "find",
+        "Image": "Explorer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Verb": "OpenCmdHereAsAdmin",
+        "Image": "b cmd.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Verb": "Powershell",
+        "Image": "powershell.exe",
+        "Markers": [
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Folder",
+        "Verb": "ShellNew",
+        "Image": null,
+        "Markers": []
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "IE.AssocFile.URL",
+        "Verb": "Open",
+        "Image": "rundll32.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "InternetShortcut",
+        "Verb": "Open",
+        "Image": "rundll32.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "OpenShotProject",
+        "Verb": "open",
+        "Image": "C:\\Programs\\OpenShot Video Editor\\openshot-qt.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "SystemFileAssociations\\image",
+        "Verb": "edit",
+        "Image": "mspaint.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "SystemFileAssociations\\text",
+        "Verb": "edit",
+        "Image": "NOTEPAD.EXE",
+        "Markers": []
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP.DVR-MSFile",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP.WTVFile",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.3G2",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.3GP",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.ADTS",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.AIFF",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.ASF",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.ASX",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.AU",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.AVI",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.FLAC",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.M2TS",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.M3U",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.M4A",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.MIDI",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.MK3D",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.MKA",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.MKV",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.MOV",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.MP3",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.MP4",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.MPEG",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.TTS",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.WAV",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.WAX",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.wma",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.WMV",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.WPL",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "WMP11.AssocFile.WVX",
+        "Verb": "open",
+        "Image": "wmplayer.exe",
+        "Markers": [
+          "LegacyDisable"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Word.Backup.8",
+        "Verb": "OnenotePrintto",
+        "Image": "WINWORD.EXE",
+        "Markers": [
+          "LegacyDisable",
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Word.Document.12",
+        "Verb": "OnenotePrintto",
+        "Image": "WINWORD.EXE",
+        "Markers": [
+          "LegacyDisable",
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Word.Document.8",
+        "Verb": "OnenotePrintto",
+        "Image": "WINWORD.EXE",
+        "Markers": [
+          "LegacyDisable",
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Word.DocumentMacroEnabled.12",
+        "Verb": "OnenotePrintto",
+        "Image": "WINWORD.EXE",
+        "Markers": [
+          "LegacyDisable",
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Word.OpenDocumentText.12",
+        "Verb": "OnenotePrintto",
+        "Image": "WINWORD.EXE",
+        "Markers": [
+          "LegacyDisable",
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Word.RTF.8",
+        "Verb": "OnenotePrintto",
+        "Image": "WINWORD.EXE",
+        "Markers": [
+          "LegacyDisable",
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Word.Template.12",
+        "Verb": "OnenotePrintto",
+        "Image": "WINWORD.EXE",
+        "Markers": [
+          "LegacyDisable",
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Word.Template.8",
+        "Verb": "OnenotePrintto",
+        "Image": "WINWORD.EXE",
+        "Markers": [
+          "LegacyDisable",
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Word.TemplateMacroEnabled.12",
+        "Verb": "OnenotePrintto",
+        "Image": "WINWORD.EXE",
+        "Markers": [
+          "LegacyDisable",
+          "Extended"
+        ]
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "*",
+        "Verb": "uniextract_sub",
+        "Image": "C:\\Programs\\Universal Extractor\\UniExtract.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "ahk_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "asc_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "Audacity",
+        "Verb": "open",
+        "Image": "C:\\Programs\\Audacity\\Audacity.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "audacity.Url.Audacity.4",
+        "Verb": "open",
+        "Image": "C:\\Programs\\Audacity\\bin\\Audacity4.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "board_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "cfg_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "cmake_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "conf_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "dat_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "diz_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "env_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "example_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "fbx_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\F3D\\bin\\f3d.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "FCStd_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\FreeCADPortable\\FreeCADPortable.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "Fiddler.ArchiveZip",
+        "Verb": "Open",
+        "Image": "C:\\Programs\\Fiddler\\Fiddler.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "Fiddler.ArchiveZip",
+        "Verb": "Open &in Viewer",
+        "Image": "C:\\Programs\\Fiddler\\Fiddler.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "freetube",
+        "Verb": "open",
+        "Image": "C:\\Programs\\FreeTube\\FreeTube.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "gitconfig_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "gitignore_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "gradle_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "htaccess_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "in_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "include_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "json_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "jsonc_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "key_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "kts_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "lancommander",
+        "Verb": "open",
+        "Image": "C:\\Programs\\LANCommander Launcher\\LANCommander.Launcher.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "lock_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "lua_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "magnet",
+        "Verb": "open",
+        "Image": "C:\\Programs\\qbittorrent\\qbittorrent.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "md_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "php_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "pnach_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "prefs_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "ProcMon.Logfile.1",
+        "Verb": "open",
+        "Image": "C:\\Programs\\CustomSystem32\\Sysinternals\\Procmon.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "prop_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "properties_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "py_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "rc_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "rev_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "rsc_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "rst_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "sh_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "smali_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "tdesktop.tg",
+        "Verb": "open",
+        "Image": "C:\\Programs\\Telegram\\Telegram.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "tdesktop.tonsite",
+        "Verb": "open",
+        "Image": "C:\\Programs\\Telegram\\Telegram.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "tg",
+        "Verb": "open",
+        "Image": "C:\\Programs\\Telegram\\Telegram.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "toml_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "tonsite",
+        "Verb": "open",
+        "Image": "C:\\Programs\\Telegram\\Telegram.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "trace_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "yaml_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      },
+      {
+        "Scope": "HKCU",
+        "Class": "yml_auto_file",
+        "Verb": "open",
+        "Image": "C:\\Programs\\TedNPad\\TedNPad.exe",
+        "Markers": []
+      }
+    ],
+    "ShellHandlers": [
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "7-Zip",
+        "Clsid": "{23170F69-40C1-278A-1000-000100020000}",
+        "Server": "7-zip.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "7-Zip Shell Extension"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "7-Zip",
+        "Clsid": "{23170F69-40C1-278A-1000-000100020000}",
+        "Server": "7-zip32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "7-Zip Shell Extension"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "Open With",
+        "Clsid": "{09799AFB-AD67-11d1-ABCD-00C04FC30936}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Open With Context Menu Handler"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "Open With",
+        "Clsid": "{09799AFB-AD67-11d1-ABCD-00C04FC30936}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Open With Context Menu Handler"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "Open With EncryptionMenu",
+        "Clsid": "{A470F8CF-A1E8-4f65-8335-227475AA5C46}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Encryption Context Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "Open With EncryptionMenu",
+        "Clsid": "{A470F8CF-A1E8-4f65-8335-227475AA5C46}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Encryption Context Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "Sharing",
+        "Clsid": "{f81e9010-6ea4-11ce-a7ff-00aa003ca9f6}",
+        "Server": "ntshrui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Shell extensions for sharing"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "Sharing",
+        "Clsid": "{f81e9010-6ea4-11ce-a7ff-00aa003ca9f6}",
+        "Server": "ntshrui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Shell extensions for sharing"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "{90AA3A4E-1CBA-4233-B8BB-535773D48449}",
+        "Clsid": "{90AA3A4E-1CBA-4233-B8BB-535773D48449}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Taskband Pin"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "{90AA3A4E-1CBA-4233-B8BB-535773D48449}",
+        "Clsid": "{90AA3A4E-1CBA-4233-B8BB-535773D48449}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Taskband Pin"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Clsid": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Start Menu Pin"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "*",
+        "Handler": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Clsid": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Start Menu Pin"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "AllFileSystemObjects",
+        "Handler": "CopyAsPathMenu",
+        "Clsid": "{f3d06e7c-1e45-4a26-847e-f9fcdee59be0}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Copy as Path Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "AllFileSystemObjects",
+        "Handler": "CopyAsPathMenu",
+        "Clsid": "{f3d06e7c-1e45-4a26-847e-f9fcdee59be0}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Copy as Path Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "AllFileSystemObjects",
+        "Handler": "SendTo",
+        "Clsid": "{7BA4C740-9E81-11CF-99D3-00AA004AE837}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Microsoft SendTo Service"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "AllFileSystemObjects",
+        "Handler": "SendTo",
+        "Clsid": "{7BA4C740-9E81-11CF-99D3-00AA004AE837}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Microsoft SendTo Service"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "AllFileSystemObjects",
+        "Handler": "{474C98EE-CF3D-41f5-80E3-4AAB0AB04301}",
+        "Clsid": "{474C98EE-CF3D-41f5-80E3-4AAB0AB04301}",
+        "Server": "cscui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": null
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "AllFileSystemObjects",
+        "Handler": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Clsid": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Start Menu Pin"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "AllFileSystemObjects",
+        "Handler": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Clsid": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Start Menu Pin"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Handler": "7-Zip",
+        "Clsid": "{23170F69-40C1-278A-1000-000100020000}",
+        "Server": "7-zip.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "7-Zip Shell Extension"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Handler": "7-Zip",
+        "Clsid": "{23170F69-40C1-278A-1000-000100020000}",
+        "Server": "7-zip32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "7-Zip Shell Extension"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Handler": "EncryptionMenu",
+        "Clsid": "{A470F8CF-A1E8-4f65-8335-227475AA5C46}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Encryption Context Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Handler": "EncryptionMenu",
+        "Clsid": "{A470F8CF-A1E8-4f65-8335-227475AA5C46}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Encryption Context Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Handler": "Offline Files",
+        "Clsid": "{474C98EE-CF3D-41f5-80E3-4AAB0AB04301}",
+        "Server": "cscui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": null
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Handler": "Sharing",
+        "Clsid": "{f81e9010-6ea4-11ce-a7ff-00aa003ca9f6}",
+        "Server": "ntshrui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Shell extensions for sharing"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory",
+        "Handler": "Sharing",
+        "Clsid": "{f81e9010-6ea4-11ce-a7ff-00aa003ca9f6}",
+        "Server": "ntshrui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Shell extensions for sharing"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory\\Background",
+        "Handler": "New",
+        "Clsid": "{D969A300-E7FF-11d0-A93B-00A0C90F2719}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "New Menu Handler"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory\\Background",
+        "Handler": "New",
+        "Clsid": "{D969A300-E7FF-11d0-A93B-00A0C90F2719}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "New Menu Handler"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory\\Background",
+        "Handler": "NvCplDesktopContext",
+        "Clsid": "{3D1975AF-48C6-4f8e-A182-BE0E08FA86A9}",
+        "Server": "nvshext.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "NVIDIA CPL Context Menu Extension"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory\\Background",
+        "Handler": "Sharing",
+        "Clsid": "{f81e9010-6ea4-11ce-a7ff-00aa003ca9f6}",
+        "Server": "ntshrui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Shell extensions for sharing"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Directory\\Background",
+        "Handler": "Sharing",
+        "Clsid": "{f81e9010-6ea4-11ce-a7ff-00aa003ca9f6}",
+        "Server": "ntshrui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Shell extensions for sharing"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Handler": "EnhancedStorageShell",
+        "Clsid": "{2854F705-3548-414C-A113-93E27C808C85}",
+        "Server": "EhStorShell.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Enhanced Storage Context Menu Handler Class"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Handler": "Sharing",
+        "Clsid": "{f81e9010-6ea4-11ce-a7ff-00aa003ca9f6}",
+        "Server": "ntshrui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Shell extensions for sharing"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Handler": "Sharing",
+        "Clsid": "{f81e9010-6ea4-11ce-a7ff-00aa003ca9f6}",
+        "Server": "ntshrui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Shell extensions for sharing"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Handler": "{D6791A63-E7E2-4fee-BF52-5DED8E86E9B8}",
+        "Clsid": "{D6791A63-E7E2-4fee-BF52-5DED8E86E9B8}",
+        "Server": "wpdshext.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Portable Devices Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Handler": "{D6791A63-E7E2-4fee-BF52-5DED8E86E9B8}",
+        "Clsid": "{D6791A63-E7E2-4fee-BF52-5DED8E86E9B8}",
+        "Server": "wpdshext.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Portable Devices Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Handler": "{fbeb8a05-beee-4442-804e-409d6c4515e9}",
+        "Clsid": "{fbeb8a05-beee-4442-804e-409d6c4515e9}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "ShellFolder for CD Burning"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Drive",
+        "Handler": "{fbeb8a05-beee-4442-804e-409d6c4515e9}",
+        "Clsid": "{fbeb8a05-beee-4442-804e-409d6c4515e9}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "ShellFolder for CD Burning"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Folder",
+        "Handler": "7-Zip",
+        "Clsid": "{23170F69-40C1-278A-1000-000100020000}",
+        "Server": "7-zip.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "7-Zip Shell Extension"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Folder",
+        "Handler": "7-Zip",
+        "Clsid": "{23170F69-40C1-278A-1000-000100020000}",
+        "Server": "7-zip32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "7-Zip Shell Extension"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Folder",
+        "Handler": "Offline Files",
+        "Clsid": "{474C98EE-CF3D-41f5-80E3-4AAB0AB04301}",
+        "Server": "cscui.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": null
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Folder",
+        "Handler": "PintoStartScreen",
+        "Clsid": "{470C0EBD-5D73-4d58-9CED-E91E22E23282}",
+        "Server": "appresolver.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Pin To Start Screen verb handler"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Folder",
+        "Handler": "PintoStartScreen",
+        "Clsid": "{470C0EBD-5D73-4d58-9CED-E91E22E23282}",
+        "Server": "appresolver.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Pin To Start Screen verb handler"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Folder",
+        "Handler": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Clsid": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Start Menu Pin"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "Folder",
+        "Handler": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Clsid": "{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Start Menu Pin"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "DesktopBackground",
+        "Handler": "DesktopSlideshow",
+        "Clsid": "{0bf754aa-c967-445c-ab3d-d8fda9bae7ef}",
+        "Server": "stobject.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "SlideshowContextMenu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "DesktopBackground",
+        "Handler": "DesktopSlideshow",
+        "Clsid": "{0bf754aa-c967-445c-ab3d-d8fda9bae7ef}",
+        "Server": "stobject.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "SlideshowContextMenu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "LibraryFolder",
+        "Handler": "LibraryFolder",
+        "Clsid": "{0af96ede-aebf-41ed-a1c8-cf7a685505b6}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Library Folder Context Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "LibraryFolder",
+        "Handler": "LibraryFolder",
+        "Clsid": "{0af96ede-aebf-41ed-a1c8-cf7a685505b6}",
+        "Server": "shell32.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Library Folder Context Menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "exefile",
+        "Handler": "Compatibility",
+        "Clsid": "{1d27f844-3a1f-4410-85ac-14651078412d}",
+        "Server": "acppage.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "CompatContextMenu Class"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "exefile",
+        "Handler": "Compatibility",
+        "Clsid": "{1d27f844-3a1f-4410-85ac-14651078412d}",
+        "Server": "acppage.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "CompatContextMenu Class"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "exefile",
+        "Handler": "NvAppShExt",
+        "Clsid": "{A929C4CE-FD36-4270-B4F5-34ECAC5BD63C}",
+        "Server": "nv3dappshext.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "NvAppShExt Class"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "exefile",
+        "Handler": "OpenGLShExt",
+        "Clsid": "{E97DEC16-A50D-49bb-AE24-CF682282E08D}",
+        "Server": "nv3dappshext.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "OpenGLShExt Class"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "exefile",
+        "Handler": "PintoStartScreen",
+        "Clsid": "{470C0EBD-5D73-4d58-9CED-E91E22E23282}",
+        "Server": "appresolver.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Pin To Start Screen verb handler"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "exefile",
+        "Handler": "PintoStartScreen",
+        "Clsid": "{470C0EBD-5D73-4d58-9CED-E91E22E23282}",
+        "Server": "appresolver.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Pin To Start Screen verb handler"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "batfile",
+        "Handler": "Compatibility",
+        "Clsid": "{1d27f844-3a1f-4410-85ac-14651078412d}",
+        "Server": "acppage.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "CompatContextMenu Class"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "batfile",
+        "Handler": "Compatibility",
+        "Clsid": "{1d27f844-3a1f-4410-85ac-14651078412d}",
+        "Server": "acppage.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "CompatContextMenu Class"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "batfile",
+        "Handler": "OpenGLShExt",
+        "Clsid": "{E97DEC16-A50D-49bb-AE24-CF682282E08D}",
+        "Server": "nv3dappshext.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "OpenGLShExt Class"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "SystemFileAssociations\\image",
+        "Handler": "PlayTo",
+        "Clsid": "{7AD84985-87B4-4a16-BE58-8B72A5B390F7}",
+        "Server": "playtomenu.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Play To menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "SystemFileAssociations\\image",
+        "Handler": "PlayTo",
+        "Clsid": "{7AD84985-87B4-4a16-BE58-8B72A5B390F7}",
+        "Server": "playtomenu.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Play To menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "SystemFileAssociations\\video",
+        "Handler": "PlayTo",
+        "Clsid": "{7AD84985-87B4-4a16-BE58-8B72A5B390F7}",
+        "Server": "playtomenu.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Play To menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "SystemFileAssociations\\video",
+        "Handler": "PlayTo",
+        "Clsid": "{7AD84985-87B4-4a16-BE58-8B72A5B390F7}",
+        "Server": "playtomenu.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Play To menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "SystemFileAssociations\\audio",
+        "Handler": "PlayTo",
+        "Clsid": "{7AD84985-87B4-4a16-BE58-8B72A5B390F7}",
+        "Server": "playtomenu.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Label": "Play To menu"
+      },
+      {
+        "Scope": "HKLM",
+        "Class": "SystemFileAssociations\\audio",
+        "Handler": "PlayTo",
+        "Clsid": "{7AD84985-87B4-4a16-BE58-8B72A5B390F7}",
+        "Server": "playtomenu.dll",
+        "ServerStore": "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID",
+        "Label": "Play To menu"
+      }
+    ],
+    "ShellBlocks": [
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{1d27f844-3a1f-4410-85ac-14651078412d}",
+        "Label": "",
+        "Servers": [
+          "acppage.dll"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{138508bc-1e03-49ea-9c8f-ea9e1d05d65d}",
+        "Label": "",
+        "Servers": []
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{BEA218D2-6950-497B-9434-61683EC065FE}",
+        "Label": "",
+        "Servers": []
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{0875DCB6-C686-4243-9432-ADCCF0B9F2D7}",
+        "Label": "",
+        "Servers": []
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{9A2B23E4-2A50-48DB-B3C3-F5EA12947CB8}",
+        "Label": "",
+        "Servers": [
+          "VSFileHandler_64.dll",
+          "VSFileHandler.dll"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{506F4668-F13E-4AA1-BB04-B43203AB3CC0}",
+        "Label": "",
+        "Servers": [
+          "VISSHE.DLL"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{D66DC78C-4F61-447F-942B-3FB6980118CF}",
+        "Label": "",
+        "Servers": [
+          "VISSHE.DLL"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{AFE9E2F0-5BBA-4169-A33B-EE3727AC3482}",
+        "Label": "",
+        "Servers": [
+          "msoshext.dll"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{21E17C2F-AD3A-4b89-841F-09CFE02D16B7}",
+        "Label": "",
+        "Servers": [
+          "VPREVIEW.EXE"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{5383EF74-273B-4278-AB0C-CDAA9FD5369E}",
+        "Label": "",
+        "Servers": [
+          "msoshext.dll"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{31D09BA0-12F5-4CCE-BE8A-2923E76605DA}",
+        "Label": "",
+        "Servers": [
+          "OCHelper.dll"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{5383EF74-273B-4278-AB0C-CDAA9FD5369E}",
+        "Label": "",
+        "Servers": [
+          "msoshext.dll"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{AFE9E2F0-5BBA-4169-A33B-EE3727AC3482}",
+        "Label": "",
+        "Servers": [
+          "msoshext.dll"
+        ]
+      },
+      {
+        "Scope": "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion",
+        "List": "Shell Extensions\\Blocked",
+        "Clsid": "{9A2B23E4-2A50-48DB-B3C3-F5EA12947CB8}",
+        "Label": "",
+        "Servers": [
+          "VSFileHandler_64.dll",
+          "VSFileHandler.dll"
+        ]
+      }
+    ],
+    "Associations": [
+      {
+        "Extension": ".pdf",
+        "ProgId": "LibreWolfHTM",
+        "Image": "librewolf.exe",
+        "ExplicitChoice": true
+      },
+      {
+        "Extension": ".jpg",
+        "ProgId": "AppX4mntx4h978m1v9gtzv0ewksfd6pmwsre",
+        "Image": null,
+        "ExplicitChoice": true
+      },
+      {
+        "Extension": ".png",
+        "ProgId": "AppX4mntx4h978m1v9gtzv0ewksfd6pmwsre",
+        "Image": null,
+        "ExplicitChoice": true
+      },
+      {
+        "Extension": ".7z",
+        "ProgId": "7z_auto_file",
+        "Image": "7zFM.exe",
+        "ExplicitChoice": true
+      },
+      {
+        "Extension": ".ps1",
+        "ProgId": "Microsoft.PowerShellScript.1",
+        "Image": "notepad.exe",
+        "ExplicitChoice": true
+      },
+      {
+        "Extension": ".mp4",
+        "ProgId": "mplayerc64.mp4",
+        "Image": "mpc-hc64.exe",
+        "ExplicitChoice": true
+      },
+      {
+        "Extension": ".wav",
+        "ProgId": "mplayerc64.wav",
+        "Image": "mpc-hc64.exe",
+        "ExplicitChoice": true
+      },
+      {
+        "Extension": ".stl",
+        "ProgId": "AppXvhc4p7vz4b485xfp46hhk3fq3grkdgjg",
+        "Image": null,
+        "ExplicitChoice": true
+      },
+      {
+        "Extension": ".reg",
+        "ProgId": "regfile",
+        "Image": "regedit.exe",
+        "ExplicitChoice": false
+      },
+      {
+        "Extension": "http",
+        "ProgId": "LibreWolfHTM",
+        "Image": "librewolf.exe",
+        "ExplicitChoice": true
+      },
+      {
+        "Extension": "https",
+        "ProgId": "LibreWolfHTM",
+        "Image": "librewolf.exe",
+        "ExplicitChoice": true
+      }
+    ],
+    "UpdateFingerprint": [
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+        "Name": "TargetReleaseVersionInfo",
+        "Data": "22H2"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+        "Name": "TargetReleaseVersion",
+        "Data": 1
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+        "Name": "ProductVersion",
+        "Data": "Windows 10"
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate",
+        "Name": "DisableOSUpgrade",
+        "Data": 1
+      },
+      {
+        "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\WindowsStore",
+        "Name": "DisableOSUpgrade",
+        "Data": 1
+      },
+      {
+        "Path": "HKLM:\\SYSTEM\\Setup\\UpgradeNotification",
+        "Name": "UpgradeAvailable",
+        "Data": 0
+      }
+    ],
+    "KeyboardRemap": [
+      {
+        "SharpKeysProfileKey": true,
+        "Mappings": [
+          {
+            "From": "0053",
+            "To": "0034"
+          },
+          {
+            "From": "003A",
+            "To": "0064"
+          }
+        ],
+        "Bytes": "00-00-00-00-00-00-00-00-03-00-00-00-34-00-53-00-64-00-3A-00-00-00-00-00"
+      }
+    ],
+    "CompatibilityLayers": [
+      {
+        "Scope": "HKLM",
+        "Executable": "C:\\Programs\\DS4\\DS4Windows.exe",
+        "Flags": "~ RUNASADMIN",
+        "FileExists": true
+      },
+      {
+        "Scope": "HKCU",
+        "Executable": "C:\\Programs\\CustomSystem32\\ProcessHacker.exe",
+        "Flags": "~ RUNASADMIN",
+        "FileExists": false
+      },
+      {
+        "Scope": "HKCU",
+        "Executable": "C:\\Programs\\CustomSystem32\\SystemInformer.exe",
+        "Flags": "~ RUNASADMIN",
+        "FileExists": true
+      }
+    ],
+    "ProxyAndTrust": [
+      {
+        "WinInetProxyEnabled": 0,
+        "FiddlerPortReference": false,
+        "AutoConfigUrlDefined": false,
+        "WinHttpMode": "Direct"
+      },
+      {
+        "Store": "Cert:\\CurrentUser\\Root",
+        "FiddlerCertificates": 2
+      },
+      {
+        "Store": "Cert:\\LocalMachine\\Root",
+        "FiddlerCertificates": 1
+      },
+      {
+        "Store": "Cert:\\CurrentUser\\CA",
+        "FiddlerCertificates": 3
+      },
+      {
+        "Store": "Cert:\\LocalMachine\\CA",
+        "FiddlerCertificates": 0
+      }
+    ],
+    "Firewall": [
+      {
+        "App": "C:\\Programs\\Fiddler\\Fiddler.exe",
+        "Action": "Allow",
+        "Active": "TRUE",
+        "Dir": "In"
+      },
+      {
+        "App": "C:\\Programs\\AnyDesk\\AnyDesk.exe",
+        "Action": "Allow",
+        "Active": "TRUE",
+        "Dir": "In",
+        "Profile": "Private"
+      },
+      {
+        "App": "C:\\Programs\\AnyDesk\\AnyDesk.exe",
+        "Action": "Allow",
+        "Active": "TRUE",
+        "Dir": "In",
+        "Profile": "Private"
+      },
+      {
+        "App": "C:\\Programs\\AnyDesk\\AnyDesk.exe",
+        "Action": "Allow",
+        "Active": "TRUE",
+        "Dir": "In",
+        "Profile": "Public"
+      },
+      {
+        "App": "C:\\Programs\\AnyDesk\\AnyDesk.exe",
+        "Action": "Allow",
+        "Active": "TRUE",
+        "Dir": "In",
+        "Profile": "Public"
+      },
+      {
+        "App": "C:\\Programs\\AnyDesk\\AnyDesk.exe",
+        "Action": "Allow",
+        "Active": "TRUE",
+        "Dir": "In",
+        "Profile": "Domain"
+      },
+      {
+        "App": "C:\\Programs\\AnyDesk\\AnyDesk.exe",
+        "Action": "Allow",
+        "Active": "TRUE",
+        "Dir": "In",
+        "Profile": "Domain"
+      }
+    ],
+    "LocalScripts": [
+      {
+        "Folder": "UsbMonitor",
+        "File": "EnableDisplay - Copy.ps1",
+        "Commands": [
+          "Add-Content",
+          "Add-Type",
+          "ForEach-Object",
+          "Get-ActiveSessionId",
+          "Get-Date",
+          "Join-Path",
+          "Log",
+          "New-Item",
+          "New-Object",
+          "Out-Null",
+          "query",
+          "qwinsta",
+          "Run-Cmd",
+          "Select-Object",
+          "Start-ProcessAsLoggedOnUser",
+          "Start-Sleep",
+          "Test-Path",
+          "Where-Object",
+          "whoami"
+        ],
+        "RelevantSymbols": [
+          "EnableDisplay",
+          "MultiMonitorTool",
+          "MultiMonitorTool.exe",
+          "Start-Sleep"
+        ]
+      },
+      {
+        "Folder": "UsbMonitor",
+        "File": "EnableDisplay_.ps1",
+        "Commands": [
+          "Add-Content",
+          "ForEach-Object",
+          "Get-ActiveSessionId",
+          "Get-Date",
+          "Join-Path",
+          "Log",
+          "New-Object",
+          "query",
+          "qwinsta",
+          "Select-Object",
+          "Test-Path",
+          "Where-Object",
+          "whoami"
+        ],
+        "RelevantSymbols": [
+          "EnableDisplay",
+          "MultiMonitorTool",
+          "MultiMonitorTool.exe"
+        ]
+      },
+      {
+        "Folder": "UsbMonitor",
+        "File": "EnableDisplay_2.ps1",
+        "Commands": [
+          "Add-Content",
+          "Add-Type",
+          "ForEach-Object",
+          "Get-ActiveSessionId",
+          "Get-Date",
+          "Join-Path",
+          "Log",
+          "New-Item",
+          "New-Object",
+          "Out-Null",
+          "query",
+          "qwinsta",
+          "Run-Cmd",
+          "Select-Object",
+          "Start-ProcessAsLoggedOnUser",
+          "Start-Sleep",
+          "Test-Path",
+          "Where-Object",
+          "whoami"
+        ],
+        "RelevantSymbols": [
+          "EnableDisplay",
+          "MultiMonitorTool",
+          "MultiMonitorTool.exe",
+          "Start-Sleep"
+        ]
+      },
+      {
+        "Folder": "UsbMonitor",
+        "File": "EnableDisplay.ps1",
+        "Commands": [
+          "Add-Content",
+          "Add-Type",
+          "ForEach-Object",
+          "Get-ActiveSessionId",
+          "Get-Date",
+          "Join-Path",
+          "Log",
+          "New-Item",
+          "New-Object",
+          "Out-Null",
+          "query",
+          "qwinsta",
+          "Select-Object",
+          "Start-ProcessAsLoggedOnUser",
+          "Start-Sleep",
+          "Test-Path",
+          "Where-Object",
+          "whoami"
+        ],
+        "RelevantSymbols": [
+          "EnableDisplay",
+          "MultiMonitorTool",
+          "MultiMonitorTool.exe",
+          "NVApiSwitcher.exe",
+          "Start-Sleep"
+        ]
+      },
+      {
+        "Folder": "CustomSystem32",
+        "File": "SleepInOneHour.bat",
+        "Commands": [],
+        "RelevantSymbols": [
+          "psshutdown"
+        ]
+      },
+      {
+        "Folder": "CustomSystem32",
+        "File": "RunAsTrustedInstaller.bat",
+        "Commands": [],
+        "RelevantSymbols": [
+          "trustedinstaller"
+        ]
+      },
+      {
+        "Folder": "CustomSystem32",
+        "File": "Windows ISO Downloader NoAds.reg",
+        "Commands": [],
+        "RelevantSymbols": []
+      },
+      {
+        "Folder": "CodeSign",
+        "File": "CodeSign.ps1",
+        "Commands": [
+          "Copy-Item",
+          "Export-Certificate",
+          "Export-PfxCertificate",
+          "Find-SignTool",
+          "Format-Table",
+          "Get-AuthenticodeSignature",
+          "Get-CertificateByThumbprint",
+          "Get-ChildItem",
+          "Get-Command",
+          "Get-Date",
+          "Get-FileHash",
+          "Get-Item",
+          "Get-MatchingCodeSigningCertificates",
+          "Join-Path",
+          "New-Item",
+          "New-Object",
+          "New-SelfSignedCertificate",
+          "Out-Null",
+          "Read-Host",
+          "Remove-ExportedCertificateFiles",
+          "Remove-Item",
+          "Resolve-Path",
+          "Select-Object",
+          "Set-StrictMode",
+          "Sort-Object",
+          "Test-CertificateUsableForSigning",
+          "Test-Path",
+          "Where-Object",
+          "Write-Error",
+          "Write-Host",
+          "Write-Warning"
+        ],
+        "RelevantSymbols": [
+          "SignTool",
+          "signtool.exe"
+        ]
+      }
+    ],
+    "FocusedArtifacts": [
+      {
+        "App": "SharpKeys",
+        "Exists": true
+      },
+      {
+        "App": "DisplayCAL",
+        "Exists": false
+      },
+      {
+        "App": "T-Clock",
+        "Exists": false
+      },
+      {
+        "App": "ShellExView",
+        "Exists": false
+      },
+      {
+        "App": "Foxit shell",
+        "Exists": false
+      },
+      {
+        "App": "NVIDIA driver profile database",
+        "Exists": true
+      },
+      {
+        "App": "Windows Sandboxie configuration",
+        "Exists": false
+      },
+      {
+        "App": "CustomSystem32 binary in actual Windows System32",
+        "File": "ViVeTool.exe",
+        "Exists": false
+      },
+      {
+        "App": "CustomSystem32 binary in actual Windows System32",
+        "File": "mach2.exe",
+        "Exists": false
+      },
+      {
+        "App": "CustomSystem32 binary in actual Windows System32",
+        "File": "RunAsTI64.exe",
+        "Exists": false
+      },
+      {
+        "App": "CustomSystem32 binary in actual Windows System32",
+        "File": "SystemInformer.exe",
+        "Exists": false
+      },
+      {
+        "App": "CustomSystem32 binary in actual Windows System32",
+        "File": "SystemInformer.sys",
+        "Exists": false
+      },
+      {
+        "App": "CustomSystem32 binary in actual Windows System32",
+        "File": "PsExec.exe",
+        "Exists": false
+      },
+      {
+        "App": "CustomSystem32 binary in actual Windows System32",
+        "File": "PsExec64.exe",
+        "Exists": false
+      },
+      {
+        "App": "CustomSystem32 binary in actual Windows System32",
+        "File": "psshutdown.exe",
+        "Exists": false
+      }
+    ]
+  },
+  "SupplementalEvidence": {
+    "SignedDriverAttachments": [
+      {
+        "DeviceName": "VB-Audio Virtual Cable",
+        "InfName": "oem26.inf",
+        "DriverVersion": "3.3.1.7",
+        "DriverProviderName": "VB-Audio Software"
+      },
+      {
+        "DeviceName": "Nefarius HidHide Device",
+        "InfName": "oem2.inf",
+        "DriverVersion": "1.4.181.0",
+        "DriverProviderName": "Nefarius Software Solutions e.U."
+      },
+      {
+        "DeviceName": "Nefarius Virtual Gamepad Emulation Bus",
+        "InfName": "oem61.inf",
+        "DriverVersion": "1.17.333.0",
+        "DriverProviderName": "Nefarius Software Solutions e.U."
+      }
+    ],
+    "ReportedDevices": [
+      {
+        "FriendlyName": "CABLE Input (VB-Audio Virtual Cable)",
+        "Class": "AudioEndpoint",
+        "Status": "OK",
+        "Present": true
+      },
+      {
+        "FriendlyName": "CABLE Output (VB-Audio Virtual Cable)",
+        "Class": "AudioEndpoint",
+        "Status": "OK",
+        "Present": true
+      },
+      {
+        "FriendlyName": "Nefarius HidHide Device",
+        "Class": "System",
+        "Status": "OK",
+        "Present": true
+      },
+      {
+        "FriendlyName": "VB-Audio Virtual Cable",
+        "Class": "MEDIA",
+        "Status": "OK",
+        "Present": true
+      }
+    ],
+    "Compatibility": [
+      {
+        "Scope": "HKLM",
+        "Executable": "C:\\Programs\\DS4\\DS4Windows.exe",
+        "Flags": "~ RUNASADMIN",
+        "Exists": true
+      },
+      {
+        "Scope": "HKCU",
+        "Executable": "C:\\Programs\\CustomSystem32\\ProcessHacker.exe",
+        "Flags": "~ RUNASADMIN",
+        "Exists": false
+      },
+      {
+        "Scope": "HKCU",
+        "Executable": "C:\\Programs\\CustomSystem32\\SystemInformer.exe",
+        "Flags": "~ RUNASADMIN",
+        "Exists": true
+      }
+    ],
+    "Associations": [
+      {
+        "Association": ".txt",
+        "ProgId": "Applications\\TedNPad.exe",
+        "Executable": "TedNPad.exe",
+        "ExplicitChoice": true
+      },
+      {
+        "Association": ".zip",
+        "ProgId": "Applications\\7zFM.exe",
+        "Executable": "7zFM.exe",
+        "ExplicitChoice": true
+      },
+      {
+        "Association": ".ahk",
+        "ProgId": "Applications\\TedNPad.exe",
+        "Executable": "TedNPad.exe",
+        "ExplicitChoice": true
+      }
+    ],
+    "CaptureFilters": [
+      {
+        "Name": "screen-capture-recorder",
+        "View": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Category": "860BB310-5D01-11D0-BD3B-00A0C911CE86",
+        "Class": "{4EA69364-2C8A-4AE6-A561-56E4B5044439}"
+      },
+      {
+        "Name": "virtual-audio-capturer",
+        "View": "HKLM:\\SOFTWARE\\Classes\\CLSID",
+        "Category": "33D9A762-90C8-11D0-BD43-00A0C911CE86",
+        "Class": "{8E146464-DB61-4309-AFA1-3578E927E935}"
+      }
+    ],
+    "DisplayPresets": [
+      {
+        "Name": "primary_and_secondary",
+        "Keys": [
+          "value0"
+        ]
+      },
+      {
+        "Name": "primary_only",
+        "Keys": [
+          "value0"
+        ]
+      },
+      {
+        "Name": "secondary_only",
+        "Keys": [
+          "value0"
+        ]
+      }
+    ],
+    "DisplayScriptMatches": [
+      {
+        "File": "EnableDisplay - Copy.ps1",
+        "Line": 8,
+        "Binary": [
+          "MultiMonitorTool.exe"
+        ]
+      },
+      {
+        "File": "EnableDisplay - Copy.ps1",
+        "Line": 89,
+        "Binary": [
+          "MultiMonitorTool.exe"
+        ]
+      },
+      {
+        "File": "EnableDisplay_.ps1",
+        "Line": 9,
+        "Binary": [
+          "MultiMonitorTool.exe"
+        ]
+      },
+      {
+        "File": "EnableDisplay_2.ps1",
+        "Line": 8,
+        "Binary": [
+          "MultiMonitorTool.exe"
+        ]
+      },
+      {
+        "File": "EnableDisplay_2.ps1",
+        "Line": 89,
+        "Binary": [
+          "MultiMonitorTool.exe"
+        ]
+      },
+      {
+        "File": "EnableDisplay.ps1",
+        "Line": 8,
+        "Binary": [
+          "NVApiSwitcher.exe"
+        ]
+      },
+      {
+        "File": "EnableDisplay.ps1",
+        "Line": 89,
+        "Binary": [
+          "MultiMonitorTool.exe"
+        ]
+      }
+    ],
+    "DisplayLog": {
+      "Lines": 136,
+      "LastWrite": "2026-01-28T21:10:23",
+      "Markers": [
+        "enable"
+      ]
+    },
+    "BootTools": {
+      "EasyBCDPreferenceKey": false,
+      "EFIBootEditorPresent": true
+    },
+    "LegacyCodePageMac": "65001",
+    "RegionName": "Netherlands",
+    "IsoRegScope": [
+      "[HKEY_CURRENT_USER\\Software\\VB and VBA Program Settings\\Windows ISO Downloader\\Settings]"
+    ],
+    "DriverStoreExplorerHistory": {
+      "File": "Rapr.log",
+      "Bytes": 17868,
+      "TotalLines": 238,
+      "MatchedLines": 20,
+      "Rows": [
+        {
+          "Line": 29,
+          "Timestamp": "2024-01-14 15:01:08",
+          "ActionWords": [
+            "failed"
+          ],
+          "INF": [
+            "oem53.inf"
+          ]
+        },
+        {
+          "Line": 35,
+          "Timestamp": "",
+          "ActionWords": [
+            "failed"
+          ],
+          "INF": [
+            "oem53.inf"
+          ]
+        },
+        {
+          "Line": 47,
+          "Timestamp": "2024-01-14 15:02:28",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": [
+            "oem53.inf",
+            "steelseriesggext.inf"
+          ]
+        },
+        {
+          "Line": 58,
+          "Timestamp": "2024-01-14 15:02:56",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": []
+        },
+        {
+          "Line": 63,
+          "Timestamp": "2024-01-14 15:03:18",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": [
+            "oem3.inf",
+            "xtucomponent.inf"
+          ]
+        },
+        {
+          "Line": 68,
+          "Timestamp": "2024-01-14 15:04:12",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": [
+            "oem42.inf",
+            "sc30.inf"
+          ]
+        },
+        {
+          "Line": 73,
+          "Timestamp": "2024-01-14 15:04:22",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": [
+            "corsairsiusbxp.inf",
+            "oem58.inf"
+          ]
+        },
+        {
+          "Line": 84,
+          "Timestamp": "2024-01-14 15:06:06",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": []
+        },
+        {
+          "Line": 89,
+          "Timestamp": "2024-01-14 15:09:14",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": [
+            "nvhdcig.inf",
+            "oem12.inf"
+          ]
+        },
+        {
+          "Line": 114,
+          "Timestamp": "2024-01-14 15:12:15",
+          "ActionWords": [
+            "failed"
+          ],
+          "INF": [
+            "oem49.inf"
+          ]
+        },
+        {
+          "Line": 118,
+          "Timestamp": "2024-01-14 15:12:15",
+          "ActionWords": [
+            "failed"
+          ],
+          "INF": [
+            "oem55.inf"
+          ]
+        },
+        {
+          "Line": 122,
+          "Timestamp": "",
+          "ActionWords": [
+            "failed"
+          ],
+          "INF": [
+            "oem49.inf"
+          ]
+        },
+        {
+          "Line": 123,
+          "Timestamp": "",
+          "ActionWords": [
+            "failed"
+          ],
+          "INF": [
+            "oem55.inf"
+          ]
+        },
+        {
+          "Line": 134,
+          "Timestamp": "2024-02-22 16:05:18",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": [
+            "oem12.inf",
+            "steelseriesggext.inf"
+          ]
+        },
+        {
+          "Line": 139,
+          "Timestamp": "2024-02-22 16:05:41",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": [
+            "oem4.inf",
+            "steelseriesggswc.inf"
+          ]
+        },
+        {
+          "Line": 156,
+          "Timestamp": "2024-06-06 08:30:44",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": []
+        },
+        {
+          "Line": 185,
+          "Timestamp": "2026-03-31 21:14:56",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": []
+        },
+        {
+          "Line": 223,
+          "Timestamp": "2026-11-08 21:20:50",
+          "ActionWords": [
+            "failed"
+          ],
+          "INF": [
+            "oem49.inf"
+          ]
+        },
+        {
+          "Line": 230,
+          "Timestamp": "",
+          "ActionWords": [
+            "failed"
+          ],
+          "INF": [
+            "oem49.inf"
+          ]
+        },
+        {
+          "Line": 237,
+          "Timestamp": "2026-11-08 21:21:04",
+          "ActionWords": [
+            "Removed"
+          ],
+          "INF": [
+            "oem49.inf",
+            "xvdd.inf"
+          ]
+        }
+      ]
+    },
+    "CurrentMatchesForRemovedInfNames": [
+      {
+        "OriginalName": "steelseriesggext.inf",
+        "PublishedName": "oem77.inf",
+        "Provider": "SteelSeries ApS",
+        "Version": "1.0.19.0"
+      },
+      {
+        "OriginalName": "steelseriesggswc.inf",
+        "PublishedName": "oem60.inf",
+        "Provider": "SteelSeries ApS",
+        "Version": "1.3.3.0"
+      }
+    ],
+    "SelectStaticBinaryReferences": [
+      {
+        "Path": "C:\\Programs\\UsbMonitor\\UsbMonitor.dll",
+        "References": [
+          "CM_Register_Notification",
+          "System.Diagnostics.Process",
+          "CreateService",
+          "DeleteService",
+          "UsbEventMonitor",
+          "UsbMonitorWindowsService"
+        ]
+      },
+      {
+        "Path": "C:\\Programs\\FuckFocusStealing\\FuckFocusStealingSharp.dll",
+        "References": [
+          "SubscribeToFocusChange",
+          "OnFocusChange",
+          "PrintProcess"
+        ]
+      },
+      {
+        "Path": "C:\\Programs\\nCryptAgent\\nCryptAgent.exe",
+        "References": [
+          "OpenSSH",
+          "Pageant",
+          "GetForegroundWindow",
+          "SetForegroundWindow",
+          "SetWinEventHook"
+        ]
+      }
+    ]
+  },
+  "RegionalSnapshot": "region-keyboard.json"
+}

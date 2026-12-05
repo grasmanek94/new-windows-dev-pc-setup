@@ -1,0 +1,180 @@
+{
+  "CapturedUtc": "2026-12-03T21:07:32.8323161Z",
+  "RegionalFormat": "nl-NL",
+  "DisplayLanguage": "en-US",
+  "DisplayLanguageOverride": null,
+  "SystemLocale": "en-US",
+  "RegionGeoId": 176,
+  "TimeZone": "W. Europe Standard Time",
+  "DefaultInputOverride": null,
+  "Languages": [
+    {
+      "Tag": "en-US",
+      "InputMethods": [
+        "0409:00000409"
+      ],
+      "Spellchecking": true,
+      "Handwriting": false
+    },
+    {
+      "Tag": "nl-NL",
+      "InputMethods": [
+        "0413:00020409"
+      ],
+      "Spellchecking": true,
+      "Handwriting": false
+    },
+    {
+      "Tag": "pl",
+      "InputMethods": [
+        "0415:00000415"
+      ],
+      "Spellchecking": true,
+      "Handwriting": false
+    }
+  ],
+  "FormatValues": {
+    "LocaleName": "nl-NL",
+    "sShortDate": "d-M-yyyy",
+    "sLongDate": "dddd d MMMM yyyy",
+    "sShortTime": "HH:mm",
+    "sTimeFormat": "HH:mm:ss",
+    "sDecimal": ".",
+    "sThousand": ",",
+    "sList": ",",
+    "sGrouping": "3;0",
+    "iFirstDayOfWeek": "0",
+    "iFirstWeekOfYear": "2",
+    "iMeasure": "0",
+    "iDigits": "2",
+    "iCalendarType": "1",
+    "iLZero": "1",
+    "sCurrency": "€",
+    "iCurrency": "2",
+    "iNegCurr": "12",
+    "sMonDecimalSep": ",",
+    "sMonThousandSep": ".",
+    "iCurrDigits": "2"
+  },
+  "KeyboardReferences": [
+    {
+      "Path": "Registry::HKEY_CURRENT_USER\\Keyboard Layout\\Preload",
+      "Name": "1",
+      "Data": "00000409"
+    },
+    {
+      "Path": "Registry::HKEY_CURRENT_USER\\Keyboard Layout\\Preload",
+      "Name": "2",
+      "Data": "00000413"
+    },
+    {
+      "Path": "Registry::HKEY_CURRENT_USER\\Keyboard Layout\\Preload",
+      "Name": "3",
+      "Data": "00000415"
+    },
+    {
+      "Path": "Registry::HKEY_CURRENT_USER\\Keyboard Layout\\Substitutes",
+      "Name": "00000413",
+      "Data": "00020409"
+    },
+    {
+      "Path": "Registry::HKEY_USERS\\.DEFAULT\\Keyboard Layout\\Preload",
+      "Name": "1",
+      "Data": "00000409"
+    },
+    {
+      "Path": "Registry::HKEY_USERS\\.DEFAULT\\Keyboard Layout\\Preload",
+      "Name": "2",
+      "Data": "00000413"
+    },
+    {
+      "Path": "Registry::HKEY_USERS\\.DEFAULT\\Keyboard Layout\\Preload",
+      "Name": "3",
+      "Data": "00000415"
+    },
+    {
+      "Path": "Registry::HKEY_USERS\\.DEFAULT\\Keyboard Layout\\Substitutes",
+      "Name": "00000413",
+      "Data": "00020409"
+    }
+  ],
+  "LayoutDefinitions": [
+    {
+      "Id": "00000409",
+      "Name": "US",
+      "Library": "KBDUS.DLL",
+      "MicrosoftBinaryMetadata": true,
+      "UsedInSettings": true
+    },
+    {
+      "Id": "00000413",
+      "Name": "Dutch",
+      "Library": "KBDNE.DLL",
+      "MicrosoftBinaryMetadata": true,
+      "UsedInSettings": true
+    },
+    {
+      "Id": "00000415",
+      "Name": "Polish (Programmers)",
+      "Library": "KBDPL1.DLL",
+      "MicrosoftBinaryMetadata": true,
+      "UsedInSettings": true
+    },
+    {
+      "Id": "00020409",
+      "Name": "United States-International",
+      "Library": "KBDUSX.DLL",
+      "MicrosoftBinaryMetadata": true,
+      "UsedInSettings": true
+    }
+  ],
+  "ScancodeMap": [
+    {
+      "From": "0053",
+      "To": "0034"
+    },
+    {
+      "From": "003A",
+      "To": "0064"
+    }
+  ],
+  "ScancodeBytes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    52,
+    0,
+    83,
+    0,
+    100,
+    0,
+    58,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "KeyboardPreferences": {
+    "Delay": "1",
+    "Repeat": "31",
+    "Indicators": "2"
+  },
+  "LegacyCodePages": {
+    "ANSI": "65001",
+    "OEM": "65001",
+    "Macintosh": "65001"
+  },
+  "RegionName": "Netherlands",
+  "CultureFromLanguageListOptOut": true,
+  "ConfiguredSystemLocaleId": "0409"
+}

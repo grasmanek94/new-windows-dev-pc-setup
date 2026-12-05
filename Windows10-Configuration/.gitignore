@@ -1,0 +1,5 @@
+/backups/*
+/logs/*
+/audit/.scratch-*/
+!/backups/.gitkeep
+!/logs/.gitkeep

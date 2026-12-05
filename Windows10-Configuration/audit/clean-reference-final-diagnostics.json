@@ -1,0 +1,16 @@
+{
+  "Win32Apps": [],
+  "OneDrivePerUserInstalled": false,
+  "OneDriveMachineInstalled": false,
+  "InteractiveExplorer": true,
+  "SecurityTrayStartup": false,
+  "Defender": {
+    "AMServiceEnabled": true,
+    "AntivirusEnabled": true,
+    "RealTimeProtectionEnabled": false,
+    "BehaviorMonitorEnabled": false,
+    "IoavProtectionEnabled": false,
+    "OnAccessProtectionEnabled": false,
+    "IsTamperProtected": false
+  }
+}

@@ -1,0 +1,275 @@
+# Objective: Reverse-engineer and reproduce my customized Windows 10 installation
+
+I am tired of manually reapplying, rediscovering, and configuring all the Windows modifications and settings I make whenever I perform a fresh Windows installation.
+
+Your task is to perform a comprehensive, systematic audit of this PC's current Windows 10 configuration, document it, and create a reusable, automated deployment solution that reproduces this configuration on a fresh Windows 10 installation.
+
+The goal is to recreate the operating system configuration, NOT to clone this computer or migrate installed third-party programs, games, or personal files.
+
+## 1. Operating rules
+
+- Treat this computer's current configuration as the source of truth.
+- Do not apply your own preferred Windows tweaks, optimizations, or debloating recommendations.
+- The auditing phase must be strictly read-only.
+- Do not modify the current system, registry, policies, services, scheduled tasks, permissions, or settings.
+- Do not execute the generated deployment scripts on this computer.
+- Do not collect credentials, passwords, authentication tokens, license keys, browser data, or sensitive personal information.
+- Be thorough. Do not limit yourself to commonly known Windows tweaks or settings.
+- Do not assume a setting is intentional simply because it differs from the Windows default.
+- Clearly document anything you cannot inspect, determine, or reproduce.
+
+## 2. Comprehensive system audit
+
+Inspect and inventory all relevant Windows operating system configuration, including, but not limited to:
+
+### System and policies
+- Windows edition, version, build, architecture, and installed updates.
+- Local group policies, administrative templates, security policies, and effective policies.
+- Windows-related registry modifications across machine-wide and per-user registry hives.
+- Windows optional features, capabilities, and components.
+- Boot configuration and Windows recovery settings.
+- Environment variables relevant to Windows.
+
+### Performance and hardware
+- CPU and processor power management settings.
+- Power plans, including advanced and hidden power settings.
+- Sleep, hibernation, Fast Startup, and shutdown behavior.
+- Memory management and pagefile settings.
+- GPU and Windows graphics settings.
+- Hardware acceleration settings.
+- Display resolution, refresh rate, scaling, monitor configuration, and color settings.
+- Storage, disk, indexing, and optimization settings.
+- USB, PCIe, and device power management.
+- Hardware-specific Windows settings.
+
+### Windows appearance and user experience
+- Explorer settings, folder options, and context menus.
+- Taskbar, Start menu, and notification area configuration.
+- Desktop, themes, colors, fonts, and personalization.
+- Visual effects, animations, and transparency.
+- Lock screen and sign-in preferences.
+- Search behavior and indexing.
+- Notifications and Action Center.
+- Accessibility settings.
+- Keyboard, mouse, language, region, and input preferences.
+- Clipboard and multitasking settings.
+- Default Windows application associations and protocol handlers.
+
+### Audio and multimedia
+- Windows sound settings and sound schemes.
+- Default playback and recording device preferences.
+- Audio enhancements, spatial audio, communications settings, and audio formats.
+- Windows gaming settings, Game Bar, Game Mode, and background recording.
+
+### Privacy, security, and updates
+- Telemetry and diagnostic settings.
+- Advertising, suggestions, recommendations, and consumer experiences.
+- Background application permissions.
+- Windows Defender and Windows Security configuration.
+- Firewall, UAC, SmartScreen, and exploit protection settings.
+- Windows Update policies and behavior.
+- Delivery Optimization.
+- Cloud integration, synchronization, and OneDrive integration.
+- Network, DNS, TCP/IP, sharing, and discovery settings.
+
+### Debloating and system modifications
+- Disabled Windows services and modified service startup types.
+- Disabled, removed, or modified Windows scheduled tasks.
+- Removed, deprovisioned, or disabled built-in Windows applications and Appx packages.
+- Disabled or removed Windows features and capabilities.
+- Removed or disabled Windows integrations.
+- Windows startup items.
+- Modified shell extensions and Windows shell behavior.
+- Other operating system modifications not covered by the categories above.
+
+This list is not exhaustive. Independently investigate additional Windows configuration mechanisms and settings that may have been overlooked.
+
+## 3. Determine differences from stock Windows
+
+Identify how this installation differs from a clean, unmodified Windows 10 installation of the same edition, build, architecture, and preferably patch level.
+
+Where possible, use a verified clean Windows installation or matching reference image as a baseline.
+
+Distinguish between:
+
+- Default Windows settings.
+- Non-default Windows settings and modifications.
+- Settings created automatically by Windows.
+- Hardware-dependent settings.
+- User-specific settings.
+- Third-party application settings.
+- Temporary, cached, or dynamically generated data.
+- Settings managed externally through organizational policies.
+
+Do not blindly export and restore entire registry hives.
+
+If a reliable baseline is unavailable, explicitly document this limitation. Do not claim that a setting has been modified or that a component was removed unless supported by evidence.
+
+Assign each relevant finding a confidence level and indicate whether it is directly observed, inferred, or verified against a clean baseline.
+
+## 4. Create a detailed configuration specification
+
+Create a human-readable `SPECIFICATION.md` that documents every identified, relevant configuration change.
+
+For each setting, include where applicable:
+
+- Name and description.
+- Current value.
+- Default Windows value, if verified.
+- Registry path, policy path, or configuration mechanism.
+- Registry value name, type, and data.
+- Machine-wide or per-user scope.
+- What the modification does.
+- How to reproduce it.
+- Dependencies and prerequisites.
+- Hardware or Windows build compatibility.
+- Whether administrator privileges are required.
+- Whether a restart or sign-out is required.
+- Potential side effects.
+- How to revert the modification.
+- Evidence and confidence level.
+
+Also produce a machine-readable configuration manifest, preferably JSON, containing the settings required for automated deployment.
+
+Retain relevant, sanitized raw audit results separately for future reference and verification.
+
+## 5. Generate automated deployment scripts
+
+Create a modular PowerShell-based deployment solution compatible with Windows PowerShell 5.1 on a fresh Windows 10 installation.
+
+Prefer native Windows configuration mechanisms and supported APIs wherever possible.
+
+The scripts must:
+
+- Reproduce the documented operating system configuration.
+- Configure both machine-wide and per-user settings appropriately.
+- Apply relevant registry modifications.
+- Recreate local group policies and security policies.
+- Configure services and scheduled tasks.
+- Remove or deprovision unwanted built-in Windows applications.
+- Configure optional Windows features and capabilities.
+- Recreate power plans and performance settings.
+- Reproduce appearance, privacy, Explorer, sound, and other Windows preferences.
+- Exclude third-party programs, games, and their application-specific settings.
+
+Make the scripts:
+
+- Idempotent, meaning they can be safely executed multiple times.
+- Modular, readable, and well-commented.
+- Capable of dry-run execution without modifying the target system.
+- Capable of logging successes, failures, skipped settings, and warnings.
+- Capable of checking prerequisites, administrator privileges, and OS compatibility.
+- Capable of backing up affected settings before modifying them.
+- Capable of rolling back modifications where technically possible.
+- Independent of the original computer's username, SID, device identifiers, drive letters, and absolute user-specific paths.
+
+Separate hardware-dependent settings from portable settings. Detect compatible hardware before applying device-specific configurations.
+
+Security-sensitive, destructive, or irreversible modifications must require explicit opt-in.
+
+## 6. Organize the deliverables
+
+Create a self-contained project with approximately the following structure:
+
+```text
+Windows10-Configuration/
+├── README.md
+├── SPECIFICATION.md
+├── AUDIT-REPORT.md
+├── MANUAL-STEPS.md
+├── configuration.json
+├── Audit.ps1
+├── Setup.ps1
+├── Verify.ps1
+├── Rollback.ps1
+├── modules/
+│   ├── Registry.ps1
+│   ├── GroupPolicy.ps1
+│   ├── Services.ps1
+│   ├── ScheduledTasks.ps1
+│   ├── WindowsApps.ps1
+│   ├── WindowsFeatures.ps1
+│   ├── Privacy.ps1
+│   ├── Security.ps1
+│   ├── WindowsUpdate.ps1
+│   ├── Performance.ps1
+│   ├── Power.ps1
+│   ├── Explorer.ps1
+│   ├── Personalization.ps1
+│   ├── Network.ps1
+│   ├── Audio.ps1
+│   └── Hardware.ps1
+├── audit/
+├── backups/
+└── logs/
+```
+
+Adjust this structure as necessary to accommodate your findings.
+
+`Setup.ps1` should act as the main entry point and allow individual categories to be enabled or skipped.
+
+## 7. Verification and completeness
+
+Create a verification script that audits the target computer after deployment and compares its actual configuration against the captured configuration manifest.
+
+Report:
+
+- Successfully reproduced settings.
+- Settings that differ.
+- Missing settings.
+- Unsupported or hardware-incompatible settings.
+- Failed modifications.
+- Settings requiring manual intervention.
+
+Maintain an audit coverage checklist so that configuration categories are not silently overlooked.
+
+Perform static validation of all generated scripts. If an isolated test environment is available, test the deployment there. Never test deployment on the source computer.
+
+Document any limitations, untested functionality, potentially irreversible changes, and settings that cannot reliably be automated.
+
+## 8. Execution approach
+
+Work systematically through the following phases:
+
+1. Identify the operating system and available configuration mechanisms.
+2. Develop a comprehensive audit plan.
+3. Execute the read-only system audit.
+4. Collect and organize the relevant findings.
+5. Compare against stock Windows where possible.
+6. Classify portable, hardware-specific, and user-specific configurations.
+7. Generate the configuration specification and manifest.
+8. Generate the deployment scripts.
+9. Generate verification and rollback functionality.
+10. Review the deliverables for completeness and consistency.
+
+Do not stop after creating an audit plan or a generic collection of Windows tweaks. Actually inspect this computer using the available tools, and generate the deliverables based on the observed configuration.
+
+Prioritize completeness, accuracy, reproducibility, portability, and maintainability over speed or brevity.
+
+The final goal is that I can install a fresh copy of Windows 10, run Setup.ps1, restart the computer as necessary, and have Windows configured as closely as technically possible to this computer's current operating system configuration, without reinstalling its third-party software or copying its personal data.
+
+## 9. Hints
+
+I specifically remember tweaking the following settings:
+- Disabling:
+- unneccessary scheduled tasks; services; automatic windows update restarts (user is in control); microsoft account requirement; microsoft sign in system wide;
+- disabling "reduce sound by 80%"
+- change windows sounds/profile
+- modified computer group policies
+- modified registry
+- modified services
+- modified scheduled tasks
+- modified edge group policies (may be missing but I need it to disable new tab, ms account requirement, i.e. any stuff that's not "business suited" or any stuff that's focused on data harvesting or commercialization or distraction)
+- removed ms bloatware/ads and disallowed installing it
+- disabling autoplay
+- disabling all except keyboard only wake from sleep devices
+- much more
+
+# 10. Extra
+
+Do not rely on your existing knowledge of Windows tweaks. Discover the actual configuration programmatically.
+Persist findings to disk throughout the audit. Do not rely on conversation context to retain all findings.
+Make the audit resumable. Maintain a progress file so another AI session can continue the work.
+Keep the audit reusable. I should be able to run it again in six months to capture additional modifications I've made.
+Keep configuration separate from implementation. Changing a setting in the configuration manifest should not require rewriting the deployment scripts.
+Do not silently skip failed commands. Record inaccessible settings, permission errors, and incomplete inspections.

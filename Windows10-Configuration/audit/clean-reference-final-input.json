@@ -1,0 +1,57 @@
+{
+  "Culture": "nl-NL",
+  "Locale": "en-US",
+  "UICulture": "en-US",
+  "DisplayOverride": null,
+  "GeoId": 176,
+  "TimeZone": "W. Europe Standard Time",
+  "UserLanguages": [
+    {
+      "LanguageTag": "en-US",
+      "InputMethodTips": [
+        "0409:00000409"
+      ]
+    },
+    {
+      "LanguageTag": "nl-NL",
+      "InputMethodTips": [
+        "0413:00020409"
+      ]
+    },
+    {
+      "LanguageTag": "pl",
+      "InputMethodTips": [
+        "0415:00000415"
+      ]
+    }
+  ],
+  "WelcomeLayouts": [
+    "00000409",
+    "00000413",
+    "00000415"
+  ],
+  "WelcomeSubstitutes": [
+    {
+      "Id": "00000413",
+      "Layout": "00020409"
+    }
+  ],
+  "WelcomeNumLock": "2",
+  "ActiveAnsi": 65001,
+  "ActiveOem": 65001,
+  "CodePages": {
+    "ACP": "65001",
+    "OEMCP": "65001",
+    "MACCP": "65001"
+  },
+  "Remaps": [
+    {
+      "From": "0053",
+      "To": "0034"
+    },
+    {
+      "From": "003A",
+      "To": "0064"
+    }
+  ]
+}

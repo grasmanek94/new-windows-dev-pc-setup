@@ -1,0 +1,3822 @@
+{
+  "Schema": 1,
+  "Format": "SanitizedDeploymentJournal",
+  "RollbackCompatible": false,
+  "Run": "20261206T083015Z-ee182954",
+  "TotalEntries": 267,
+  "Entries": [
+    {
+      "Sequence": 1,
+      "Id": "capability.language.basic-ja-jp-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 2,
+      "Id": "capability.language.basic-nl-nl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 3,
+      "Id": "capability.language.basic-pl-pl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 4,
+      "Id": "capability.language.handwriting-nl-nl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 5,
+      "Id": "capability.language.ocr-en-gb-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 6,
+      "Id": "capability.language.ocr-nl-nl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 7,
+      "Id": "capability.language.ocr-pl-pl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 8,
+      "Id": "capability.tools.graphics.directx-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 9,
+      "Id": "gpo.machine.microsoft-biometrics.enabled",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 10,
+      "Id": "gpo.machine.biometrics-credential-provider.domain-accounts",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 11,
+      "Id": "gpo.machine.biometrics-credential-provider.enabled",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 12,
+      "Id": "gpo.machine.microsoft-fve.fdvenforcepassphrase",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 13,
+      "Id": "gpo.machine.microsoftedge-phishingfilter.enabledv9",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 14,
+      "Id": "gpo.machine.microsoftedge-phishingfilter.preventoverride",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 15,
+      "Id": "gpo.machine.windows-personalization.nolockscreen",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 16,
+      "Id": "gpo.machine.windows-system.enablesmartscreen",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 17,
+      "Id": "gpo.machine.windows-windows-search.allowindexingencryptedstoresoritems",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 18,
+      "Id": "gpo.machine.windows-windowsupdate.setautorestartnotificationdisable",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 19,
+      "Id": "gpo.machine.microsoft-windows-defender.allowfastservicestartup",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 20,
+      "Id": "gpo.machine.microsoft-windows-defender.servicekeepalive",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 21,
+      "Id": "gpo.machine.windows-defender-real-time-protection.disablerealtimemonitoring",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 22,
+      "Id": "gpo.machine.windows-defender-real-time-protection.disablebehaviormonitoring",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 23,
+      "Id": "gpo.machine.windows-defender-real-time-protection.disableioavprotection",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 24,
+      "Id": "gpo.machine.windows-defender-real-time-protection.disableonaccessprotection",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 25,
+      "Id": "gpo.machine.windows-defender-real-time-protection.disablerawwritenotification",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 26,
+      "Id": "gpo.machine.windows-defender-real-time-protection.disablescanonrealtimeenable",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 27,
+      "Id": "gpo.machine.windows-defender-reporting.disableenhancednotifications",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 28,
+      "Id": "gpo.machine.windows-defender-ux-configuration.notification_suppress",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 29,
+      "Id": "gpo.machine.windows-defender-ux-configuration.suppressrebootnotification",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 30,
+      "Id": "gpo.machine.windows-defender-security-center-family-options.uilockdown",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 31,
+      "Id": "gpo.machine.windows-defender-security-center-notifications.disablenotifications",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 32,
+      "Id": "gpo.machine.windows-defender-security-center-notifications.disableenhancednotifications",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 33,
+      "Id": "gpo.machine.windows-nt-security-center.securitycenterindomain",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 34,
+      "Id": "gpo.user.policies-attachments.savezoneinformation",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 35,
+      "Id": "reg.hklm.microsoft-edge.passwordmonitorallowed",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 36,
+      "Id": "reg.hklm.microsoft-edge.suppressunsupportedoswarning",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 37,
+      "Id": "reg.hklm.microsoft-edge.windowshelloforhttpauthenabled",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 38,
+      "Id": "reg.hklm.policies-system.promptonsecuredesktop",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 39,
+      "Id": "reg.hklm.policies-system.noconnecteduser",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 3
+      }
+    },
+    {
+      "Sequence": 40,
+      "Id": "reg.hklm.policies-system.enablelinkedconnections",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 41,
+      "Id": "reg.hkcu.currentversion-feeds.shellfeedstaskbarviewmode",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 2
+      }
+    },
+    {
+      "Sequence": 42,
+      "Id": "reg.hkcu.control-panel-keyboard.initialkeyboardindicators",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "String",
+        "Value": "0"
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "String",
+        "Value": "2"
+      }
+    },
+    {
+      "Sequence": 43,
+      "Id": "reg.hklm.control-lsa.lmcompatibilitylevel",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 44,
+      "Id": "service.bcastdvruserservice",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 45,
+      "Id": "service.cdpsvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "delayed-auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 46,
+      "Id": "service.cdpusersvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 47,
+      "Id": "service.diagtrack",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 48,
+      "Id": "service.lfsvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 49,
+      "Id": "service.mapsbroker",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "delayed-auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 50,
+      "Id": "service.onesyncsvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "delayed-auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 51,
+      "Id": "service.pimindexmaintenancesvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 52,
+      "Id": "service.semgrsvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 53,
+      "Id": "service.shellhwdetection",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 54,
+      "Id": "service.wbiosrvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 55,
+      "Id": "service.wscsvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "delayed-auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 56,
+      "Id": "service.xblauthmanager",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 57,
+      "Id": "service.xblgamesave",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 58,
+      "Id": "service.xboxgipsvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 59,
+      "Id": "service.xboxnetapisvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 60,
+      "Id": "task.-microsoft-windows-active-directory-rights-management-services-client-ad-rms-rights-policy-template-management-manual",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 61,
+      "Id": "task.-microsoft-windows-application-experience-microsoft-compatibility-appraiser",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 62,
+      "Id": "task.-microsoft-windows-application-experience-programdataupdater",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 63,
+      "Id": "task.-microsoft-windows-application-experience-startupapptask",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 64,
+      "Id": "task.-microsoft-windows-appxdeploymentclient-pre-staged-app-cleanup",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 65,
+      "Id": "task.-microsoft-windows-autochk-proxy",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 66,
+      "Id": "task.-microsoft-windows-customer-experience-improvement-program-consolidator",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 67,
+      "Id": "task.-microsoft-windows-customer-experience-improvement-program-usbceip",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 68,
+      "Id": "task.-microsoft-windows-device-information-device",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 69,
+      "Id": "task.-microsoft-windows-device-information-device-user",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 70,
+      "Id": "task.-microsoft-windows-diagnosis-recommendedtroubleshootingscanner",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 71,
+      "Id": "task.-microsoft-windows-diskdiagnostic-microsoft-windows-diskdiagnosticdatacollector",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 72,
+      "Id": "task.-microsoft-windows-location-notifications",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 73,
+      "Id": "task.-microsoft-windows-location-windowsactiondialog",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 74,
+      "Id": "task.-microsoft-windows-maintenance-winsat",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 75,
+      "Id": "task.-microsoft-windows-maps-mapstoasttask",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 76,
+      "Id": "task.-microsoft-windows-mobile-broadband-accounts-mno-metadata-parser",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 77,
+      "Id": "task.-microsoft-windows-power-efficiency-diagnostics-analyzesystem",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 78,
+      "Id": "task.-microsoft-windows-printing-eduprintprov",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 79,
+      "Id": "task.-microsoft-windows-recoveryenvironment-verifywinre",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 80,
+      "Id": "task.-microsoft-windows-shell-familysafetymonitor",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 81,
+      "Id": "task.-microsoft-windows-shell-familysafetyrefreshtask",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 82,
+      "Id": "task.-microsoft-windows-softwareprotectionplatform-svcrestarttasklogon",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 83,
+      "Id": "task.-microsoft-windows-systemrestore-sr",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 84,
+      "Id": "task.-microsoft-windows-windows-defender-windows-defender-scheduled-scan",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 85,
+      "Id": "task.-microsoft-windows-windows-defender-windows-defender-verification",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 86,
+      "Id": "task.-microsoft-windows-windows-media-sharing-updatelibrary",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 87,
+      "Id": "task.-microsoft-windows-windowscolorsystem-calibration-loader",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 88,
+      "Id": "feature.legacycomponents",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Disabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled"
+      }
+    },
+    {
+      "Sequence": 89,
+      "Id": "feature.directplay",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Disabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled"
+      }
+    },
+    {
+      "Sequence": 90,
+      "Id": "feature.telnetclient",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Disabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled"
+      }
+    },
+    {
+      "Sequence": 91,
+      "Id": "feature.microsoft-windows-subsystem-linux",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Disabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled"
+      }
+    },
+    {
+      "Sequence": 92,
+      "Id": "feature.hypervisorplatform",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Disabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled"
+      }
+    },
+    {
+      "Sequence": 93,
+      "Id": "feature.virtualmachineplatform",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Disabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled"
+      }
+    },
+    {
+      "Sequence": 94,
+      "Id": "feature.microsoft-hyper-v-tools-all",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Disabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled"
+      }
+    },
+    {
+      "Sequence": 95,
+      "Id": "feature.microsoft-hyper-v-management-powershell",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Disabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled"
+      }
+    },
+    {
+      "Sequence": 96,
+      "Id": "feature.printing-xpsservices-features",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Enabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Disabled"
+      }
+    },
+    {
+      "Sequence": 97,
+      "Id": "feature.workfolders-client",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Enabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Disabled"
+      }
+    },
+    {
+      "Sequence": 98,
+      "Id": "feature.microsoftwindowspowershellv2",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Enabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Disabled"
+      }
+    },
+    {
+      "Sequence": 99,
+      "Id": "feature.microsoftwindowspowershellv2root",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Enabled"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Disabled"
+      }
+    },
+    {
+      "Sequence": 100,
+      "Id": "app.provisioning.microsoft.bingweather",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 101,
+      "Id": "app.user.microsoft.bingweather",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 102,
+      "Id": "app.user.microsoft.copilot",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 103,
+      "Id": "app.provisioning.microsoft.gethelp",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 104,
+      "Id": "app.user.microsoft.gethelp",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 105,
+      "Id": "app.provisioning.microsoft.getstarted",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 106,
+      "Id": "app.user.microsoft.getstarted",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 107,
+      "Id": "app.provisioning.microsoft.microsoftofficehub",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 108,
+      "Id": "app.user.microsoft.microsoftofficehub",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 109,
+      "Id": "app.provisioning.microsoft.microsoftsolitairecollection",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 110,
+      "Id": "app.user.microsoft.microsoftsolitairecollection",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 111,
+      "Id": "app.provisioning.microsoft.microsoftstickynotes",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 112,
+      "Id": "app.user.microsoft.microsoftstickynotes",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 113,
+      "Id": "app.provisioning.microsoft.mixedreality.portal",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 114,
+      "Id": "app.user.microsoft.mixedreality.portal",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 115,
+      "Id": "app.provisioning.microsoft.office.onenote",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 116,
+      "Id": "app.user.microsoft.office.onenote",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 117,
+      "Id": "app.provisioning.microsoft.people",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 118,
+      "Id": "app.user.microsoft.people",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 119,
+      "Id": "app.provisioning.microsoft.wallet",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 120,
+      "Id": "app.user.microsoft.wallet",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 121,
+      "Id": "app.provisioning.microsoft.windowscommunicationsapps",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 122,
+      "Id": "app.user.microsoft.windowscommunicationsapps",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 123,
+      "Id": "app.provisioning.microsoft.windowsfeedbackhub",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 124,
+      "Id": "app.user.microsoft.windowsfeedbackhub",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 125,
+      "Id": "app.provisioning.microsoft.windowsmaps",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 126,
+      "Id": "app.user.microsoft.windowsmaps",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 127,
+      "Id": "app.provisioning.microsoft.xbox.tcui",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 128,
+      "Id": "app.user.microsoft.xbox.tcui",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 129,
+      "Id": "app.provisioning.microsoft.xboxapp",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 130,
+      "Id": "app.user.microsoft.xboxapp",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 131,
+      "Id": "app.provisioning.microsoft.xboxgameoverlay",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 132,
+      "Id": "app.user.microsoft.xboxgameoverlay",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 133,
+      "Id": "app.provisioning.microsoft.xboxgamingoverlay",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 134,
+      "Id": "app.user.microsoft.xboxgamingoverlay",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 135,
+      "Id": "app.provisioning.microsoft.xboxidentityprovider",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 136,
+      "Id": "app.provisioning.microsoft.xboxspeechtotextoverlay",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 137,
+      "Id": "app.user.microsoft.xboxspeechtotextoverlay",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 138,
+      "Id": "app.provisioning.microsoft.yourphone",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 139,
+      "Id": "app.user.microsoft.yourphone",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 140,
+      "Id": "app.provisioning.microsoft.zunemusic",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 141,
+      "Id": "app.user.microsoft.zunemusic",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 142,
+      "Id": "app.provisioning.microsoft.zunevideo",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 143,
+      "Id": "app.user.microsoft.zunevideo",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 144,
+      "Id": "service.windefend",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "demand"
+      }
+    },
+    {
+      "Sequence": 145,
+      "Id": "service.wdnissvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 146,
+      "Id": "service.sense",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 147,
+      "Id": "task.-microsoft-windows-appid-edp-policy-manager",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 148,
+      "Id": "task.-microsoft-windows-languagecomponentsinstaller-uninstallation",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 149,
+      "Id": "task.-microsoft-windows-ras-mobilitymanager",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 150,
+      "Id": "task.-microsoft-windows-softwareprotectionplatform-svcrestarttasknetwork",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 151,
+      "Id": "task.-microsoft-windows-updateorchestrator-schedule-wake-to-work",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 152,
+      "Id": "task.-microsoft-windows-wof-wim-hash-validation",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 153,
+      "Id": "audit.-0cce9212-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 3
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 154,
+      "Id": "audit.-0cce9214-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 3
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 155,
+      "Id": "audit.-0cce9210-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 156,
+      "Id": "audit.-0cce9215-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 3
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 157,
+      "Id": "audit.-0cce9216-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 158,
+      "Id": "audit.-0cce9217-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 159,
+      "Id": "audit.-0cce921b-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 160,
+      "Id": "audit.-0cce9243-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 3
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 161,
+      "Id": "audit.-0cce922f-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 162,
+      "Id": "audit.-0cce9230-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 163,
+      "Id": "audit.-0cce9237-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 164,
+      "Id": "audit.-0cce9235-69ae-11d9-bed3-505054503030",
+      "Kind": "AuditPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 165,
+      "Id": "security.firewall-notify-on-listen.domain",
+      "Kind": "FirewallNotification",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 166,
+      "Id": "security.firewall-notify-on-listen.private",
+      "Kind": "FirewallNotification",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 167,
+      "Id": "security.firewall-notify-on-listen.public",
+      "Kind": "FirewallNotification",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 168,
+      "Id": "capability.language.basic-en-gb-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 169,
+      "Id": "capability.language.fonts.arab-und-arab-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 170,
+      "Id": "capability.language.fonts.beng-und-beng-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 171,
+      "Id": "capability.language.fonts.cans-und-cans-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 172,
+      "Id": "capability.language.fonts.cher-und-cher-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 173,
+      "Id": "capability.language.fonts.deva-und-deva-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 174,
+      "Id": "capability.language.fonts.ethi-und-ethi-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 175,
+      "Id": "capability.language.fonts.gujr-und-gujr-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 176,
+      "Id": "capability.language.fonts.guru-und-guru-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 177,
+      "Id": "capability.language.fonts.hans-und-hans-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 178,
+      "Id": "capability.language.fonts.hant-und-hant-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 179,
+      "Id": "capability.language.fonts.hebr-und-hebr-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 180,
+      "Id": "capability.language.fonts.jpan-und-jpan-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 181,
+      "Id": "capability.language.fonts.khmr-und-khmr-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 182,
+      "Id": "capability.language.fonts.knda-und-knda-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 183,
+      "Id": "capability.language.fonts.kore-und-kore-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 184,
+      "Id": "capability.language.fonts.laoo-und-laoo-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 185,
+      "Id": "capability.language.fonts.mlym-und-mlym-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 186,
+      "Id": "capability.language.fonts.orya-und-orya-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 187,
+      "Id": "capability.language.fonts.paneuropeansupplementalfonts-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 188,
+      "Id": "capability.language.fonts.sinh-und-sinh-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 189,
+      "Id": "capability.language.fonts.syrc-und-syrc-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 190,
+      "Id": "capability.language.fonts.taml-und-taml-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 191,
+      "Id": "capability.language.fonts.telu-und-telu-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 192,
+      "Id": "capability.language.fonts.thai-und-thai-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 193,
+      "Id": "followup.explorer-advanced.snapassist",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 194,
+      "Id": "followup.explorer-advanced.jointresize",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 195,
+      "Id": "followup.cdp.romesdkchanneluserauthzpolicy",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 196,
+      "Id": "followup.cdp.cdpsessionuserauthzpolicy",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 197,
+      "Id": "followup.searchsettings.safesearchmode",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 198,
+      "Id": "followup.searchsettings.ismsacloudsearchenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 199,
+      "Id": "followup.searchsettings.isaadcloudsearchenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 200,
+      "Id": "followup.searchsettings.isdevicesearchhistoryenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 201,
+      "Id": "followup.tablettip-1.7.enableautocorrection",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 202,
+      "Id": "followup.tablettip-1.7.enablespellchecking",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 203,
+      "Id": "followup.tablettip-1.7.enablecompatibilitykeyboard",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 204,
+      "Id": "followup.input-settings.enableexpressiveinputemojimultipleselection",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 205,
+      "Id": "followup.inputpersonalization-traineddatastore.harvestcontacts",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 206,
+      "Id": "followup.personalization-settings.acceptedprivacypolicy",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 207,
+      "Id": "followup.narrator-noroam.winenterlaunchenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 208,
+      "Id": "followup.narrator-noroam.onlineservicesenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 209,
+      "Id": "followup.narrator-narratorhome.autostart",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 210,
+      "Id": "followup.closedcaptioning.captionopacity",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 211,
+      "Id": "followup.closedcaptioning.captioncolor",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 212,
+      "Id": "followup.closedcaptioning.captionfontstyle",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 213,
+      "Id": "followup.closedcaptioning.captionedgeeffect",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 214,
+      "Id": "followup.closedcaptioning.backgroundcolor",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 2
+      }
+    },
+    {
+      "Sequence": 215,
+      "Id": "followup.closedcaptioning.backgroundopacity",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 3
+      }
+    },
+    {
+      "Sequence": 216,
+      "Id": "followup.voiceactivation-userpreferenceforallapps.agentactivationenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 217,
+      "Id": "followup.appmodelunlock.allowdevelopmentwithoutdevlicense",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 218,
+      "Id": "followup.background.microsoft.mspaint_8wekyb3d8bbwe.disabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 219,
+      "Id": "followup.background.microsoft.mspaint_8wekyb3d8bbwe.disabledbyuser",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 220,
+      "Id": "followup.background.microsoft.windows.photos_8wekyb3d8bbwe.disabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 221,
+      "Id": "followup.background.microsoft.windows.photos_8wekyb3d8bbwe.disabledbyuser",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 222,
+      "Id": "followup.background.microsoft.windowsalarms_8wekyb3d8bbwe.disabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 223,
+      "Id": "followup.background.microsoft.windowsalarms_8wekyb3d8bbwe.disabledbyuser",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 224,
+      "Id": "followup.background.microsoft.windowscalculator_8wekyb3d8bbwe.disabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 225,
+      "Id": "followup.background.microsoft.windowscalculator_8wekyb3d8bbwe.disabledbyuser",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 226,
+      "Id": "followup.background.microsoft.windowssoundrecorder_8wekyb3d8bbwe.disabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 227,
+      "Id": "followup.background.microsoft.windowssoundrecorder_8wekyb3d8bbwe.disabledbyuser",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 228,
+      "Id": "followup.background.microsoft.windowsstore_8wekyb3d8bbwe.disabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 229,
+      "Id": "followup.background.microsoft.windowsstore_8wekyb3d8bbwe.disabledbyuser",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 230,
+      "Id": "followup.consent.bluetoothsync",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "String",
+        "Value": "Allow"
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "String",
+        "Value": "Deny"
+      }
+    },
+    {
+      "Sequence": 231,
+      "Id": "followup.input.web-language-list",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 232,
+      "Id": "followup.printer.legacy-default",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 233,
+      "Id": "followup.developer.app-source",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "String",
+        "Value": "Anywhere"
+      }
+    },
+    {
+      "Sequence": 234,
+      "Id": "followup.policy.system.enableactivityfeed",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 235,
+      "Id": "followup.policy.system.publishuseractivities",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 236,
+      "Id": "followup.policy.system.uploaduseractivities",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 237,
+      "Id": "followup.policy.system.enablecdp",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 238,
+      "Id": "followup.policy.sync.disablesettingsync",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 2
+      }
+    },
+    {
+      "Sequence": 239,
+      "Id": "followup.policy.sync.disablesettingsyncuseroverride",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 240,
+      "Id": "followup.policy.sync.disableapplicationsettingsync",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 2
+      }
+    },
+    {
+      "Sequence": 241,
+      "Id": "followup.policy.sync.disableapplicationsettingsyncuseroverride",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 242,
+      "Id": "followup.policy.appprivacy.letappsactivatewithvoice",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 2
+      }
+    },
+    {
+      "Sequence": 243,
+      "Id": "followup.policy.appprivacy.letappsactivatewithvoiceabovelock",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 2
+      }
+    },
+    {
+      "Sequence": 244,
+      "Id": "followup.policy.appprivacy.letappssyncwithdevices",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 2
+      }
+    },
+    {
+      "Sequence": 245,
+      "Id": "followup.suggestions.silentinstalledappsenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 246,
+      "Id": "followup.suggestions.oempreinstalledappsenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 247,
+      "Id": "followup.suggestions.preinstalledappsenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 248,
+      "Id": "followup.suggestions.systempanesuggestionsenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 249,
+      "Id": "followup.suggestions.softlandingenabled",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 250,
+      "Id": "followup.policy.cloudcontent.disablewindowsspotlightfeatures",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 251,
+      "Id": "followup.policy.cloudcontent.disablewindowsspotlightonactioncenter",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 252,
+      "Id": "followup.policy.cloudcontent.disablewindowsspotlightonsettings",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 253,
+      "Id": "followup.policy.cloudcontent.disablewindowsspotlightwindowswelcomeexperience",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 254,
+      "Id": "followup.policy.cloudcontent.disablethirdpartysuggestions",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 255,
+      "Id": "followup.wallpaper.picture-mode",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 256,
+      "Id": "followup.wallpaper.desktop",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "String",
+        "ValueOmitted": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "String",
+        "ValueOmitted": true
+      }
+    },
+    {
+      "Sequence": 257,
+      "Id": "followup.wallpaper.history",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "String",
+        "ValueOmitted": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "String",
+        "ValueOmitted": true
+      }
+    },
+    {
+      "Sequence": 258,
+      "Id": "followup.taskbar.copilot",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 259,
+      "Id": "followup.taskbar.people",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      }
+    },
+    {
+      "Sequence": 260,
+      "Id": "followup.security.health-startup",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Type": "ExpandString",
+        "ValueOmitted": true
+      },
+      "Expected": {
+        "Exists": false
+      }
+    },
+    {
+      "Sequence": 261,
+      "Id": "followup.onedrive.prevent-startup",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "Binary",
+        "ValueOmitted": true
+      }
+    },
+    {
+      "Sequence": 262,
+      "Id": "followup.shell.portable-layout",
+      "Kind": "ManagedShellLayout",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "ValueOmitted": true
+      }
+    },
+    {
+      "Sequence": 263,
+      "Id": "followup.shell.layout-file",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "String",
+        "ValueOmitted": true
+      }
+    },
+    {
+      "Sequence": 264,
+      "Id": "followup.shell.layout-enabled",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 265,
+      "Id": "followup.shell.store-pinning",
+      "Kind": "GroupPolicy",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 1
+      }
+    },
+    {
+      "Sequence": 266,
+      "Id": "app.provisioning.microsoft.skypeapp",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 267,
+      "Id": "app.user.microsoft.skypeapp",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    }
+  ]
+}

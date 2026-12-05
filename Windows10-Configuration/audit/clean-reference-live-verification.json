@@ -1,0 +1,5304 @@
+[
+  {
+    "Id": "capability.language.basic-ja-jp-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.basic-nl-nl-0.0.1.0",
+    "Category": "Input",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "Failed",
+    "DeploymentDetail": "Access is denied.\r\n"
+  },
+  {
+    "Id": "capability.language.basic-pl-pl-0.0.1.0",
+    "Category": "Input",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "Failed",
+    "DeploymentDetail": "Access is denied.\r\n"
+  },
+  {
+    "Id": "capability.language.handwriting-nl-nl-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.ocr-en-gb-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.ocr-en-us-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.ocr-nl-nl-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.ocr-pl-pl-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.mathrecognizer-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.openssh.client-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.openssh.server-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components, Security"
+  },
+  {
+    "Id": "capability.print.management.console-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.tools.graphics.directx-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.basic-en-us-0.0.1.0",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "input.user-international",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or restart to refresh the display language, regional formats and input methods."
+  },
+  {
+    "Id": "input.system-international",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify the active locale and ANSI code page in a new Windows PowerShell process."
+  },
+  {
+    "Id": "input.sign-in-keyboards",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify the keyboard selector on the sign-in screen."
+  },
+  {
+    "Id": "input.machine-scancode-map",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart to activate both keyboard remaps."
+  },
+  {
+    "Id": "gpo.machine.policies-explorer.nodrivetypeautorun",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.policies-explorer.noautorun",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.policies-explorer.allowonlinetips",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.policies-explorer.nowelcomescreen",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.policies-ext.ignoreframeapprovalcheck",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.policies-ext.disableaddonloadtimeperformancenotifications",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-biometrics.enabled",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.biometrics-credential-provider.domain-accounts",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.biometrics-credential-provider.enabled",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.useadvancedstartup",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.enablebdewithnotpm",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.usetpm",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.usetpmpin",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.usetpmkey",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.usetpmkeypin",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.ospassphrase",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.ospassphrasecomplexity",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.ospassphraselength",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.ospassphraseasciionly",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.rdvpassphrase",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.rdvenforcepassphrase",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.rdvpassphrasecomplexity",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.rdvpassphraselength",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.fdvpassphrase",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.fdvenforcepassphrase",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "Failed",
+    "DeploymentDetail": "Exception calling \"Set\" with \"8\" argument(s): \"The process cannot access the file because it is being used by another process. (Exception from HRESULT: 0x80070020)\""
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.fdvpassphrasecomplexity",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.fdvpassphraselength",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-fve.useenhancedpin",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-inputpersonalization.allowinputpersonalization",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-inputpersonalization.restrictimplicittextcollection",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-inputpersonalization.restrictimplicitinkcollection",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-internet-explorer.allowservicepoweredqsa",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoftedge-phishingfilter.enabledv9",
+    "Category": "Edge",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.microsoftedge-phishingfilter.preventoverride",
+    "Category": "Edge",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.microsoft-sqmclient.corporatesqmurl",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.sqmclient-windows.studyid",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-cloudcontent.disablesoftlanding",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-cloudcontent.disablecloudoptimizedcontent",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-cloudcontent.disablewindowsconsumerfeatures",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-datacollection.allowtelemetry",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-edgeui.allowedgeswipe",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-edgeui.disablehelpsticker",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-gamedvr.allowgamedvr",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-homegroup.disablehomegroup",
+    "Category": "Network",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-locationandsensors.disablelocation",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-locationandsensors.disablelocationscripting",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-locationandsensors.disablesensors",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-locationandsensors.disablewindowslocationprovider",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-onedrive.disablefilesyncngsc",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-onedrive.disablefilesync",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-onedrive.disablelibrariesdefaultsavetoonedrive",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-onedrive.disablemeterednetworkfilesync",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-personalization.nolockscreen",
+    "Category": "Personalization",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "Failed",
+    "DeploymentDetail": "Exception calling \"Set\" with \"8\" argument(s): \"The process cannot access the file because it is being used by another process. (Exception from HRESULT: 0x80070020)\""
+  },
+  {
+    "Id": "gpo.machine.windows-system.enablesmartscreen",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-system.shellsmartscreenlevel",
+    "Category": "Security",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-system.disableacrylicbackgroundonlogon",
+    "Category": "GroupPolicy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-feeds.enablefeeds",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.primaryintranetsearchscopeurl",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.secondaryintranetsearchscopeurl",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.allowcloudsearch",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.allowcortana",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.allowcortanaabovelock",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.allowcortanainaad",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.allowcortanainaadpathoobe",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.allowsearchtouselocation",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.allowindexingencryptedstoresoritems",
+    "Category": "Privacy",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.disablewebsearch",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.connectedsearchuseweb",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.connectedsearchusewebovermeteredconnections",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windows-search.autoindexsharedfolders",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windowsupdate.setactivehours",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windowsupdate.activehoursstart",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windowsupdate.activehoursend",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-windowsupdate.setautorestartnotificationdisable",
+    "Category": "WindowsUpdate",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windowsupdate-au.noauasdefaultshutdownoption",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windowsupdate-au.alwaysautorebootatscheduledtime",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windowsupdate-au.alwaysautorebootatscheduledtimeminutes",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windowsupdate-au.noautorebootwithloggedonusers",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-windows-defender.allowfastservicestartup",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.microsoft-windows-defender.servicekeepalive",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-real-time-protection.disablerealtimemonitoring",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-real-time-protection.disablebehaviormonitoring",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-real-time-protection.disableioavprotection",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-real-time-protection.disableonaccessprotection",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-real-time-protection.disablerawwritenotification",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-real-time-protection.disablescanonrealtimeenable",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-reporting.disableenhancednotifications",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-ux-configuration.notification_suppress",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-ux-configuration.suppressrebootnotification",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-security-center-family-options.uilockdown",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-security-center-notifications.disablenotifications",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-defender-security-center-notifications.disableenhancednotifications",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-nt-printers.kmprintersareblocked",
+    "Category": "GroupPolicy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.windows-nt-security-center.securitycenterindomain",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.machine.windows-nt-terminal-services.fdisableccm",
+    "Category": "GroupPolicy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.microsoft-windowsstore.disableosupgrade",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.machine.control-filesystem.longpathsenabled",
+    "Category": "Performance",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart and verify local policy processing."
+  },
+  {
+    "Id": "gpo.user.policies-attachments.savezoneinformation",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "gpo.user.policies-explorer.nosmballoontip",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out and check the intended profile after policy processing."
+  },
+  {
+    "Id": "gpo.user.policies-explorer.hidescameetnow",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out and check the intended profile after policy processing."
+  },
+  {
+    "Id": "gpo.user.windows-explorer.showrunasdifferentuserinstart",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out and check the intended profile after policy processing."
+  },
+  {
+    "Id": "gpo.user.windows-explorer.nowindowminimizingshortcuts",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out and check the intended profile after policy processing."
+  },
+  {
+    "Id": "gpo.user.windows-explorer.hidepeoplebar",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out and check the intended profile after policy processing."
+  },
+  {
+    "Id": "gpo.user.windows-explorer.noballoonfeatureadvertisements",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "Local policy file and live registry agree.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out and check the intended profile after policy processing."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.newtabpagecontentenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.newtabpagebingchatenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.newtabpageapplauncherenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.newtabpagehidedefaulttopsites",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.showrecommendationsenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.promotionaltabsenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.spotlightexperiencesandrecommendationsenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.defaultbrowsersettingscampaignenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.newtabpagequicklinksenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.microsoftedgeinsiderpromotionenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.hidefirstrunexperience",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.edgeshoppingassistantenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.hubssidebarenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.allowbrowsingwithcopilot",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.copilotnewtabpageenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.microsoft365copilotchaticonenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.copilotpagecontext",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.builtinaiapisenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.composeinlineenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.aigenthemesenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.genailocalfoundationalmodelsettings",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.edgehistoryaisearchenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.allowgamesmenu",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.allowsurfgame",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.autoimportatfirstrun",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.backgroundmodeenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.bingadssuppression",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.browsersignin",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.cloudprofilereportingenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.copilotpagecontextenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.defaultnotificationssetting",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.edge3pserptelemetryenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.edgeassetdeliveryserviceenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.edgeentracopilotpagecontext",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.edgeopeninsidebarenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.edgewalletcheckoutenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.edgeworkspacesenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.familysafetysettingsenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.livecaptionsallowed",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.livevideotranslationenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.m365authpopupsinworkenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.m365linksautoopencopilotenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.newtabpagecompanylogoenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.passwordmonitorallowed",
+    "Category": "Edge",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.paymentmethodqueryenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.performancedetectorenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.personalizationreportingenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.pictureinpictureoverlayenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.promotionsenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.seamlesswebtobrowsersigninenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.searchinsidebarenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.searchbarisenabledonstartup",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.sharebrowsinghistorywithcopilotsearchallowed",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.showacrobatsubscriptionbutton",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.showmicrosoftrewards",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.showofficeshortcutinfavoritesbar",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.startupboostenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.suppressunsupportedoswarning",
+    "Category": "Edge",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.syncdisabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.uploadfromphoneenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.userfeedbackallowed",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.visualsearchenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.walletdonationenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.watermarkenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.webappinstallbyuserenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.webwidgetallowed",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.whatsnewpageforentraprofilesenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.windowshelloforhttpauthenabled",
+    "Category": "Edge",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.configureonpremisesaccountautosignin",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.implicitsigninenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.inappsupportenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.localbrowserdatashareenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.proactiveauthworkflowenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.webtobrowsersigninenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.diagnosticdata",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.microsoft-edge.copilotmultitabenabled",
+    "Category": "Edge",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart Edge and check edge://policy."
+  },
+  {
+    "Id": "reg.hklm.windows-windowsupdate.disableosupgrade",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out before verifying the relevant Windows UI."
+  },
+  {
+    "Id": "reg.hklm.windows-windowsupdate.targetreleaseversion",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out before verifying the relevant Windows UI."
+  },
+  {
+    "Id": "reg.hklm.windows-windowsupdate.targetreleaseversioninfo",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out before verifying the relevant Windows UI."
+  },
+  {
+    "Id": "reg.hklm.windows-windowsupdate.productversion",
+    "Category": "WindowsUpdate",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out before verifying the relevant Windows UI."
+  },
+  {
+    "Id": "reg.hklm.policies-system.promptonsecuredesktop",
+    "Category": "Security",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "reg.hklm.policies-system.noconnecteduser",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "reg.hklm.policies-system.enablelinkedconnections",
+    "Category": "Network",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "reg.hklm.policies-system.verbosestatus",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out before verifying the relevant Windows UI."
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.hidefileext",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.hidden",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.showsuperhidden",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.showtypeoverlay",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.showstatusbar",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.launchto",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.separateprocess",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.navpaneexpandtocurrentfolder",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.navpaneshowallfolders",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.showinfotip",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.taskbarsmallicons",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.taskbaranimations",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.showtaskviewbutton",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.showcortanabutton",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.explorer-advanced.start_trackprogs",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-explorer.enableautotray",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-explorer.showfrequent",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-explorer.showrecent",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-autoplayhandlers.disableautoplay",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-visualeffects.visualfxsetting",
+    "Category": "Explorer",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.themes-personalize.colorprevalence",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.themes-personalize.enabletransparency",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.themes-personalize.appsuselighttheme",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.themes-personalize.systemuseslighttheme",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.windows-dwm.colorprevalence",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.windows-dwm.accentcolor",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.windows-dwm.enableaeropeek",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.explorer-accent.accentpalette",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.explorer-accent.startcolormenu",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.explorer-accent.accentcolormenu",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.dragfullwindows",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.fontsmoothing",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.fontsmoothingtype",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.menushowdelay",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.userpreferencesmask",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.screensaveactive",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.desktop-windowmetrics.minanimate",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-feeds.shellfeedstaskbarviewmode",
+    "Category": "Personalization",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "Failed",
+    "DeploymentDetail": "Exception calling \"SetValue\" with \"3\" argument(s): \"Attempted to perform an unauthorized operation.\""
+  },
+  {
+    "Id": "reg.hkcu.currentversion-search.searchboxtaskbarmode",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-search.bingsearchenabled",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-operationstatusmanager.enthusiastmode",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.explorer-cabinetstate.fullpath",
+    "Category": "Personalization",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-keyboard.keyboarddelay",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-keyboard.keyboardspeed",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-keyboard.initialkeyboardindicators",
+    "Category": "Input",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.mousespeed",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.mousethreshold1",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.mousethreshold2",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.mousesensitivity",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.mousetrails",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.swapmousebuttons",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.doubleclickheight",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.doubleclickwidth",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.doubleclickspeed",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.mousehoverheight",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.mousehoverwidth",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.mousehovertime",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-mouse.snaptodefaultbutton",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-accessibility.dynamicscrollbars",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.control-panel-accessibility.messageduration",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.accessibility-stickykeys.flags",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.accessibility-keyboard-response.flags",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.accessibility-togglekeys.flags",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.accessibility-soundsentry.flags",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.accessibility-highcontrast.flags",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.keyboard-layout-toggle.hotkey",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.keyboard-layout-toggle.language-hotkey",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.keyboard-layout-toggle.layout-hotkey",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.microsoft-clipboard.enableclipboardhistory",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.windowarrangementactive",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.snapsizing",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.dockmoving",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.mousewheelrouting",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.wheelscrolllines",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.control-panel-desktop.wheelscrollchars",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-sound.beep",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.control-panel-sound.extendedsounds",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.rotatinglockscreenenabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.rotatinglockscreenoverlayenabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.subscribedcontent-338389enabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.subscribedcontent-338388enabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.subscribedcontent-353698enabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.subscribedcontent-310093enabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.subscribedcontent-338393enabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.subscribedcontent-353694enabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.subscribedcontent-353696enabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-contentdeliverymanager.subscribedcontent-338387enabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-advertisinginfo.enabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.currentversion-privacy.tailoredexperienceswithdiagnosticdataenabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.microsoft-inputpersonalization.restrictimplicittextcollection",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.microsoft-inputpersonalization.restrictimplicitinkcollection",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-userprofileengagement.scoobesystemsettingenabled",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.multimedia-audio.userduckingpreference",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-gamedvr.appcaptureenabled",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.system-gameconfigstore.gamedvr_enabled",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.microsoft-gamebar.allowautogamemode",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.microsoft-gamebar.usenexusforgamebarenabled",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hklm.control-lsa.lmcompatibilitylevel",
+    "Category": "Security",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "reg.hklm.session-manager-power.hiberbootenabled",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart to verify the effective operating system behavior."
+  },
+  {
+    "Id": "reg.hklm.lanmanworkstation-parameters.disablebandwidththrottling",
+    "Category": "Network",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart to verify the effective operating system behavior."
+  },
+  {
+    "Id": "reg.hklm.consentstore-location.value",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.consentstore-appdiagnostics.value",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.documentslibrary-microsoft.windows.sechealthui_cw5n1h2txyewy.value",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.consentstore-email.value",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.consentstore-location.value",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.consentstore-phonecall.value",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.consentstore-phonecallhistory.value",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu.consentstore-useraccountinformation.value",
+    "Category": "Privacy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out where Windows caches the setting."
+  },
+  {
+    "Id": "reg.hkcu..default-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.appgpfault-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.ccselect-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.changetheme-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.close-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.criticalbatteryalarm-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.deviceconnect-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.devicedisconnect-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.devicefail-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.faxbeep-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.lowbatteryalarm-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.mailbeep-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.maximize-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.menucommand-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.menupopup-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.messagenudge-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.minimize-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.notification.default-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.im-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm10-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm2-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm3-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm4-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm5-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm6-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm7-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm8-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.alarm9-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call10-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call2-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call3-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call4-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call5-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call6-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call7-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call8-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.looping.call9-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.mail-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.proximity-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.reminder-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.notification.sms-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.open-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.printcomplete-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.proximityconnection-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.restoredown-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.restoreup-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.showband-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.systemasterisk-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.systemexclamation-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.systemhand-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.systemnotification-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.systemquestion-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.windowslogon-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.windowsuac-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.windowsunlock-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Sign out or reopen the sound settings and test the event."
+  },
+  {
+    "Id": "reg.hkcu.activatingdocument-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.blockedpopup-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.emptyrecyclebin-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.feeddiscovered-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.movemenuitem-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.navigating-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "reg.hkcu.securityband-.current.default",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": ""
+  },
+  {
+    "Id": "service.appvclient",
+    "Category": "Services",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.bcastdvruserservice",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.cdpsvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.cdpusersvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.diagtrack",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.dialogblockingservice",
+    "Category": "Services",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.lfsvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.mapsbroker",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.mskeyboardfilter",
+    "Category": "Services",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.onesyncsvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.pimindexmaintenancesvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.remoteaccess",
+    "Category": "Services",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.remoteregistry",
+    "Category": "Services",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.semgrsvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.shellhwdetection",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.shpamsvc",
+    "Category": "Services",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.tzautoupdate",
+    "Category": "Services",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.uevagentservice",
+    "Category": "Services",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.wbiosrvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.wscsvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "service.xblauthmanager",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.xblgamesave",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.xboxgipsvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "service.xboxnetapisvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-.net-framework-.net-framework-ngen-v4.0.30319-64-critical",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-.net-framework-.net-framework-ngen-v4.0.30319-critical",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-active-directory-rights-management-services-client-ad-rms-rights-policy-template-management-automated",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-active-directory-rights-management-services-client-ad-rms-rights-policy-template-management-manual",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-appid-policyconverter",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-appid-verifiedpublishercertstorecheck",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-application-experience-microsoft-compatibility-appraiser",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-application-experience-programdataupdater",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-application-experience-startupapptask",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-appxdeploymentclient-pre-staged-app-cleanup",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-autochk-proxy",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-clip-licenseimdsintegration",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-customer-experience-improvement-program-consolidator",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-customer-experience-improvement-program-usbceip",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-device-information-device",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-device-information-device-user",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-diagnosis-recommendedtroubleshootingscanner",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-diskdiagnostic-microsoft-windows-diskdiagnosticdatacollector",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-diskdiagnostic-microsoft-windows-diskdiagnosticresolver",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-file-classification-infrastructure-property-definition-sync",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-installservice-wakeupandcontinueupdates",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-installservice-wakeupandscanforupdates",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-location-notifications",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-location-windowsactiondialog",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-maintenance-winsat",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-maps-mapstoasttask",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-maps-mapsupdatetask",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-memorydiagnostic-runfullmemorydiagnostic",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-mobile-broadband-accounts-mno-metadata-parser",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-offline-files-background-synchronization",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-offline-files-logon-synchronization",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-power-efficiency-diagnostics-analyzesystem",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-printing-eduprintprov",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-recoveryenvironment-verifywinre",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-sharedpc-account-cleanup",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-shell-familysafetymonitor",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-shell-familysafetyrefreshtask",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-softwareprotectionplatform-svcrestarttasklogon",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-storage-tiers-management-storage-tiers-optimization",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-subscription-licenseacquisition",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-sysmain-hybriddrivecacheprepopulate",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-sysmain-hybriddrivecacherebalance",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-systemrestore-sr",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-unp-runupdatenotificationmgr",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-windows-defender-windows-defender-scheduled-scan",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-windows-defender-windows-defender-verification",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-windows-media-sharing-updatelibrary",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-windowscolorsystem-calibration-loader",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-workplace-join-automatic-device-join",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-workplace-join-device-sync",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-workplace-join-recovery-check",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-management-autopilot-detecthardwarechange",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-management-autopilot-remediatehardwarechange",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-management-provisioning-retry",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-management-provisioning-runonreboot",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "feature.legacycomponents",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components, Security"
+  },
+  {
+    "Id": "feature.directplay",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components, Security"
+  },
+  {
+    "Id": "feature.netfx3",
+    "Category": "WindowsFeatures",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "feature.telnetclient",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components, Security"
+  },
+  {
+    "Id": "feature.microsoft-windows-subsystem-linux",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "feature.hypervisorplatform",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "feature.virtualmachineplatform",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "feature.microsoft-hyper-v-tools-all",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "feature.microsoft-hyper-v-management-powershell",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "feature.printing-xpsservices-features",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "feature.workfolders-client",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "feature.smb1protocol",
+    "Category": "WindowsFeatures",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components, Security"
+  },
+  {
+    "Id": "feature.microsoftwindowspowershellv2",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components, Security"
+  },
+  {
+    "Id": "feature.microsoftwindowspowershellv2root",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components, Security"
+  },
+  {
+    "Id": "app.provisioning.microsoft.bingweather",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.bingweather",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.copilot",
+    "Category": "WindowsApps",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.copilot",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.edge.gameassist",
+    "Category": "WindowsApps",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.edge.gameassist",
+    "Category": "WindowsApps",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.gethelp",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.gethelp",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.getstarted",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.getstarted",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.microsoftofficehub",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.microsoftofficehub",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.microsoftsolitairecollection",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.microsoftsolitairecollection",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.microsoftstickynotes",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.microsoftstickynotes",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.mixedreality.portal",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.mixedreality.portal",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.office.onenote",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.office.onenote",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.people",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.people",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.wallet",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.wallet",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.windows.ai.copilot.provider",
+    "Category": "WindowsApps",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.windows.ai.copilot.provider",
+    "Category": "WindowsApps",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.windowscommunicationsapps",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.windowscommunicationsapps",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.windowsfeedbackhub",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.windowsfeedbackhub",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.windowsmaps",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.windowsmaps",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.xbox.tcui",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.xbox.tcui",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.xboxapp",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.xboxapp",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.xboxgameoverlay",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.xboxgameoverlay",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.xboxgamingoverlay",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.xboxgamingoverlay",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.xboxidentityprovider",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.xboxspeechtotextoverlay",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.xboxspeechtotextoverlay",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.yourphone",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.yourphone",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.zunemusic",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.zunemusic",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.provisioning.microsoft.zunevideo",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "app.user.microsoft.zunevideo",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "power.sleep-after.ac",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": "Target plan: High performance."
+  },
+  {
+    "Id": "power.sleep-after.dc",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": "Target plan: High performance."
+  },
+  {
+    "Id": "power.allow-wake-timers.ac",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Target plan: High performance. Setup reapplies the active plan if its indexes changed."
+  },
+  {
+    "Id": "power.allow-wake-timers.dc",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": "Target plan: High performance."
+  },
+  {
+    "Id": "power.minimum-processor-state.ac",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Target plan: High performance. Setup reapplies the active plan if its indexes changed."
+  },
+  {
+    "Id": "power.minimum-processor-state.dc",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": "Target plan: High performance."
+  },
+  {
+    "Id": "power.maximum-processor-state.ac",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": "Target plan: High performance."
+  },
+  {
+    "Id": "power.maximum-processor-state.dc",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": "Target plan: High performance."
+  },
+  {
+    "Id": "power.turn-off-display-after.ac",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Target plan: High performance. Setup reapplies the active plan if its indexes changed."
+  },
+  {
+    "Id": "power.turn-off-display-after.dc",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": "Target plan: High performance."
+  },
+  {
+    "Id": "power.console-lock-display-off-timeout.ac",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": "Target plan: High performance."
+  },
+  {
+    "Id": "power.console-lock-display-off-timeout.dc",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "AlreadyMatches",
+    "DeploymentDetail": "Target plan: High performance."
+  },
+  {
+    "Id": "power.power-button-action.ac",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Target plan: High performance. Setup reapplies the active plan if its indexes changed."
+  },
+  {
+    "Id": "power.sleep-button-action.ac",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "Target plan: High performance.",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Target plan: High performance. Setup reapplies the active plan if its indexes changed."
+  },
+  {
+    "Id": "power.active-plan",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Immediate."
+  },
+  {
+    "Id": "power.hibernate",
+    "Category": "Power",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Immediate; verify sleep and restart behavior."
+  },
+  {
+    "Id": "hardware.keyboard-wake",
+    "Category": "Hardware",
+    "Status": "NotApplicable",
+    "Detail": "Windows reports no standby state on this target.",
+    "DeploymentStatus": "NotApplicable",
+    "DeploymentDetail": "Windows reports no standby state on this target."
+  },
+  {
+    "Id": "input.time-zone",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Immediate."
+  },
+  {
+    "Id": "service.windefend",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "service.wdnissvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "service.sense",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-appid-edp-policy-manager",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-clip-license-validation",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-devicedirectoryclient-registerdevicelocationrightschange",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-devicedirectoryclient-registerdeviceperiodic24",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-languagecomponentsinstaller-uninstallation",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-ras-mobilitymanager",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-softwareprotectionplatform-svcrestarttasknetwork",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-updateorchestrator-reboot_ac",
+    "Category": "ScheduledTasks",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-updateorchestrator-reboot_battery",
+    "Category": "ScheduledTasks",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-updateorchestrator-schedule-maintenance-work",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-updateorchestrator-schedule-wake-to-work",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "task.-microsoft-windows-user-profile-service-hiveuploadtask",
+    "Category": "ScheduledTasks",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges"
+  },
+  {
+    "Id": "task.-microsoft-windows-wof-wim-hash-validation",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "SystemChanges, Security"
+  },
+  {
+    "Id": "audit.-0cce9211-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9212-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9213-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9214-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9210-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9215-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9216-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9217-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9218-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9219-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce921a-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce921b-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce921c-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9243-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9247-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9249-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce924b-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce921d-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce921e-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce921f-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9220-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9221-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9222-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9223-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9224-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9225-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9226-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9227-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9244-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9245-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9246-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9229-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce922a-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9228-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce922b-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce922c-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce922d-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce922e-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9248-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce924a-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce922f-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9230-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9231-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9232-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9233-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9234-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9236-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9237-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9238-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9239-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce923a-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9235-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce923b-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce923c-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce923d-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce923e-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9240-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9241-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce9242-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "audit.-0cce923f-69ae-11d9-bed3-505054503030",
+    "Category": "AuditPolicy",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "input.sign-in-num-lock",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out and back in."
+  },
+  {
+    "Id": "input.filterkeys-auto-repeat-delay",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out and back in."
+  },
+  {
+    "Id": "input.filterkeys-auto-repeat-rate",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out and back in."
+  },
+  {
+    "Id": "input.filterkeys-acceptance-delay",
+    "Category": "Input",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out and back in."
+  },
+  {
+    "Id": "audio.game-dvr-fullscreen-behavior",
+    "Category": "Audio",
+    "Status": "Matches",
+    "Detail": "",
+    "DeploymentStatus": "Applied",
+    "DeploymentDetail": "Restart or sign out and back in."
+  },
+  {
+    "Id": "security.firewall-notify-on-listen.domain",
+    "Category": "Security",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "security.firewall-notify-on-listen.private",
+    "Category": "Security",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "security.firewall-notify-on-listen.public",
+    "Category": "Security",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Security"
+  },
+  {
+    "Id": "capability.language.basic-en-gb-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.arab-und-arab-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.beng-und-beng-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.cans-und-cans-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.cher-und-cher-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.deva-und-deva-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.ethi-und-ethi-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.gujr-und-gujr-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.guru-und-guru-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.hans-und-hans-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.hant-und-hant-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.hebr-und-hebr-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.jpan-und-jpan-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.khmr-und-khmr-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.knda-und-knda-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.kore-und-kore-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.laoo-und-laoo-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.mlym-und-mlym-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.orya-und-orya-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.paneuropeansupplementalfonts-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.sinh-und-sinh-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.syrc-und-syrc-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.taml-und-taml-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.telu-und-telu-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "capability.language.fonts.thai-und-thai-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest.",
+    "DeploymentStatus": "OptInRequired",
+    "DeploymentDetail": "Components"
+  },
+  {
+    "Id": "manual.display",
+    "Category": "Hardware",
+    "Status": "ManualReview",
+    "Detail": "Choose a suitable mode for the target monitor and driver in Windows display settings. The source used 2560×1440 at 165 Hz, 32 bpp. Review scaling, HDR, calibration and per-app graphics preferences."
+  },
+  {
+    "Id": "manual.device-install",
+    "Category": "Hardware",
+    "Status": "ManualReview",
+    "Detail": "The source explicitly blocks device IDs and device instance IDs, including retroactive enforcement. Re-identify the devices and confirm their roles on the target before configuring equivalent Device Installation Restrictions. No source device IDs were retained."
+  },
+  {
+    "Id": "manual.wake-check",
+    "Category": "Hardware",
+    "Status": "ManualReview",
+    "Detail": "Test waking the target from its available standby state with the intended keyboard. Check pointer and network wake as well. Modern Standby system events, firmware, and shared devices can require manual review."
+  },
+  {
+    "Id": "manual.hardware-power",
+    "Category": "Hardware",
+    "Status": "ManualReview",
+    "Detail": "Source disk timeout, USB selective suspend, PCIe link state, cooling, boost, and other device or processor-specific indexes are recorded in the source audit. Hibernation is disabled, so the captured hybrid sleep and hibernate-after indexes are reference values."
+  },
+  {
+    "Id": "manual.theme-assets",
+    "Category": "Personalization",
+    "Status": "ManualReview",
+    "Detail": "Wallpaper and active theme reference external or generated assets. Choose target assets separately. Recreate Start and taskbar pins, notification overrides, saved views and custom context menus visibly."
+  },
+  {
+    "Id": "manual.shell-extensions",
+    "Category": "Explorer",
+    "Status": "ManualReview",
+    "Detail": "Review context menu handlers and startup items on the target. Counts were captured without private commands, COM identifiers, pin histories, or third-party configuration."
+  },
+  {
+    "Id": "manual.audio-endpoints",
+    "Category": "Audio",
+    "Status": "ManualReview",
+    "Detail": "Set target-specific default playback and recording endpoints, communications endpoint roles, mix formats, enhancements, spatial audio and app volume in Sound settings. Verify Communications is Do nothing and test the captured event sounds."
+  },
+  {
+    "Id": "manual.sound-scheme-label",
+    "Category": "Audio",
+    "Status": "ManualReview",
+    "Detail": "The selected source sound scheme label was redacted. The active event map is captured separately. Save it as a new scheme in the target Sound control panel if desired."
+  },
+  {
+    "Id": "manual.credential-delegation",
+    "Category": "Security",
+    "Status": "ManualReview",
+    "Detail": "Source local policy permits delegating saved credentials, including NTLM-only targets. The target allowlists were deliberately omitted. Review policy scope and verify each target before reproducing this setting manually."
+  },
+  {
+    "Id": "manual.security-effective",
+    "Category": "Security",
+    "Status": "ManualReview",
+    "Detail": "Defender and tamper protection were inactive in the observed provider output. Verify the target protection state separately from policy keys, and review the observed firewall rule metadata and exploit protection. Advanced system audit state is reproduced only with the Security opt-in."
+  },
+  {
+    "Id": "manual.processor-mitigations",
+    "Category": "Security",
+    "Status": "ManualReview",
+    "Detail": "Source FeatureSettingsOverride and FeatureSettingsOverrideMask both equal 3. This hardware- and patch-dependent security configuration requires manual review on the target processor."
+  },
+  {
+    "Id": "manual.windows-local-account",
+    "Category": "Security",
+    "Status": "ManualReview",
+    "Detail": "Set up a local Windows administrator during or after installation and test a second sign-in before enabling the observed Microsoft account block. The Windows user auth ADMX DisableUserAuth value was not observed. Browser account policy is independent."
+  },
+  {
+    "Id": "manual.restart-behavior",
+    "Category": "WindowsUpdate",
+    "Status": "ManualReview",
+    "Detail": "Source policy set active hours 00:00–23:00, signed-in restart suppression, and muted restart notifications. AUOptions was absent. The elevated audit found Reboot_AC and Reboot_Battery tasks disabled. Their opt-in restoration may be blocked or later reversed by servicing."
+  },
+  {
+    "Id": "manual.servicing",
+    "Category": "WindowsFeatures",
+    "Status": "ManualReview",
+    "Detail": "The elevated DISM audit captured all 135 listed optional features, 347 capability entries and 21 Microsoft provisioned app entries. Review the nonselected servicing states against your baseline before removing a capability or payload."
+  },
+  {
+    "Id": "manual.provisioning",
+    "Category": "WindowsApps",
+    "Status": "ManualReview",
+    "Detail": "Review marker-based package choices and any package returning in a feature or Store update. Elevated DISM showed none of the 25 marker families provisioned. One marked family, Microsoft.XboxIdentityProvider, remained registered for the source profile. Preserve that distinction."
+  },
+  {
+    "Id": "manual.network-config",
+    "Category": "Network",
+    "Status": "ManualReview",
+    "Detail": "Re-enter target-specific DNS, IP, VPN and sharing configuration separately. The audit retains family, assignment and count data. Shares, network names and addresses were omitted. SMB guest and signing settings are inventoried and need a deliberate security decision."
+  },
+  {
+    "Id": "manual.boot-recovery",
+    "Category": "Power",
+    "Status": "ManualReview",
+    "Detail": "Source Windows Recovery Environment and BCD recovery were enabled. The current boot entry used Standard boot menu, NX OptIn, automatic hypervisor launch and debugging off. Recheck the target and preserve its own recovery and volume identifiers."
+  },
+  {
+    "Id": "manual.storage-and-memory",
+    "Category": "Performance",
+    "Status": "ManualReview",
+    "Detail": "Source pagefile management is automatic. Check indexing locations, disk optimization/media, storage policies and graphics acceleration in the target UI. Only portable, supported power controls are automated."
+  },
+  {
+    "Id": "manual.associations",
+    "Category": "Personalization",
+    "Status": "ManualReview",
+    "Detail": "Set default apps for the file types and protocols you use in Settings. The audit captured presence and known inbox handler IDs. Association hashes and third-party handlers are omitted."
+  },
+  {
+    "Id": "manual.edge-new-tab",
+    "Category": "Edge",
+    "Status": "ManualReview",
+    "Detail": "Verify modern Edge browser sign-in disabled, Microsoft feed off, and quick links retained via edge://policy. The source had no forced blank page URL. NewTabPageLocation requires a domain-joined, Entra-joined, or device-managed target."
+  },
+  {
+    "Id": "manual.policy-provenance",
+    "Category": "GroupPolicy",
+    "Status": "ManualReview",
+    "Detail": "The audit captured standard machine and user registry policy files and both RSoP scopes reported Local Group Policy. The local advanced-audit CSV contained no setting rows. The full security database, administrative role assignments, ACLs, management enrollment and custom policy extensions need manual review."
+  }
+]

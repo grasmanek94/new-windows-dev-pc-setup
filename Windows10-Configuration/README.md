@@ -1,6 +1,6 @@
 # Reproduce this Windows 10 configuration
 
-This project restores the captured settings from Windows 10 Pro 22H2 x64, build 19045.7846. It includes a read-only source audit, 737 settings with verification rules, and 21 manual checks. It also removes the specified inbox Microsoft apps.
+This project restores the captured settings from Windows 10 Pro 22H2 x64, build 19045.7846. It includes a read-only source audit, 736 settings with verification rules, and 21 manual checks. It also removes the specified inbox Microsoft apps.
 
 ## Run on a fresh target
 
@@ -68,7 +68,7 @@ Run the recovery helper from an elevated 64-bit Windows PowerShell window on the
 
 ## Start, taskbar, and wallpaper
 
-Setup stages a managed Start and taskbar layout that clears promoted Start tiles and keeps File Explorer as the inbox taskbar pin. Windows applies the layout at interactive sign-in. This policy manages the layout for the target computer. The wallpaper uses a local Windows image. Source app shortcuts and wallpaper files remain on the source PC. [Windows 10 taskbar layout behavior](https://learn.microsoft.com/en-us/windows/configuration/taskbar/pinned-apps?pivots=windows-10&tabs=intune)
+Setup clears the machine Start layout lock and its file reference so you can pin, unpin, and rearrange every Start tile. App removal and content delivery settings suppress promoted apps and suggestions. Set your taskbar pins in Windows after signing in. Setup blocks Microsoft Store taskbar pinning. The wallpaper uses a local Windows image. [Windows 10 Start layout behavior](https://learn.microsoft.com/en-us/windows/configuration/start/layout?pivots=windows-10&tabs=intune) · [Taskbar policy behavior](https://learn.microsoft.com/en-us/windows/configuration/taskbar/pinned-apps?pivots=windows-10&tabs=intune)
 
 ## Power and wake on different hardware
 

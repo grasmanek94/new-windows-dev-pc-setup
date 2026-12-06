@@ -1,6 +1,6 @@
 # Windows 10 configuration specification
 
-**Source** Windows 10 Pro 22H2 x64, build 19045.7846. The manifest contains 737 comparison entries. Each specifies a desired source state and a mechanism for restoring it on a fresh installation. Some service, task, feature and registry states may already match a clean install. They are retained as source state where applicable.
+**Source** Windows 10 Pro 22H2 x64, build 19045.7846. The manifest contains 736 comparison entries. Each specifies a desired source state and a mechanism for restoring it on a fresh installation. Some service, task, feature and registry states may already match a clean install. They are retained as source state where applicable.
 
 **Evidence and defaults** The audit directly observed policy records, registry values and provider states. Confidence is about the captured state or provenance. The clean reference uses the same edition, release and architecture at patch 19045.7058. The source uses 19045.7846. Differences between these captures describe observed state and may include patch, hardware and profile effects. See the [baseline comparison](BASELINE-COMPARISON.md). The documented client default for Accounts: Block Microsoft accounts is Disabled. Microsoft ADMX labels identify policy settings and do not establish which effective state a clean Pro installation would use. [Windows security policy reference](https://learn.microsoft.com/windows/security/threat-protection/security-policy-settings/accounts-block-microsoft-accounts)
 
@@ -855,9 +855,8 @@
 | Hide the People button<br>`followup.taskbar.people` | `HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced [PeopleBand]`<br>`0` | CurrentUser |
 | Remove the Windows Security notification icon from startup<br>`followup.security.health-startup` | `HKLM\Software\Microsoft\Windows\CurrentVersion\Run [SecurityHealth]`<br>Value absent | Machine (administrator) |
 | Remove first-sign-in OneDrive setup from startup<br>`followup.onedrive.prevent-preload` | `HKCU\Software\Microsoft\Windows\CurrentVersion\Run [OneDriveSetup]`<br>Value absent | CurrentUser |
-| Stage a Start layout without promoted tiles and retain File Explorer on the taskbar<br>`followup.shell.portable-layout` | `ManagedShellLayout`<br>See the layout XML in the manifest | Machine (administrator) |
-| Load the managed Windows shell layout<br>`followup.shell.layout-file` | `Local Machine policy\Software\Policies\Microsoft\Windows\Explorer [StartLayoutFile]`<br>`%ProgramData%\Windows10-Configuration\ShellLayout.xml` | Machine (administrator) |
-| Apply the shell layout at Windows sign-in<br>`followup.shell.layout-enabled` | `Local Machine policy\Software\Policies\Microsoft\Windows\Explorer [LockedStartLayout]`<br>`1` | Machine (administrator) |
+| Clear the machine Start layout file policy<br>`followup.shell.layout-file` | `Local Machine policy\Software\Policies\Microsoft\Windows\Explorer [StartLayoutFile]`<br>Delete the effective value through local policy | Machine (administrator). The same Windows 10 policy manages Start and taskbar layout. Set individual taskbar pins in Windows. |
+| Clear the machine policy that locks Start tiles<br>`followup.shell.layout-enabled` | `Local Machine policy\Software\Policies\Microsoft\Windows\Explorer [LockedStartLayout]`<br>Delete the effective value through local policy | Machine (administrator). Verify that all Start tiles can be edited after sign-in. |
 | Keep Microsoft Store from being pinned on the taskbar<br>`followup.shell.store-pinning` | `Local Machine policy\Software\Policies\Microsoft\Windows\Explorer [NoPinningStoreToTaskbar]`<br>`1` | Machine (administrator) |
 | Deprovision Microsoft.GamingApp for new profiles<br>`app.provisioning.microsoft.gamingapp` | `Microsoft.GamingApp`<br>`False` | Machine (administrator) |
 | Remove Microsoft.GamingApp from this user profile<br>`app.user.microsoft.gamingapp` | `Microsoft.GamingApp`<br>`False` | CurrentUser |

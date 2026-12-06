@@ -19,7 +19,7 @@ function Set-ManagedShellLayoutState {
     $temporary = "$path.$([guid]::NewGuid().ToString('N')).tmp"
     try {
         [IO.File]::WriteAllText($temporary, [string]$State.Value, (New-Object Text.UTF8Encoding($false)))
-        if ([IO.File]::Exists($path)) { [IO.File]::Replace($temporary, $path, $null) }
+        if ([IO.File]::Exists($path)) { [IO.File]::Replace($temporary, $path, [NullString]::Value) }
         else { [IO.File]::Move($temporary, $path) }
     } finally { [IO.File]::Delete($temporary) }
 }

@@ -15272,41 +15272,25 @@
       "Name": "OneDriveSetup"
     },
     {
-      "Id": "followup.shell.portable-layout",
-      "Kind": "ManagedShellLayout",
-      "Category": "Personalization",
-      "Scope": "Machine",
-      "Admin": true,
-      "Risk": [],
-      "Description": "Stage a Start layout without promoted tiles and retain File Explorer on the taskbar",
-      "Evidence": "Live source taskbar has the File Explorer inbox shortcut. The exported Start groups had no portable Windows app tiles.",
-      "Confidence": "High for desired state",
-      "Refresh": "Restart or sign out and verify in the corresponding Windows UI.",
-      "Desired": {
-        "Exists": true,
-        "Value": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LayoutModificationTemplate xmlns=\"http://schemas.microsoft.com/Start/2014/LayoutModification\"\n xmlns:defaultlayout=\"http://schemas.microsoft.com/Start/2014/FullDefaultLayout\"\n xmlns:taskbar=\"http://schemas.microsoft.com/Start/2014/TaskbarLayout\" Version=\"1\">\n <LayoutOptions StartTileGroupCellWidth=\"6\" />\n <DefaultLayoutOverride>\n  <StartLayoutCollection>\n   <defaultlayout:StartLayout GroupCellWidth=\"6\" />\n  </StartLayoutCollection>\n </DefaultLayoutOverride>\n <CustomTaskbarLayoutCollection PinListPlacement=\"Replace\">\n  <defaultlayout:TaskbarLayout>\n   <taskbar:TaskbarPinList>\n    <taskbar:DesktopApp DesktopApplicationID=\"Microsoft.Windows.Explorer\" />\n   </taskbar:TaskbarPinList>\n  </defaultlayout:TaskbarLayout>\n </CustomTaskbarLayoutCollection>\n</LayoutModificationTemplate>\n"
-      }
-    },
-    {
       "Id": "followup.shell.layout-file",
       "Kind": "GroupPolicy",
       "Category": "Personalization",
       "Scope": "Machine",
       "Admin": true,
       "Risk": [],
-      "Description": "Load the managed Windows shell layout",
-      "Evidence": "User-specified target setting",
+      "Description": "Clear the machine Start layout file policy",
+      "Evidence": "The deployed layout policy made tiles read-only. The target should let the user edit all Start groups and pins.",
       "Confidence": "High for desired state",
       "Refresh": "Restart or sign out and verify in the corresponding Windows UI.",
       "Desired": {
         "Exists": true,
         "Type": "String",
-        "Value": "%ProgramData%\\Windows10-Configuration\\ShellLayout.xml"
+        "Value": " ",
+        "Delete": true
       },
       "PolicyScope": "Machine",
       "Key": "Software\\Policies\\Microsoft\\Windows\\Explorer",
-      "Name": "StartLayoutFile",
-      "ShellLayoutPath": true
+      "Name": "StartLayoutFile"
     },
     {
       "Id": "followup.shell.layout-enabled",
@@ -15315,14 +15299,15 @@
       "Scope": "Machine",
       "Admin": true,
       "Risk": [],
-      "Description": "Apply the shell layout at Windows sign-in",
-      "Evidence": "User-specified target setting",
+      "Description": "Clear the machine policy that locks Start tiles",
+      "Evidence": "The user requires unrestricted pinning, unpinning, and editing of Start tile groups.",
       "Confidence": "High for desired state",
       "Refresh": "Restart or sign out and verify in the corresponding Windows UI.",
       "Desired": {
         "Exists": true,
-        "Type": "DWord",
-        "Value": 1
+        "Type": "String",
+        "Value": " ",
+        "Delete": true
       },
       "PolicyScope": "Machine",
       "Key": "Software\\Policies\\Microsoft\\Windows\\Explorer",

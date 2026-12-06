@@ -25,6 +25,10 @@ The broader comparison against the same source capture recorded 1,731 matching o
 
 The live capability test used Windows Update. Setup also accepts a matching offline Windows 10 Features on Demand package folder through `-CapabilitySource`. The offline argument handoff was checked with a simulated DISM call. Setup ran only on the reference PC. Rollback was left untested. [Offline instructions](README.md#install-features-and-language-resources) · [Sanitized journals](audit/journals/README.md)
 
+## Start pinning repair
+
+The older layout policy prevented Start pinning. The partial layout tested afterward restored **Pin to Start**, but its managed File Explorer tile was still locked. The final targeted Setup run removed the machine layout lock and its file reference. Verify confirmed both effective values were absent, and the owner confirmed the locked group disappeared after signing back in. The staged setup on the test PC and the project manifest both use the same policy changes. [Windows 10 Start layout behavior](https://learn.microsoft.com/en-us/windows/configuration/start/layout?pivots=windows-10&tabs=intune)
+
 ## Full-default follow-up
 
 The same reference PC ran Setup with no flags. An expanded run restored the formerly gated settings and the reviewed Settings and shell options. The final default run also removed the verified Win32 OneDrive installation and the additional optional inbox apps. Both runs were launched through WinRM under the test PC’s local account. A fresh Windows boot and the subsequent verification were confirmed over WinRM. The source PC was used for read-only inspection. Rollback remains untested.
@@ -49,7 +53,7 @@ All 89 settings added during the review matched. Of the 288 entries previously g
 
 The 46 remaining outcomes are listed in the [verification report](audit/clean-reference-final-verification.json). Windows could not retrieve 33 Features on Demand packages on the offline test PC, including Dutch and Polish basic typing. It also rejected four protected service startup changes and one Update Orchestrator task change. Two Hyper-V management features reported a disabled parent dependency. Two critical .NET tasks returned enabled after restart, the current-user Num Lock value reverted, and Windows rejected the per-user taskbar feed write. The machine feed policy matched. The remaining two Update Orchestrator tasks were absent from the test PC. Keyboard-only wake was inapplicable because Windows reported no standby state. [Microsoft explanation of the servicing error](https://learn.microsoft.com/en-us/troubleshoot/windows-client/installing-updates-features-roles/error-0x8024402c-installing-update-feature-on-demand)
 
-Credential-delegation allowlists, device-installation ID lists and their custom messages remain target-specific manual items. The source Start groups contained shortcuts outside the portable Windows configuration. The managed layout clears the promoted tiles, and the wallpaper uses a Windows image available on the target.
+Credential-delegation allowlists, device-installation ID lists and their custom messages remain target-specific manual items. The source Start groups contained shortcuts outside the portable Windows configuration. The full Start layout used in this historical run hid all tiles and blocked pinning. A partial layout restored pinning but left its supplied tile locked. Setup now clears both Start layout policy values so all tiles are editable. Set individual taskbar pins in Windows. The wallpaper uses a Windows image available on the target. [Windows 10 Start layouts](https://learn.microsoft.com/en-us/windows/configuration/start/layout?pivots=windows-10&tabs=intune)
 
 The final remote journal is under `%LOCALAPPDATA%\Windows10-Configuration-Full-20261206-4cd76779\backups\20261206T083502Z-b3e1720b` for the test account. The separate [Defender recovery helper](enable_protections.ps1) passed static checks and was not applied during this test.
 

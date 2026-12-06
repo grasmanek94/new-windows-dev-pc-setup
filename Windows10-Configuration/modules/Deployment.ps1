@@ -37,6 +37,29 @@ function Import-Configuration {
             throw "Invalid local policy scope ($($item.Id))."
         }
         if ($item.Kind -eq 'Task' -and $item.Path -notlike '\Microsoft\Windows\*') { throw 'Unexpected task path.' }
+        if ($item.AbsenceMatches -and ($item.Kind -ne 'Task' -or $item.Desired.Value -isnot [bool] -or $item.Desired.Value)) {
+            throw "Only a disabled scheduled task can match by absence ($($item.Id))."
+        }
+        if ($item.EnableHyperVManagementParents -and ($item.Kind -ne 'Feature' -or
+            $item.Name -ne 'Microsoft-Hyper-V-Management-PowerShell' -or $item.Desired.Value -ne 'Enabled')) {
+            throw "Invalid Hyper-V management prerequisite setting ($($item.Id))."
+        }
+        if ($item.SyncNumLock -and ($item.Kind -ne 'Registry' -or $item.Hive -ne 'HKCU' -or
+            $item.Key -ne 'Control Panel\Keyboard' -or $item.Name -ne 'InitialKeyboardIndicators' -or
+            $item.Desired.Type -ne 'String' -or $item.Desired.Value -notin '0','2')) {
+            throw "Invalid interactive Num Lock setting ($($item.Id))."
+        }
+        if ($item.ShellFeedPolicyFallback -and ($item.Kind -ne 'Registry' -or $item.Hive -ne 'HKCU' -or
+            $item.Key -ne 'Software\Microsoft\Windows\CurrentVersion\Feeds' -or
+            $item.Name -ne 'ShellFeedsTaskbarViewMode' -or $item.Desired.Type -ne 'DWord' -or $item.Desired.Value -ne 2)) {
+            throw "Invalid taskbar feed policy fallback ($($item.Id))."
+        }
+        if ($item.MergeOutlookUpdaterBlock -and ($item.Kind -ne 'Registry' -or $item.Hive -ne 'HKLM' -or
+            $item.Key -ne 'Software\Microsoft\WindowsUpdate\Orchestrator\UScheduler_Oobe' -or
+            $item.Name -ne 'BlockedOobeUpdaters' -or $item.Desired.Type -ne 'String' -or
+            $item.Desired.Value -cne '["MS_Outlook"]')) {
+            throw "Invalid Outlook updater setting ($($item.Id))."
+        }
         if ($item.Kind -eq 'FirewallNotification' -and
             ($item.Name -notin 'Domain','Private','Public' -or $item.Scope -ne 'Machine' -or !$item.Admin -or
             'Security' -notin $item.Risk -or $item.Desired.Value -isnot [bool])) {
@@ -68,7 +91,14 @@ function Select-ConfigurationEntry {
 function Get-ConfigurationState {
     param($Item)
     switch ($Item.Kind) {
-        'Registry' { Get-RegistryState (Get-ManifestRegistryPath $Item) $Item.Name }
+        'Registry' {
+            $state = Get-RegistryState (Get-ManifestRegistryPath $Item) $Item.Name
+            if ($Item.SyncNumLock) {
+                $active = Get-ActiveNumLock
+                if ($null -ne $active) { $state | Add-Member -NotePropertyName NumLockActive -NotePropertyValue $active }
+            }
+            $state
+        }
         'ManagedShellLayout' { Get-ManagedShellLayoutState }
         'GroupPolicy' { Get-PolicyState $Item }
         'Service' { Get-ServiceStartupState $Item.Name }
@@ -97,6 +127,36 @@ function Get-ConfigurationState {
 function Get-DesiredConfigurationState {
     param($Item, $Current)
     if ($Item.Kind -eq 'KeyboardWake' -and $Item.Desired.Value) { return Get-DesiredWakePolicyState $Current }
+    if ($Item.MergeOutlookUpdaterBlock -and $Current.Exists) {
+        if ($Current.Type -ne 'String' -or $Current.Value -notmatch '^\s*\[') {
+            throw 'The target Windows updater block list is not a JSON string array.'
+        }
+        $decoded = ConvertFrom-Json -InputObject $Current.Value -ErrorAction Stop
+        $blocked = @()
+        if ($null -ne $decoded) { $blocked = @($decoded) }
+        foreach ($entry in $blocked) {
+            if ($entry -isnot [string]) { throw 'The target Windows updater block list contains a non-string value.' }
+        }
+        if ('MS_Outlook' -cin $blocked) { return $Current }
+        $value = ConvertTo-Json -InputObject @($blocked + 'MS_Outlook') -Compress
+        return [pscustomobject]@{ Exists = $true; Type = 'String'; Value = $value }
+    }
+    if ($Item.EnableHyperVManagementParents) {
+        return [pscustomobject]@{
+            Exists = $true; Value = $Item.Desired.Value
+            Parents = @(Get-HyperVManagementParentNames | ForEach-Object { [pscustomobject]@{ Name = $_; Value = 'Enabled' } })
+            Companions = @(foreach ($name in (Get-HyperVManagementCompanionNames)) {
+                $existing = $Current.Companions | Where-Object Name -EQ $name
+                $value = if ($existing.Value -eq 'DisabledWithPayloadRemoved') { $existing.Value } else { 'Disabled' }
+                [pscustomobject]@{ Name = $name; Value = $value }
+            })
+        }
+    }
+    if ($Item.SyncNumLock -and $Current.PSObject.Properties['NumLockActive']) {
+        return [pscustomobject]@{
+            Exists = $true; Type = 'String'; Value = $Item.Desired.Value; NumLockActive = ($Item.Desired.Value -eq '2')
+        }
+    }
     if ($Item.ShellLayoutPath) {
         return [pscustomobject]@{ Exists = $true; Type = 'String'; Value = (Get-ManagedShellLayoutPath) }
     }
@@ -119,6 +179,13 @@ function Test-ConfigurationState {
         if ($Actual.Type -ne $Expected.Type -or [bool]$Actual.Delete -ne [bool]$Expected.Delete) { return $false }
         if ($Expected.Delete) { return $true }
     }
+    if ($Expected.PSObject.Properties['NumLockActive'] -and $Actual.PSObject.Properties['NumLockActive'] -and
+        $Expected.NumLockActive -ne $Actual.NumLockActive) { return $false }
+    foreach ($group in 'Parents','Companions') {
+        if ($Expected.PSObject.Properties[$group] -and
+            (ConvertTo-Json -InputObject $Actual.$group -Compress) -cne
+            (ConvertTo-Json -InputObject $Expected.$group -Compress)) { return $false }
+    }
     if ($Item.Kind -eq 'KeyboardWake') {
         foreach ($property in 'Armed','Others') {
             if ($Expected.PSObject.Properties[$property] -and
@@ -138,6 +205,27 @@ function Test-ConfigurationState {
     }
     (ConvertTo-Json -InputObject $Actual.Value -Depth 12 -Compress) -ceq
         (ConvertTo-Json -InputObject $Expected.Value -Depth 12 -Compress)
+}
+
+function Get-ConfigurationAlternativeMatch {
+    param($Item, $Current)
+    if ($Item.AbsenceMatches -and !$Current.Exists) {
+        return New-ConfigurationResult $Item 'AbsentAsIntended' 'The optional task is absent, so it cannot run.'
+    }
+    if ($Item.ShellFeedPolicyFallback -and (!$Current.Exists -or $Current.Type -ne 'DWord' -or $Current.Value -ne 2)) {
+        $policy = Get-RegistryState 'HKLM:\Software\Policies\Microsoft\Windows\Windows Feeds' 'EnableFeeds'
+        if ($policy.Exists -and $policy.Type -eq 'DWord' -and $policy.Value -eq 0) {
+            return New-ConfigurationResult $Item 'MatchesEffectivePolicy' 'The machine policy disables News and interests. The stored per-user mode differs.'
+        }
+    }
+    if ($Item.InboxWallpaper -and (Test-LocalInboxWallpaper $Current) -and
+        $Current.Value -ne (Join-Path $env:SystemRoot 'Web\Wallpaper\Windows\img0.jpg')) {
+        $mode = Get-RegistryState 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Wallpapers' 'BackgroundType'
+        $desktop = Get-RegistryState 'HKCU:\Control Panel\Desktop' 'WallPaper'
+        if ($mode.Exists -and $mode.Type -eq 'DWord' -and $mode.Value -eq 0 -and (Test-LocalInboxWallpaper $desktop)) {
+            return New-ConfigurationResult $Item 'MatchesLocalWallpaper' 'Picture mode uses a local Windows wallpaper. The stored filename is a different inbox image.'
+        }
+    }
 }
 
 function Get-UnsupportedReason {
@@ -187,8 +275,14 @@ function Get-UnsupportedReason {
     if (Test-ComponentRestartPending $Item $Current) {
         return 'Windows component servicing is pending a restart.'
     }
-    if ($Item.Kind -eq 'Feature' -and $Current.Value -eq 'DisabledWithPayloadRemoved') {
+    if ($Item.Kind -eq 'Feature' -and ($Current.Value -eq 'DisabledWithPayloadRemoved' -or
+        ($Current.Parents | Where-Object Value -EQ 'DisabledWithPayloadRemoved'))) {
         return 'The feature payload is absent. Use the supported servicing source workflow first.'
+    }
+    if ($ForChange -and $Item.EnableHyperVManagementParents -and
+        ($Current.Value -ne 'Enabled' -or ($Current.Parents | Where-Object Value -NE 'Enabled')) -and
+        ($Current.Companions | Where-Object Value -EQ 'DisabledWithPayloadRemoved')) {
+        return 'The Hyper-V management prerequisites could reinstall a removed platform payload on this target.'
     }
     if ($Item.Kind -eq 'PowerIndex' -and $Item.HardwareClass -and
         !(Test-PowerHardwareClass $Item.HardwareClass)) {
@@ -202,9 +296,14 @@ function Get-UnsupportedReason {
 }
 
 function Set-ConfigurationState {
-    param($Item, $State, $Current, $Original = $Current)
+    param($Item, $State, $Current, $Original = $Current, [string]$CapabilitySource)
     switch ($Item.Kind) {
-        'Registry' { Set-RegistryState $Item.Hive $Item.Key $Item.Name $State }
+        'Registry' {
+            Set-RegistryState $Item.Hive $Item.Key $Item.Name $State
+            if ($Item.SyncNumLock -and $State.PSObject.Properties['NumLockActive']) {
+                Set-ActiveNumLock $State.NumLockActive
+            }
+        }
         'ManagedShellLayout' { Set-ManagedShellLayoutState $State }
         'GroupPolicy' { Set-PolicyState $Item $State }
         'Service' { [void](Invoke-WindowsNative sc @('config',$Item.Name,'start=',[string]$State.Value)) }
@@ -213,7 +312,9 @@ function Set-ConfigurationState {
             if (!$task) { throw 'Task is no longer present.' }
             $task.Enabled = [bool]$State.Value
         }
-        { $_ -in 'Feature','Capability','AppDeprovision','AppCurrentUser','InboxOneDrive' } { Set-ComponentState $Item $State $Current }
+        { $_ -in 'Feature','Capability','AppDeprovision','AppCurrentUser','InboxOneDrive' } {
+            Set-ComponentState $Item $State $Current -CapabilitySource $CapabilitySource
+        }
         'PowerIndex' {
             $command = if ($Item.Source -eq 'AC') { '/setacvalueindex' } else { '/setdcvalueindex' }
             [void](Invoke-WindowsNative powercfg @($command,$Item.Plan,$Item.Group,$Item.Setting,[string]$State.Value))

@@ -1,6 +1,28 @@
+function Get-HyperVManagementParentNames {
+    'Microsoft-Hyper-V-Tools-All','Microsoft-Hyper-V-All'
+}
+
+function Get-HyperVManagementCompanionNames {
+    'Microsoft-Hyper-V-Management-Clients','Microsoft-Hyper-V-Services','Microsoft-Hyper-V-Hypervisor','Microsoft-Hyper-V'
+}
+
+function Get-OptionalFeatureStates {
+    param([string[]]$Names)
+    foreach ($name in $Names) {
+        $feature = Get-WindowsOptionalFeature -Online -FeatureName $name -ErrorAction Stop
+        if ($feature.State -notin 'Enabled','Disabled','DisabledWithPayloadRemoved','EnablePending','DisablePending') {
+            throw "The Windows optional feature $name is unavailable."
+        }
+        [pscustomobject]@{ Name = $name; Value = [string]$feature.State }
+    }
+}
+
 function Test-ComponentRestartPending {
     param($Item, $State)
-    if ($Item.Kind -eq 'Feature') { return $State.Value -in 'EnablePending','DisablePending' }
+    if ($Item.Kind -eq 'Feature') {
+        return $State.Value -in 'EnablePending','DisablePending' -or
+            [bool](@($State.Parents) + @($State.Companions) | Where-Object Value -In 'EnablePending','DisablePending')
+    }
     if ($Item.Kind -eq 'Capability') { return $State.Value -in 'InstallPending','UninstallPending' }
     $false
 }
@@ -14,7 +36,12 @@ function Get-ComponentState {
             if ($feature.State -notin 'Enabled','Disabled','DisabledWithPayloadRemoved','EnablePending','DisablePending') {
                 return [pscustomobject]@{ Exists = $false }
             }
-            [pscustomobject]@{ Exists = $true; Value = [string]$feature.State }
+            $state = [pscustomobject]@{ Exists = $true; Value = [string]$feature.State }
+            if ($Item.EnableHyperVManagementParents) {
+                $state | Add-Member -NotePropertyName Parents -NotePropertyValue @(Get-OptionalFeatureStates (Get-HyperVManagementParentNames))
+                $state | Add-Member -NotePropertyName Companions -NotePropertyValue @(Get-OptionalFeatureStates (Get-HyperVManagementCompanionNames))
+            }
+            $state
         }
         'Capability' {
             $entry = Get-WindowsCapability -Online -Name $Item.Name -ErrorAction Stop |
@@ -38,20 +65,29 @@ function Get-ComponentState {
 }
 
 function Set-ComponentState {
-    param($Item, $State, $Current)
+    param($Item, $State, $Current, [string]$CapabilitySource)
     switch ($Item.Kind) {
         'InboxOneDrive' {
             if ($State.Value) { throw 'Reinstallation requires the original signed Microsoft OneDrive installer.' }
             Remove-InboxOneDrive $Current
         }
         'Feature' {
-            if ($State.Value -eq 'Enabled') { Enable-WindowsOptionalFeature -Online -FeatureName $Item.Name -NoRestart -ErrorAction Stop | Out-Null }
-            elseif ($State.Value -eq 'Disabled') { Disable-WindowsOptionalFeature -Online -FeatureName $Item.Name -NoRestart -ErrorAction Stop | Out-Null }
-            else { throw 'Restoring removed feature payload is a manual servicing operation.' }
+            if ($Item.EnableHyperVManagementParents) {
+                Set-HyperVManagementFeatureState $Item $State $Current
+                return
+            }
+            if ($State.Value -eq 'Enabled') {
+                Enable-WindowsOptionalFeature -Online -FeatureName $Item.Name -NoRestart -ErrorAction Stop | Out-Null
+            } elseif ($State.Value -eq 'Disabled') {
+                Disable-WindowsOptionalFeature -Online -FeatureName $Item.Name -NoRestart -ErrorAction Stop | Out-Null
+            } else { throw 'Restoring removed feature payload is a manual servicing operation.' }
         }
         'Capability' {
-            if ($State.Value -eq 'Installed') { Add-WindowsCapability -Online -Name $Item.Name -ErrorAction Stop | Out-Null }
-            else { Remove-WindowsCapability -Online -Name $Item.Name -ErrorAction Stop | Out-Null }
+            if ($State.Value -eq 'Installed') {
+                $sourceOptions = @{}
+                if ($CapabilitySource) { $sourceOptions = @{ Source = $CapabilitySource; LimitAccess = $true } }
+                Add-WindowsCapability -Online -Name $Item.Name @sourceOptions -ErrorAction Stop | Out-Null
+            } else { Remove-WindowsCapability -Online -Name $Item.Name -ErrorAction Stop | Out-Null }
         }
         'AppDeprovision' {
             if ($State.Value) { throw 'App provisioning requires original signed media and any dependencies or licenses.' }
@@ -64,6 +100,35 @@ function Set-ComponentState {
             foreach ($package in $Current.Packages) {
                 Remove-AppxPackage -Package $package -ErrorAction Stop
             }
+        }
+    }
+}
+
+function Set-HyperVManagementFeatureState {
+    param($Item, $State, $Current)
+    $valid = @($Item.Name) + @(Get-HyperVManagementParentNames) + @(Get-HyperVManagementCompanionNames)
+    foreach ($setting in @($State.Parents) + @($State.Companions) | Where-Object { $_ }) {
+        if ($setting.Name -notin $valid) { throw 'Unexpected Hyper-V feature in the requested state.' }
+    }
+
+    $needsParents = [bool]($Current.Parents | Where-Object Value -NE 'Enabled')
+    if ($State.Value -eq 'Enabled' -and ($Current.Value -ne 'Enabled' -or $needsParents)) {
+        # DISM enables the required containers and can also enable their default child features.
+        Enable-WindowsOptionalFeature -Online -FeatureName $Item.Name -All -NoRestart -ErrorAction Stop | Out-Null
+    }
+    foreach ($setting in $State.Companions | Where-Object Value -EQ 'Enabled') {
+        $live = Get-OptionalFeatureStates $setting.Name
+        if ($live.Value -notin 'Enabled','EnablePending') {
+            Enable-WindowsOptionalFeature -Online -FeatureName $setting.Name -All -NoRestart -ErrorAction Stop | Out-Null
+        }
+    }
+    $toDisable = @($State.Companions | Where-Object Value -EQ 'Disabled' | ForEach-Object Name)
+    if ($State.Value -eq 'Disabled') { $toDisable += $Item.Name }
+    $toDisable += @($State.Parents | Where-Object Value -EQ 'Disabled' | ForEach-Object Name)
+    foreach ($name in $toDisable) {
+        $live = Get-OptionalFeatureStates $name
+        if ($live.Value -in 'Enabled','EnablePending') {
+            Disable-WindowsOptionalFeature -Online -FeatureName $name -NoRestart -ErrorAction Stop | Out-Null
         }
     }
 }

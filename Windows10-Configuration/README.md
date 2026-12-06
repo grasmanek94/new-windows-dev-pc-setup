@@ -1,6 +1,6 @@
 # Reproduce this Windows 10 configuration
 
-This project restores the captured settings from Windows 10 Pro 22H2 x64, build 19045.7846. It includes a read-only source audit, 736 settings with verification rules, and 21 manual checks. It also removes the specified inbox Microsoft apps.
+This project restores the captured settings from Windows 10 Pro 22H2 x64, build 19045.7846. It includes a read-only source audit, 737 settings with verification rules, and 21 manual checks. It also removes the specified inbox Microsoft apps.
 
 ## Run on a fresh target
 
@@ -26,6 +26,14 @@ This project restores the captured settings from Windows 10 Pro 22H2 x64, build 
    ```
 
 Use `-DryRun` or `-WhatIf` to preview changes. An explicit `-Apply:$false` also previews for compatibility with existing invocations. Preview creates no journal and makes no configuration changes. Native Windows inventory providers can perform normal diagnostic logging. An elevated preview can read additional providers.
+
+## Install features and language resources
+
+Setup uses the target’s configured Windows servicing source by default. For an offline install, mount the matching Windows 10 Features on Demand media on the target and pass its package folder to Setup. With an explicit source, capability installation uses that folder without contacting Windows Update. [Microsoft Features on Demand guidance](https://learn.microsoft.com/en-us/troubleshoot/windows-client/installing-updates-features-roles/error-0x8024402c-installing-update-feature-on-demand)
+
+```powershell
+.\Setup.ps1 -CapabilitySource 'D:\'
+```
 
 ## Select settings
 
@@ -106,4 +114,4 @@ The journal restores registry values, local policy records, service startup, tas
 - [Sanitized source audit](audit/source.json) contains the observations used for the manifest.
 - `Audit.ps1` collects another read-only audit. Use an existing workspace folder for the result. To include administrator-only providers on a reference system, run it elevated using the same profile or collect admin and profile snapshots separately. `Compare-Audit.ps1` compares a matching reference capture with the source audit.
 
-The deployment scripts passed Windows PowerShell 5.1 static checks. In the [full-default follow-up](BASELINE-COMPARISON.md#full-default-follow-up), 689 of 736 settings matched after the clean PC rebooted. This includes all 89 settings added during the review. The report lists the remaining differences and the verified app, shell, and Defender state. Live rollback remains untested.
+The deployment scripts passed Windows PowerShell 5.1 static checks. The online retest resolved 40 of the earlier 46 differences, including all 33 missing Windows capabilities. After the final reboot, 726 of 737 settings met the verification checks. Live rollback remains untested. [Online retest](BASELINE-COMPARISON.md#online-repair-retest)

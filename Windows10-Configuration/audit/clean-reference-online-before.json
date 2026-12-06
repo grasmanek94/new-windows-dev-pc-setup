@@ -1,0 +1,296 @@
+[
+  {
+    "Id": "capability.language.basic-ja-jp-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.basic-nl-nl-0.0.1.0",
+    "Category": "Input",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.basic-pl-pl-0.0.1.0",
+    "Category": "Input",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.handwriting-nl-nl-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.ocr-en-gb-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.ocr-nl-nl-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.ocr-pl-pl-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.tools.graphics.directx-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "reg.hkcu.currentversion-feeds.shellfeedstaskbarviewmode",
+    "Category": "Personalization",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "reg.hkcu.control-panel-keyboard.initialkeyboardindicators",
+    "Category": "Input",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "service.wscsvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "task.-microsoft-windows-.net-framework-.net-framework-ngen-v4.0.30319-64-critical",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "task.-microsoft-windows-.net-framework-.net-framework-ngen-v4.0.30319-critical",
+    "Category": "ScheduledTasks",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "feature.microsoft-hyper-v-tools-all",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "feature.microsoft-hyper-v-management-powershell",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "hardware.keyboard-wake",
+    "Category": "Hardware",
+    "Status": "Unsupported",
+    "Detail": "An armed device is ambiguous, shared with a keyboard, or lacks a supported independent wake control. Review wake settings in Device Manager."
+  },
+  {
+    "Id": "service.windefend",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "service.wdnissvc",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "service.sense",
+    "Category": "Services",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "task.-microsoft-windows-updateorchestrator-reboot_ac",
+    "Category": "ScheduledTasks",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent."
+  },
+  {
+    "Id": "task.-microsoft-windows-updateorchestrator-reboot_battery",
+    "Category": "ScheduledTasks",
+    "Status": "Missing",
+    "Detail": "The configured entry or Windows object is absent."
+  },
+  {
+    "Id": "capability.language.basic-en-gb-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.arab-und-arab-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.beng-und-beng-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.cans-und-cans-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.cher-und-cher-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.deva-und-deva-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.ethi-und-ethi-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.gujr-und-gujr-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.guru-und-guru-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.hans-und-hans-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.hant-und-hant-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.hebr-und-hebr-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.jpan-und-jpan-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.khmr-und-khmr-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.knda-und-knda-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.kore-und-kore-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.laoo-und-laoo-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.mlym-und-mlym-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.orya-und-orya-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.paneuropeansupplementalfonts-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.sinh-und-sinh-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.syrc-und-syrc-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.taml-und-taml-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.telu-und-telu-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "capability.language.fonts.thai-und-thai-0.0.1.0",
+    "Category": "WindowsFeatures",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "followup.wallpaper.history",
+    "Category": "Personalization",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "app.provisioning.microsoft.outlookforwindows",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  },
+  {
+    "Id": "app.user.microsoft.outlookforwindows",
+    "Category": "WindowsApps",
+    "Status": "Differs",
+    "Detail": "The live state differs from the manifest."
+  }
+]

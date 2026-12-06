@@ -1,0 +1,63 @@
+{
+  "Total": 736,
+  "Counts": [
+    {
+      "Name": "Applied",
+      "Count": 32
+    },
+    {
+      "Name": "AlreadyMatches",
+      "Count": 696
+    },
+    {
+      "Name": "MatchesEffectivePolicy",
+      "Count": 1
+    },
+    {
+      "Name": "Failed",
+      "Count": 4
+    },
+    {
+      "Name": "Unsupported",
+      "Count": 1
+    },
+    {
+      "Name": "AbsentAsIntended",
+      "Count": 2
+    }
+  ],
+  "Errors": [
+    {
+      "Id": "service.wscsvc",
+      "Category": "Services",
+      "Status": "Failed",
+      "Detail": "sc failed with exit code 5."
+    },
+    {
+      "Id": "hardware.keyboard-wake",
+      "Category": "Hardware",
+      "Status": "Unsupported",
+      "Detail": "An armed device is ambiguous, shared with a keyboard, or lacks a supported independent wake control. Review wake settings in Device Manager."
+    },
+    {
+      "Id": "service.windefend",
+      "Category": "Services",
+      "Status": "Failed",
+      "Detail": "sc failed with exit code 5."
+    },
+    {
+      "Id": "service.wdnissvc",
+      "Category": "Services",
+      "Status": "Failed",
+      "Detail": "sc failed with exit code 5."
+    },
+    {
+      "Id": "service.sense",
+      "Category": "Services",
+      "Status": "Failed",
+      "Detail": "sc failed with exit code 5."
+    }
+  ],
+  "Log": "20261206T000229Z-2149e14a.setup.jsonl",
+  "Session": 1
+}

@@ -1,0 +1,26 @@
+{
+  "Elevated": true,
+  "Build": "19045",
+  "Edition": "Professional",
+  "Revision": 7058,
+  "Boot": "2026-12-06T08:38:22.5000000Z",
+  "ExplorerForTestUser": true,
+  "WindowsUpdateEndpointResolves": true,
+  "UpdateServices": [
+    {
+      "Name": "BITS",
+      "Status": "Stopped",
+      "StartType": "Manual"
+    },
+    {
+      "Name": "TrustedInstaller",
+      "Status": "Running",
+      "StartType": "Manual"
+    },
+    {
+      "Name": "wuauserv",
+      "Status": "Running",
+      "StartType": "Manual"
+    }
+  ]
+}

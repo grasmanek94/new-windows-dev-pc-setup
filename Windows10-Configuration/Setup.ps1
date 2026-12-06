@@ -7,13 +7,19 @@ param(
     [ValidateSet('All','Machine','CurrentUser')][string]$Scope = 'All',
     [ValidateSet('All','Security','SystemChanges','Components','Hardware')][string[]]$OptIn,
     [switch]$Apply,
-    [switch]$DryRun
+    [switch]$DryRun,
+    [string]$CapabilitySource
 )
 $ErrorActionPreference = 'Stop'
 if ($Apply -and $DryRun) { throw 'Choose Apply or DryRun.' }
 $restrictRiskGroups = $PSBoundParameters.ContainsKey('OptIn') -and 'All' -notin $OptIn
 . "$PSScriptRoot\modules\Deployment.ps1"
 if (!$ManifestPath) { $ManifestPath = Join-Path $PSScriptRoot 'configuration.json' }
+if ($CapabilitySource) {
+    $sourceDirectory = Get-Item -LiteralPath $CapabilitySource
+    if ($sourceDirectory -isnot [IO.DirectoryInfo]) { throw 'CapabilitySource must be a Windows Features on Demand folder.' }
+    $CapabilitySource = $sourceDirectory.FullName
+}
 $manifest = Import-Configuration $ManifestPath
 $items = @(Select-ConfigurationEntry $manifest $Include $Skip $Scope)
 if (!$items) { throw 'No automated settings were selected.' }
@@ -55,8 +61,10 @@ try {
                 $item = Resolve-PowerItem $item ([ref]$powerTarget) $preferPerformance
                 $current = Get-ConfigurationState $item
                 $desired = Get-DesiredConfigurationState $item $current
+                $alternative = Get-ConfigurationAlternativeMatch $item $current
                 $unsupported = Get-UnsupportedReason $item $current -ForChange
                 if ($current.NotApplicable) { $result = New-ConfigurationResult $item 'NotApplicable' $current.Detail }
+                elseif ($alternative) { $result = $alternative }
                 elseif ($unsupported) { $result = New-ConfigurationResult $item 'Unsupported' $unsupported }
                 elseif (Test-ConfigurationState $item $current $desired) {
                     $result = New-ConfigurationResult $item 'AlreadyMatches' $current.Limitation
@@ -67,7 +75,7 @@ try {
                     Save-JournalEntry $folder (++$sequence) ([pscustomobject]@{
                         Item = $item; Before = $current; Expected = $desired
                     })
-                    Set-ConfigurationState $item $desired $current
+                    Set-ConfigurationState $item $desired $current -CapabilitySource $CapabilitySource
                     if ($item.Kind -eq 'PowerIndex') { [void]$changedPlans.Add($item.Plan) }
                     $after = Get-ConfigurationState $item
                     if (Test-ConfigurationState $item $after $desired) {

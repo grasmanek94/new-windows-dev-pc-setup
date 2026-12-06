@@ -4,6 +4,27 @@ The clean WinRM reference is Windows 10 Pro 22H2 x64, build **19045.7058**. The 
 
 The elevated baseline audit read the clean system before deployment. The project was staged in a temporary directory for the baseline audit and Setup preview. The preview used `-DryRun -OptIn All` to evaluate every manifest entry against target prerequisites. The live test and restart are recorded below.
 
+## Online repair retest
+
+After the reference PC gained internet access, the default Setup ran twice with no flags. Between runs, the owner restarted the PC for critical Windows updates. Both Windows Update and component servicing reported no pending reboot before the second run. After that run, the reboot check found that native DISM dependency handling had also enabled the Hyper-V runtime and graphical client. The deployment now checks those companion features and restores their disabled states. The corrected Hyper-V change was applied on the reference PC, followed by another reboot and full verification over WinRM. [Update checkpoint](audit/clean-reference-online-updates-settled.json) · [Final boot evidence](audit/clean-reference-online-final-reboot.json)
+
+| Final post-reboot result | Settings |
+| --- | ---: |
+| Exact match | 723 |
+| Match through effective policy or equivalent inbox wallpaper | 3 |
+| Different | 6 |
+| Local policy matches, effective policy differs | 4 |
+| Unsupported on the test hardware | 1 |
+| Total automated checks | 737 |
+
+Of the original 46 differences, 39 now match exactly and the News and interests setting matches through machine policy. All 33 previously missing Features on Demand capabilities are installed, including Dutch and Polish basic typing. Both Update Orchestrator reboot tasks and Schedule Wake To Work are present and disabled. The Hyper-V PowerShell tools and their two containers are enabled. The graphical client, services, hypervisor, and runtime are disabled. The signed-in profile retains the Num Lock value `2`. New Outlook is absent and its Windows Update reinstall block is present. The desktop uses an inbox picture in local picture mode. [Final verification](audit/clean-reference-online-final-verification.json) · [Final diagnostics](audit/clean-reference-online-final-diagnostics.json)
+
+The six original differences that remain are four Windows services whose startup changes Windows denied (`wscsvc`, `WinDefend`, `WdNisSvc`, and `Sense`) and the two critical .NET Framework NGen tasks that Windows re-enabled during restart. The four additional Defender findings are behavior monitoring, download scanning, on-access protection, and scanning when real-time protection is enabled. The local policy records matched. The effective policies differed, and Defender reported Tamper Protection and real-time protection enabled. The hardware wake rule also reported an ambiguous or shared wake device. [Final audit](audit/clean-reference-online-final-audit.json)
+
+The broader comparison against the same source capture recorded 1,731 matching observations and 62 differences, with five areas lacking comparable coverage. It includes Windows observations beyond the deployment manifest and can report a setting through more than one Windows mechanism. [Final source comparison](audit/clean-reference-online-final-differences.json)
+
+The live capability test used Windows Update. Setup also accepts a matching offline Windows 10 Features on Demand package folder through `-CapabilitySource`. The offline argument handoff was checked with a simulated DISM call. Setup ran only on the reference PC. Rollback was left untested. [Offline instructions](README.md#install-features-and-language-resources) · [Sanitized journals](audit/journals/README.md)
+
 ## Full-default follow-up
 
 The same reference PC ran Setup with no flags. An expanded run restored the formerly gated settings and the reviewed Settings and shell options. The final default run also removed the verified Win32 OneDrive installation and the additional optional inbox apps. Both runs were launched through WinRM under the test PC’s local account. A fresh Windows boot and the subsequent verification were confirmed over WinRM. The source PC was used for read-only inspection. Rollback remains untested.

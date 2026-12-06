@@ -5519,6 +5519,26 @@
       "Name": "MinAnimate"
     },
     {
+      "Id": "followup.taskbar.disable-feeds",
+      "Kind": "GroupPolicy",
+      "Category": "Personalization",
+      "Scope": "Machine",
+      "Admin": true,
+      "Risk": [],
+      "Description": "Disable News and interests on the taskbar",
+      "Evidence": "Windows Feeds policy enforces the requested hidden taskbar feed.",
+      "Confidence": "High for desired state",
+      "Refresh": "Restart or sign out and verify.",
+      "Desired": {
+        "Exists": true,
+        "Type": "DWord",
+        "Value": 0
+      },
+      "PolicyScope": "Machine",
+      "Key": "Software\\Policies\\Microsoft\\Windows\\Windows Feeds",
+      "Name": "EnableFeeds"
+    },
+    {
       "Id": "reg.hkcu.currentversion-feeds.shellfeedstaskbarviewmode",
       "Kind": "Registry",
       "Category": "Personalization",
@@ -5536,7 +5556,8 @@
       },
       "Hive": "HKCU",
       "Key": "Software\\Microsoft\\Windows\\CurrentVersion\\Feeds",
-      "Name": "ShellFeedsTaskbarViewMode"
+      "Name": "ShellFeedsTaskbarViewMode",
+      "ShellFeedPolicyFallback": true
     },
     {
       "Id": "reg.hkcu.currentversion-search.searchboxtaskbarmode",
@@ -5668,7 +5689,7 @@
       "Description": "Match keyboard indicator setting",
       "Evidence": "Typed HKCU value in the source audit",
       "Confidence": "High for observed state; intent unclassified",
-      "Refresh": "Restart or sign out where Windows caches the setting.",
+      "Refresh": "Synchronize the active Num Lock state on an unlocked desktop, then verify after restart.",
       "Desired": {
         "Exists": true,
         "Type": "String",
@@ -5676,7 +5697,8 @@
       },
       "Hive": "HKCU",
       "Key": "Control Panel\\Keyboard",
-      "Name": "InitialKeyboardIndicators"
+      "Name": "InitialKeyboardIndicators",
+      "SyncNumLock": true
     },
     {
       "Id": "reg.hkcu.control-panel-mouse.mousespeed",
@@ -10023,6 +10045,28 @@
       "Impact": "Windows can enable feature prerequisites; prerequisite changes may need manual restoration."
     },
     {
+      "Id": "feature.microsoft-hyper-v-management-powershell",
+      "Kind": "Feature",
+      "Category": "WindowsFeatures",
+      "Scope": "Machine",
+      "Admin": true,
+      "Risk": [
+        "Components"
+      ],
+      "Description": "Match enabled state for Microsoft-Hyper-V-Management-PowerShell",
+      "Evidence": "Elevated DISM optional feature inventory corroborates the CIM state",
+      "Confidence": "High for servicing state; stock default and intent unknown",
+      "Refresh": "Restart if servicing reports a pending state.",
+      "Desired": {
+        "Exists": true,
+        "Value": "Enabled"
+      },
+      "Name": "Microsoft-Hyper-V-Management-PowerShell",
+      "Compatibility": "Windows can enable the two prerequisite containers when servicing the PowerShell management feature.",
+      "Impact": "Windows can enable feature prerequisites; prerequisite changes may need manual restoration.",
+      "EnableHyperVManagementParents": true
+    },
+    {
       "Id": "feature.microsoft-hyper-v-tools-all",
       "Kind": "Feature",
       "Category": "WindowsFeatures",
@@ -10041,27 +10085,6 @@
       },
       "Name": "Microsoft-Hyper-V-Tools-All",
       "Impact": "Management tools only; the Hyper-V hypervisor and services features are checked separately."
-    },
-    {
-      "Id": "feature.microsoft-hyper-v-management-powershell",
-      "Kind": "Feature",
-      "Category": "WindowsFeatures",
-      "Scope": "Machine",
-      "Admin": true,
-      "Risk": [
-        "Components"
-      ],
-      "Description": "Match enabled state for Microsoft-Hyper-V-Management-PowerShell",
-      "Evidence": "Elevated DISM optional feature inventory corroborates the CIM state",
-      "Confidence": "High for servicing state; stock default and intent unknown",
-      "Refresh": "Restart if servicing reports a pending state.",
-      "Desired": {
-        "Exists": true,
-        "Value": "Enabled"
-      },
-      "Name": "Microsoft-Hyper-V-Management-PowerShell",
-      "Compatibility": "DISM must recognize the feature. Enablement may need a Windows Update servicing source or a matching Features on Demand source.",
-      "Impact": "Windows can enable feature prerequisites; prerequisite changes may need manual restoration."
     },
     {
       "Id": "feature.printing-xpsservices-features",
@@ -11767,7 +11790,9 @@
         "Value": false
       },
       "Path": "\\Microsoft\\Windows\\UpdateOrchestrator\\Reboot_AC",
-      "Impact": "Affects Windows servicing scheduling. Windows may block the edit or re-enable the task."
+      "Impact": "Affects Windows servicing scheduling. Windows may block the edit or re-enable the task.",
+      "AbsenceMatches": true,
+      "Compatibility": "On Windows builds that omit this task, its absence satisfies the requested disabled behavior."
     },
     {
       "Id": "task.-microsoft-windows-updateorchestrator-reboot_battery",
@@ -11788,7 +11813,9 @@
         "Value": false
       },
       "Path": "\\Microsoft\\Windows\\UpdateOrchestrator\\Reboot_Battery",
-      "Impact": "Affects Windows servicing scheduling. Windows may block the edit or re-enable the task."
+      "Impact": "Affects Windows servicing scheduling. Windows may block the edit or re-enable the task.",
+      "AbsenceMatches": true,
+      "Compatibility": "On Windows builds that omit this task, its absence satisfies the requested disabled behavior."
     },
     {
       "Id": "task.-microsoft-windows-updateorchestrator-schedule-maintenance-work",
@@ -15360,6 +15387,29 @@
       "Name": "Microsoft.GamingApp"
     },
     {
+      "Id": "followup.outlook.block-reprovision",
+      "Kind": "Registry",
+      "Category": "WindowsApps",
+      "Scope": "Machine",
+      "Admin": true,
+      "Risk": [
+        "Components"
+      ],
+      "Description": "Prevent Windows 10 from automatically adding new Outlook",
+      "Evidence": "Both the Outlook registration and provisioning returned on the clean PC after it went online. Microsoft documents this Windows 10 updater block.",
+      "Confidence": "High for Microsoft-documented behavior",
+      "Refresh": "Install block takes effect for subsequent Windows updater triggers.",
+      "Desired": {
+        "Exists": true,
+        "Type": "String",
+        "Value": "[\"MS_Outlook\"]"
+      },
+      "Hive": "HKLM",
+      "Key": "Software\\Microsoft\\WindowsUpdate\\Orchestrator\\UScheduler_Oobe",
+      "Name": "BlockedOobeUpdaters",
+      "MergeOutlookUpdaterBlock": true
+    },
+    {
       "Id": "app.provisioning.microsoft.outlookforwindows",
       "Kind": "AppDeprovision",
       "Category": "WindowsApps",
@@ -15450,26 +15500,6 @@
         "Exists": true,
         "Value": false
       }
-    },
-    {
-      "Id": "followup.taskbar.disable-feeds",
-      "Kind": "GroupPolicy",
-      "Category": "Personalization",
-      "Scope": "Machine",
-      "Admin": true,
-      "Risk": [],
-      "Description": "Disable News and interests on the taskbar",
-      "Evidence": "Windows Feeds policy enforces the requested hidden taskbar feed.",
-      "Confidence": "High for desired state",
-      "Refresh": "Restart or sign out and verify.",
-      "Desired": {
-        "Exists": true,
-        "Type": "DWord",
-        "Value": 0
-      },
-      "PolicyScope": "Machine",
-      "Key": "Software\\Policies\\Microsoft\\Windows\\Windows Feeds",
-      "Name": "EnableFeeds"
     },
     {
       "Id": "app.provisioning.microsoft.549981c3f5f10",

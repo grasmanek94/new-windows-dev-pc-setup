@@ -1,0 +1,539 @@
+{
+  "Schema": 1,
+  "Format": "SanitizedDeploymentJournal",
+  "RollbackCompatible": false,
+  "Run": "20261206T000229Z-2149e14a",
+  "TotalEntries": 36,
+  "Entries": [
+    {
+      "Sequence": 1,
+      "Id": "capability.language.basic-ja-jp-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 2,
+      "Id": "capability.language.basic-nl-nl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 3,
+      "Id": "capability.language.basic-pl-pl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 4,
+      "Id": "capability.language.handwriting-nl-nl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 5,
+      "Id": "capability.language.ocr-en-gb-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 6,
+      "Id": "capability.language.ocr-nl-nl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 7,
+      "Id": "capability.language.ocr-pl-pl-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 8,
+      "Id": "capability.tools.graphics.directx-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 9,
+      "Id": "reg.hkcu.control-panel-keyboard.initialkeyboardindicators",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "String",
+        "NumLockActive": true,
+        "Value": "0"
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "String",
+        "NumLockActive": true,
+        "Value": "2"
+      }
+    },
+    {
+      "Sequence": 10,
+      "Id": "service.wscsvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "delayed-auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 11,
+      "Id": "task.-microsoft-windows-.net-framework-.net-framework-ngen-v4.0.30319-64-critical",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 12,
+      "Id": "task.-microsoft-windows-.net-framework-.net-framework-ngen-v4.0.30319-critical",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 13,
+      "Id": "feature.microsoft-hyper-v-management-powershell",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Disabled",
+        "Parents": [
+          {
+            "Name": "Microsoft-Hyper-V-Tools-All",
+            "Value": "Disabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V-All",
+            "Value": "Disabled"
+          }
+        ]
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled",
+        "Parents": [
+          {
+            "Name": "Microsoft-Hyper-V-Tools-All",
+            "Value": "Enabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V-All",
+            "Value": "Enabled"
+          }
+        ]
+      }
+    },
+    {
+      "Sequence": 14,
+      "Id": "service.windefend",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "demand"
+      }
+    },
+    {
+      "Sequence": 15,
+      "Id": "service.wdnissvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 16,
+      "Id": "service.sense",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 17,
+      "Id": "capability.language.fonts.arab-und-arab-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 18,
+      "Id": "capability.language.fonts.beng-und-beng-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 19,
+      "Id": "capability.language.fonts.cans-und-cans-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 20,
+      "Id": "capability.language.fonts.cher-und-cher-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 21,
+      "Id": "capability.language.fonts.deva-und-deva-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 22,
+      "Id": "capability.language.fonts.ethi-und-ethi-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 23,
+      "Id": "capability.language.fonts.gujr-und-gujr-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 24,
+      "Id": "capability.language.fonts.guru-und-guru-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 25,
+      "Id": "capability.language.fonts.hans-und-hans-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 26,
+      "Id": "capability.language.fonts.hant-und-hant-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 27,
+      "Id": "capability.language.fonts.hebr-und-hebr-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 28,
+      "Id": "capability.language.fonts.jpan-und-jpan-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 29,
+      "Id": "capability.language.fonts.khmr-und-khmr-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 30,
+      "Id": "capability.language.fonts.knda-und-knda-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 31,
+      "Id": "capability.language.fonts.kore-und-kore-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 32,
+      "Id": "capability.language.fonts.laoo-und-laoo-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 33,
+      "Id": "capability.language.fonts.mlym-und-mlym-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 34,
+      "Id": "capability.language.fonts.orya-und-orya-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "NotPresent"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Installed"
+      }
+    },
+    {
+      "Sequence": 35,
+      "Id": "app.provisioning.microsoft.outlookforwindows",
+      "Kind": "AppDeprovision",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 36,
+      "Id": "app.user.microsoft.outlookforwindows",
+      "Kind": "AppCurrentUser",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Value": true,
+        "PackageCount": 1
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    }
+  ]
+}

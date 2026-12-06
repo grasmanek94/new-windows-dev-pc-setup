@@ -1,0 +1,79 @@
+{
+  "Schema": 1,
+  "Format": "SanitizedDeploymentJournal",
+  "RollbackCompatible": false,
+  "Run": "20261206T003130Z-6b7b5c43",
+  "TotalEntries": 1,
+  "Entries": [
+    {
+      "Sequence": 1,
+      "Id": "feature.microsoft-hyper-v-management-powershell",
+      "Kind": "Feature",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Enabled",
+        "Parents": [
+          {
+            "Name": "Microsoft-Hyper-V-Tools-All",
+            "Value": "Enabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V-All",
+            "Value": "Enabled"
+          }
+        ],
+        "Companions": [
+          {
+            "Name": "Microsoft-Hyper-V-Management-Clients",
+            "Value": "Enabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V-Services",
+            "Value": "Enabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V-Hypervisor",
+            "Value": "Enabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V",
+            "Value": "Enabled"
+          }
+        ]
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "Enabled",
+        "Parents": [
+          {
+            "Name": "Microsoft-Hyper-V-Tools-All",
+            "Value": "Enabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V-All",
+            "Value": "Enabled"
+          }
+        ],
+        "Companions": [
+          {
+            "Name": "Microsoft-Hyper-V-Management-Clients",
+            "Value": "Disabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V-Services",
+            "Value": "Disabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V-Hypervisor",
+            "Value": "Disabled"
+          },
+          {
+            "Name": "Microsoft-Hyper-V",
+            "Value": "Disabled"
+          }
+        ]
+      }
+    }
+  ]
+}

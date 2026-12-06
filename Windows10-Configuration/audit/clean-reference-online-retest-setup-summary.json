@@ -1,0 +1,29 @@
+{
+  "Log": "20261206T002028Z-d06a7294.setup.jsonl",
+  "BootRecord": 900,
+  "Boot": "2026-12-06T00:14:34.5000000Z",
+  "LogonMode": "Interactive",
+  "Total": 737,
+  "Counts": [
+    {
+      "Name": "AlreadyMatches",
+      "Count": 726
+    },
+    {
+      "Name": "Applied",
+      "Count": 5
+    },
+    {
+      "Name": "MatchesEffectivePolicy",
+      "Count": 1
+    },
+    {
+      "Name": "Failed",
+      "Count": 4
+    },
+    {
+      "Name": "Unsupported",
+      "Count": 1
+    }
+  ]
+}

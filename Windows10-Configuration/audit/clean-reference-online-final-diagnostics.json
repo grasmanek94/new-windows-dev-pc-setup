@@ -1,0 +1,47 @@
+{
+  "NewOutlookInstallBlocked": true,
+  "NewOutlookRegistered": false,
+  "CurrentUserKeyboardIndicator": "2",
+  "FeedPolicy": 0,
+  "HyperV": [
+    {
+      "FeatureName": "Microsoft-Hyper-V-All",
+      "State": "Enabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V",
+      "State": "Disabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Tools-All",
+      "State": "Enabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Management-PowerShell",
+      "State": "Enabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Hypervisor",
+      "State": "Disabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Services",
+      "State": "Disabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Management-Clients",
+      "State": "Disabled"
+    }
+  ],
+  "Defender": {
+    "AMServiceEnabled": true,
+    "AntivirusEnabled": true,
+    "AntispywareEnabled": true,
+    "BehaviorMonitorEnabled": true,
+    "IoavProtectionEnabled": true,
+    "NISEnabled": true,
+    "OnAccessProtectionEnabled": true,
+    "RealTimeProtectionEnabled": true,
+    "IsTamperProtected": true
+  }
+}

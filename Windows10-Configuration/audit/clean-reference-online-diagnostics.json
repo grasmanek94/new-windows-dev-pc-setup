@@ -1,0 +1,48 @@
+{
+  "Win32Apps": [],
+  "OneDrivePerUserInstalled": false,
+  "OneDriveMachineInstalled": false,
+  "InteractiveExplorer": true,
+  "CurrentUserKeyboardIndicator": "2",
+  "FeedPolicy": 0,
+  "HyperV": [
+    {
+      "FeatureName": "Microsoft-Hyper-V-All",
+      "State": "Enabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V",
+      "State": "Enabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Tools-All",
+      "State": "Enabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Management-PowerShell",
+      "State": "Enabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Hypervisor",
+      "State": "Enabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Services",
+      "State": "Enabled"
+    },
+    {
+      "FeatureName": "Microsoft-Hyper-V-Management-Clients",
+      "State": "Enabled"
+    }
+  ],
+  "SecurityTrayStartup": false,
+  "Defender": {
+    "AMServiceEnabled": true,
+    "AntivirusEnabled": true,
+    "RealTimeProtectionEnabled": true,
+    "BehaviorMonitorEnabled": true,
+    "IoavProtectionEnabled": true,
+    "OnAccessProtectionEnabled": true,
+    "IsTamperProtected": true
+  }
+}

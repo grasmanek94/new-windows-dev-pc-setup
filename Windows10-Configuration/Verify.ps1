@@ -31,9 +31,12 @@ $results = @(foreach ($item in $items) {
             $item = Resolve-PowerItem $item ([ref]$powerTarget) $preferPerformance
             $actual = Get-ConfigurationState $item
             $desired = Get-DesiredConfigurationState $item $actual
+            $alternative = Get-ConfigurationAlternativeMatch $item $actual
             $unsupported = Get-UnsupportedReason $item $actual
             if ($actual.NotApplicable) {
                 $result = New-ConfigurationResult $item 'NotApplicable' $actual.Detail
+            } elseif ($alternative) {
+                $result = $alternative
             } elseif (Test-ComponentRestartPending $item $actual) {
                 $result = New-ConfigurationResult $item 'PendingRestart' $unsupported
             } elseif ($unsupported -and ($actual.Exists -or $item.Kind -notin 'Service','Task')) {

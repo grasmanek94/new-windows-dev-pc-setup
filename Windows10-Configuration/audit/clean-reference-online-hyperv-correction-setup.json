@@ -1,0 +1,11 @@
+{
+  "Log": "20261206T003130Z-6b7b5c43.setup.jsonl",
+  "Results": [
+    {
+      "Id": "feature.microsoft-hyper-v-management-powershell",
+      "Category": "WindowsFeatures",
+      "Status": "Applied",
+      "Detail": "Restart if servicing reports a pending state."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "Schema": 1,
+  "Format": "SanitizedDeploymentJournal",
+  "RollbackCompatible": false,
+  "Run": "20261206T002028Z-d06a7294",
+  "TotalEntries": 9,
+  "Entries": [
+    {
+      "Sequence": 1,
+      "Id": "capability.openssh.server-0.0.1.0",
+      "Kind": "Capability",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "Installed"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "NotPresent"
+      }
+    },
+    {
+      "Sequence": 2,
+      "Id": "service.wscsvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "delayed-auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 3,
+      "Id": "task.-microsoft-windows-.net-framework-.net-framework-ngen-v4.0.30319-64-critical",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 4,
+      "Id": "task.-microsoft-windows-.net-framework-.net-framework-ngen-v4.0.30319-critical",
+      "Kind": "Task",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": false
+      }
+    },
+    {
+      "Sequence": 5,
+      "Id": "service.windefend",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "auto"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "demand"
+      }
+    },
+    {
+      "Sequence": 6,
+      "Id": "service.wdnissvc",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 7,
+      "Id": "service.sense",
+      "Kind": "Service",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": true,
+        "Value": "demand"
+      },
+      "Expected": {
+        "Exists": true,
+        "Value": "disabled"
+      }
+    },
+    {
+      "Sequence": 8,
+      "Id": "followup.wallpaper.history",
+      "Kind": "Registry",
+      "Scope": "CurrentUser",
+      "Before": {
+        "Exists": true,
+        "Type": "String",
+        "ValueOmitted": true
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "String",
+        "ValueOmitted": true
+      }
+    },
+    {
+      "Sequence": 9,
+      "Id": "followup.outlook.block-reprovision",
+      "Kind": "Registry",
+      "Scope": "Machine",
+      "Before": {
+        "Exists": false
+      },
+      "Expected": {
+        "Exists": true,
+        "Type": "String",
+        "ValueOmitted": true
+      }
+    }
+  ]
+}
